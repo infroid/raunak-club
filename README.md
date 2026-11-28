@@ -29,6 +29,14 @@ Pages on a private repository needs a paid GitHub plan. On the free plan, make t
 
 `.nojekyll` is included so GitHub serves the files as they are. `404.html` handles mistyped links.
 
+## Shared header and footer
+
+The navigation bar and footer live once, in `assets/layout.js`. Every page contains only `<site-header></site-header>` and `<site-footer></site-footer>`; edit the `NAV`, `CTA` and `FOOTER` lists in that file and all pages change together. The current page is highlighted automatically, and on phones the links fold into a Menu button.
+
+Other shared pieces: all styles in `assets/site.css`, the WhatsApp hand-over form logic and the cost model in `assets/site.js`. `404.html` is deliberately standalone, because GitHub serves it at any path and relative asset links would break.
+
+To add a page: copy the `<head>` of an existing page, add the two tags above around a `<main id="main">`, and add the page to `NAV` or `FOOTER`.
+
 ## Updating the monthly plan
 
 - `assets/december.js` holds the whole month: games, both versions of each, warm-ups, and the day-by-day schedule.

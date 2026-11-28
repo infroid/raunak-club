@@ -7,23 +7,15 @@
 <meta name="description" content="The day-by-day plan for December 2026 at Raunaq Club. Every game comes in an Active and a Gentle version, with pictures and step-by-step instructions.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600&family=Lexend:wght@300..700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Lexend:wght@300..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
+<script src="assets/layout.js"></script>
 </head>
 <body>
 
-<header class="site-head">
-  <div class="wrap">
-    <a class="brand" href="index.html">Raunaq Club <span class="deva" lang="hi">रौनक़</span></a>
-    <nav class="site-nav" aria-label="Main">
-      <a class="hide-sm" href="index.html">Home</a>
-      <a href="calendar.html" aria-current="page">December plan</a>
-      <a class="btn" href="index.html#join">Book a free trial week</a>
-    </nav>
-  </div>
-</header>
+<site-header></site-header>
 
-<main>
+<main id="main">
 
 <section class="cal-hero">
   <div class="wrap">
@@ -79,16 +71,7 @@
 
 </main>
 
-<footer class="site-foot">
-  <div class="wrap">
-    <div>
-      <a class="brand" href="index.html">Raunaq Club <span class="deva" lang="hi">रौनक़</span></a>
-      <p>A daily morning club for people over 50. Founding batch forming at Santur Aspira, Palam Vihar, Gurugram.</p>
-    </div>
-    <div><ul><li><a href="index.html">Home</a></li><li><a href="index.html#safety">Safety</a></li><li><a href="index.html#price">Price</a></li></ul></div>
-    <div><ul><li><a href="franchise.html">Run a club in your society</a></li><li>Site by <a href="https://infroid.in">Infroid</a></li></ul></div>
-  </div>
-</footer>
+<site-footer></site-footer>
 
 <script src="assets/december.js"></script>
 <script src="assets/figures.js"></script>

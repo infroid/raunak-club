@@ -7,25 +7,15 @@
 <meta name="description" content="Ninety minutes every morning of games, gentle strength and balance work, chai and good company, in your own society's clubhouse. Opening first at Santur Aspira, Palam Vihar, Gurugram.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600&family=Lexend:wght@300..700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Lexend:wght@300..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
+<script src="assets/layout.js"></script>
 </head>
 <body>
 
-<header class="site-head">
-  <div class="wrap">
-    <a class="brand" href="index.html">Raunaq Club <span class="deva" lang="hi">रौनक़</span></a>
-    <nav class="site-nav" aria-label="Main">
-      <a class="hide-sm" href="#morning">The morning</a>
-      <a href="calendar.html">December plan</a>
-      <a class="hide-sm" href="#safety">Safety</a>
-      <a class="hide-sm" href="#price">Price</a>
-      <a class="btn" href="#join">Book a free trial week</a>
-    </nav>
-  </div>
-</header>
+<site-header></site-header>
 
-<main>
+<main id="main">
 
 <section class="hero" id="morning">
   <div class="wrap">
@@ -62,6 +52,7 @@
       <li><strong>You sleep better and breathe easier.</strong><span>Each morning ends with pranayama, laughter and slow stretching.</span></li>
     </ul>
     <p class="evidence">The design follows the evidence. A Cochrane review of 108 trials found that balance and functional exercise reduced the rate of falls in older people by about a quarter, and that classes led by a trained exercise leader worked.<sup><a href="#src-1">1</a></sup> We will measure each member&rsquo;s strength and balance at the start and again at twelve weeks, and show you the numbers.</p>
+    <p class="small" id="src-1">1. Sherrington C et al. Exercise for preventing falls in older people living in the community. Cochrane Database of Systematic Reviews, 2019. <a href="https://pubmed.ncbi.nlm.nih.gov/30703272/">Read the summary</a>.</p>
   </div>
 </section>
 
@@ -175,7 +166,7 @@
       <p class="small">Nothing is sent until you press send in WhatsApp.</p>
     </div>
     <div>
-      <form class="join" id="join-form" data-ready="join-ready" novalidate>
+      <form class="join" id="join-form" novalidate>
         <div>
           <label for="j-name">Your name</label>
           <input type="text" id="j-name" name="name" autocomplete="name" required>
@@ -200,44 +191,13 @@
         </div>
         <div><button class="btn" type="submit">Prepare my WhatsApp message</button></div>
       </form>
-      <div class="ready" id="join-ready" tabindex="-1" hidden>
-        <h3>Your message is ready</h3>
-        <pre></pre>
-        <a class="btn" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
-        <button class="btn btn--plain" type="button" data-edit>Change my details</button>
-      </div>
     </div>
   </div>
 </section>
 
 </main>
 
-<footer class="site-foot">
-  <div class="wrap">
-    <div>
-      <a class="brand" href="index.html">Raunaq Club <span class="deva" lang="hi">रौनक़</span></a>
-      <p>A daily morning club for people over 50. Founding batch forming at Santur Aspira, Palam Vihar, Gurugram.</p>
-      <p class="small" id="src-1">1. Sherrington C et al. Exercise for preventing falls in older people living in the community. Cochrane Database of Systematic Reviews, 2019. <a href="https://pubmed.ncbi.nlm.nih.gov/30703272/">Read the summary</a>.</p>
-      <p class="small">Raunaq Club is a wellness activity, not medical treatment. Please follow your own doctor&rsquo;s advice.</p>
-    </div>
-    <div>
-      <ul>
-        <li><a href="#morning">The morning</a></li>
-        <li><a href="calendar.html">December plan</a></li>
-        <li><a href="#safety">Safety</a></li>
-        <li><a href="#price">Price</a></li>
-        <li><a href="#join">Book a free trial week</a></li>
-      </ul>
-    </div>
-    <div>
-      <ul>
-        <li><a href="franchise.html">Run a club in your society</a></li>
-        <li><a href="business-model.html">How the business works</a></li>
-        <li>Site by <a href="https://infroid.in">Infroid</a></li>
-      </ul>
-    </div>
-  </div>
-</footer>
+<site-footer></site-footer>
 
 <script src="assets/site.js"></script>
 </body>

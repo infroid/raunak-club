@@ -169,7 +169,16 @@ function buildDial(root) {
 
 /* ---- Forms that hand over to WhatsApp (nothing is sent by this site) ---- */
 function wireWhatsAppForm(form, compose) {
-  const ready = document.getElementById(form.dataset.ready);
+  // The confirmation panel is built here, so each page only needs the form itself.
+  const ready = document.createElement("div");
+  ready.className = "ready";
+  ready.tabIndex = -1;
+  ready.hidden = true;
+  ready.innerHTML = `<h3>Your message is ready</h3><pre></pre>
+    <a class="btn" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+    <button class="btn btn--plain" type="button">Change my details</button>`;
+  form.after(ready);
+
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     let ok = true;
@@ -188,8 +197,7 @@ function wireWhatsAppForm(form, compose) {
     form.hidden = true;
     ready.focus();
   });
-  const back = ready.querySelector("[data-edit]");
-  if (back) back.addEventListener("click", () => { ready.hidden = true; form.hidden = false; });
+  ready.querySelector("button").addEventListener("click", () => { ready.hidden = true; form.hidden = false; });
 }
 
 /* ---- Partner calculator ---- */
