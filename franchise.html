@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run a Raunaq Club in your society | Franchise</title>
+<meta name="description" content="Bring Raunaq Club to your housing society as a partner. What you get, what it costs, what a club earns, and how to apply.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600&family=Lexend:wght@300..700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Raunaq Club <span class="deva" lang="hi">रौनक़</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a class="hide-sm" href="index.html">For members</a>
+      <a href="franchise.html" aria-current="page">Franchise</a>
+      <a class="hide-sm" href="business-model.html">Business model</a>
+      <a class="btn" href="#apply">Join the partner list</a>
+    </nav>
+  </div>
+</header>
+
+<div class="status"><div class="wrap"><p><strong>Where we are:</strong> the first club is being set up at Santur Aspira, Gurugram. Partner clubs open after its 90-day pilot. Every figure on this page is a projection from the pilot budget, not a result.</p></div></div>
+
+<main>
+
+<section class="page-hero">
+  <div class="wrap">
+    <h1>Run the morning club your society&rsquo;s elders are missing.</h1>
+    <p class="lede">A Raunaq Club needs a clubhouse, a dozen chairs and one warm, reliable person. We supply the programme, the training, the physiotherapist and the brand. You run ninety minutes a day and keep most of what members pay.</p>
+    <a class="btn" href="#apply">Join the partner list</a>
+  </div>
+</section>
+
+<section class="band band--white">
+  <div class="wrap">
+    <h2>Who this suits</h2>
+    <p class="lede">You don&rsquo;t need a fitness background. You need mornings free, patience, and the trust of your neighbours.</p>
+    <div class="pair">
+      <div>
+        <h3>Good partners tend to be</h3>
+        <ul>
+          <li>Physiotherapists and yoga teachers who want steady group income</li>
+          <li>Recently retired teachers, nurses, defence and bank staff</li>
+          <li>Homemakers who are already the organisers in their society</li>
+          <li>RWA members who want to offer residents a welfare service</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Your society should have</h3>
+        <ul>
+          <li>Around 300 flats or more, or several smaller societies side by side</li>
+          <li>An indoor hall free for 90 minutes each morning</li>
+          <li>An RWA willing to give written permission</li>
+          <li>A hospital or clinic within ten minutes</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band--leaf">
+  <div class="wrap">
+    <h2>What we do and what you do</h2>
+    <div class="pair">
+      <div>
+        <h3>From us</h3>
+        <ul>
+          <li>The full programme: a session plan for every morning, a weekly calendar and a library of games</li>
+          <li>Three days of hands-on training, plus CPR and first-aid certification</li>
+          <li>A starter kit: bands, mats, balls, cones, speaker, BP monitor, oximeter, first-aid kit</li>
+          <li>A physiotherapist we find, brief and supervise for your member checks and monthly visits (visit fees are in your costs)</li>
+          <li>Health forms, consent forms, RWA proposal and launch-week playbook</li>
+          <li>This website, your society&rsquo;s page, and enquiries passed to you</li>
+          <li>A quarterly quality visit and a partner WhatsApp group</li>
+        </ul>
+      </div>
+      <div>
+        <h3>From you</h3>
+        <ul>
+          <li>RWA permission and a daily clubhouse slot</li>
+          <li>Leading the session six mornings a week, or hiring a leader we train</li>
+          <li>One assistant in the room at every session</li>
+          <li>Enrolling members and collecting fees</li>
+          <li>Following the safety protocol without exception</li>
+          <li>Recording attendance and test results in the shared sheet</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="earn">
+  <div class="wrap">
+    <h2>What a club could earn</h2>
+    <p class="lede">Move the controls to match your society. The sums use the pilot&rsquo;s budget: 25 sessions a month, an assistant at &#8377;100 a session, a second assistant beyond 15 members.</p>
+
+    <div class="calc">
+      <div class="calc-in">
+        <div>
+          <label for="c-members">Members in each batch: <output data-out="members">10</output></label>
+          <input type="range" id="c-members" name="members" min="4" max="20" value="10">
+        </div>
+        <div>
+          <label for="c-batches">Batches a day: <output data-out="batches">1</output></label>
+          <input type="range" id="c-batches" name="batches" min="1" max="3" value="1">
+        </div>
+        <div>
+          <label for="c-fee">Monthly fee per member</label>
+          <select id="c-fee" name="fee">
+            <option value="2000">&#8377;2,000</option>
+            <option value="2500" selected>&#8377;2,500</option>
+            <option value="3000">&#8377;3,000</option>
+          </select>
+        </div>
+        <fieldset>
+          <legend>Who leads the sessions?</legend>
+          <div class="choice">
+            <label><input type="radio" name="leader" value="self" checked> I lead them</label>
+            <label><input type="radio" name="leader" value="hire"> I hire a leader (&#8377;600 a session)</label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="calc-out" aria-live="polite">
+        <p style="margin:0"><strong>You keep each month</strong></p>
+        <p class="keep" data-out="keep">&#8377;14,750</p>
+        <p class="small" data-out="hours"></p>
+        <table>
+          <tbody>
+            <tr><th scope="row">Member fees</th><td class="num" data-out="revenue"></td></tr>
+            <tr><th scope="row">Hired leader</th><td class="num" data-out="leader"></td></tr>
+            <tr><th scope="row">Assistant</th><td class="num" data-out="assistant"></td></tr>
+            <tr><th scope="row">Props and water</th><td class="num" data-out="supplies"></td></tr>
+            <tr><th scope="row">Physiotherapist visits</th><td class="num" data-out="physio"></td></tr>
+            <tr><th scope="row">Printing, phone, refills</th><td class="num" data-out="misc"></td></tr>
+            <tr><th scope="row">Raunaq royalty (10%)</th><td class="num" data-out="royalty"></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="note">
+      <p><strong>Read this before you get excited.</strong> With six members or fewer, a club pays its leader under &#8377;100 an hour. A hired leader takes most of the margin until you have 15 members or a second batch. Filling the first ten seats is the hard part, and nobody can promise it. We guarantee no earnings.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band band--white" id="terms">
+  <div class="wrap">
+    <h2>Proposed terms</h2>
+    <p>These are our working terms. We will confirm them after the pilot and before anyone signs.</p>
+    <div class="table-scroll">
+      <table>
+        <tbody>
+          <tr><th scope="row">Joining fee</th><td>&#8377;30,000, once. It includes the starter kit (about &#8377;18,000 of equipment), training and certification.</td></tr>
+          <tr><th scope="row">Royalty</th><td>10% of member fees, monthly. No royalty in the free trial week or the first month.</td></tr>
+          <tr><th scope="row">Territory</th><td>Your society is yours alone. Neighbouring societies are offered to you first.</td></tr>
+          <tr><th scope="row">Member pricing</th><td>&#8377;2,000 to &#8377;3,000 a month, set with us for your society.</td></tr>
+          <tr><th scope="row">Venue</th><td>Arranged by you with the RWA. Any venue charge is yours to pay.</td></tr>
+          <tr><th scope="row">Insurance</th><td>Public liability cover is required before the first paid session. We help you arrange it.</td></tr>
+          <tr><th scope="row">Term</th><td>Three years, renewable. You may leave with 60 days&rsquo; notice.</td></tr>
+          <tr><th scope="row">First five partners</th><td>Joining fee reduced to the cost of the kit.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small" style="margin-top:1.25rem">A 10% royalty sits at the upper end of the 5% to 10% that fitness and wellness franchises in India typically charge on sales.<sup><a href="business-model.html#src-6">source</a></sup> It pays for the programme, the training and the physiotherapist supervision behind every club.</p>
+  </div>
+</section>
+
+<section class="band band--leaf">
+  <div class="wrap">
+    <h2>From first call to first morning</h2>
+    <p>Expect about six weeks.</p>
+    <ol class="steps">
+      <li><div><strong>Join the partner list</strong>Tell us about yourself and your society. It takes two minutes.</div></li>
+      <li><div><strong>A call, then a visit</strong>We talk through the model honestly and look at the hall together.</div></li>
+      <li><div><strong>Count the over-50s</strong>With the RWA, find out how many residents are 50 or older. Below about 100, we look at combining with a neighbouring society.</div></li>
+      <li><div><strong>RWA permission and agreement</strong>You get the hall in writing. We sign the partner agreement.</div></li>
+      <li><div><strong>Training week</strong>Three days with us and the physiotherapist, CPR certification, and two mornings shadowing a running club.</div></li>
+      <li><div><strong>Free trial week</strong>A health camp with a local hospital, then a week of open sessions. We run the first two with you.</div></li>
+      <li><div><strong>Founding members</strong>Trial members convert at the founding price. Your club is open.</div></li>
+    </ol>
+    <p style="margin-top:2rem"><a href="business-model.html">Read the full business model analysis</a>, including where the model is weak.</p>
+  </div>
+</section>
+
+<section class="band band--marigold" id="apply">
+  <div class="wrap split">
+    <div>
+      <h2>Join the partner list</h2>
+      <p class="lede">We will prepare a WhatsApp message for you to send. Partners on the list hear first when the pilot results are in.</p>
+      <p class="small">Nothing is sent until you press send in WhatsApp. Joining the list costs nothing and commits you to nothing.</p>
+    </div>
+    <div>
+      <form class="join" id="partner-form" data-ready="partner-ready" novalidate>
+        <div>
+          <label for="p-name">Your name</label>
+          <input type="text" id="p-name" name="name" autocomplete="name" required>
+          <p class="field-error" data-error-for="p-name" hidden>Enter your name so we know who to reply to.</p>
+        </div>
+        <div>
+          <label for="p-place">City and society</label>
+          <input type="text" id="p-place" name="place" placeholder="Gurugram, Sector 23A" required>
+          <p class="field-error" data-error-for="p-place" hidden>Enter your city and society so we can check the location.</p>
+        </div>
+        <div>
+          <label for="p-background">Your background</label>
+          <select id="p-background" name="background">
+            <option>Physiotherapist</option>
+            <option>Yoga or fitness teacher</option>
+            <option>Retired professional</option>
+            <option>Homemaker</option>
+            <option>RWA member</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div>
+          <label for="p-flats">Flats in the society, roughly (optional)</label>
+          <input type="number" id="p-flats" name="flats" min="0" inputmode="numeric">
+        </div>
+        <div><button class="btn" type="submit">Prepare my WhatsApp message</button></div>
+      </form>
+      <div class="ready" id="partner-ready" tabindex="-1" hidden>
+        <h3>Your message is ready</h3>
+        <pre></pre>
+        <a class="btn" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+        <button class="btn btn--plain" type="button" data-edit>Change my details</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html">Raunaq Club <span class="deva" lang="hi">रौनक़</span></a>
+      <p class="small">This page describes a proposed partnership and is not an offer or a promise of income. Figures are projections from a pilot budget. Terms are final only in a signed agreement.</p>
+    </div>
+    <div>
+      <ul>
+        <li><a href="index.html">For members</a></li>
+        <li><a href="#earn">What a club could earn</a></li>
+        <li><a href="#terms">Proposed terms</a></li>
+      </ul>
+    </div>
+    <div>
+      <ul>
+        <li><a href="business-model.html">Business model analysis</a></li>
+        <li>Site by <a href="https://infroid.in">Infroid</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
