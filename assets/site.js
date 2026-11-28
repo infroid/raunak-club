@@ -6,28 +6,70 @@ const SITE = {
   // country code, e.g. "919812345678". While empty, WhatsApp opens and asks
   // the sender to pick a contact.
   whatsappNumber: "",
-  sessionsPerMonth: 25,
+  sessionsPerMonth: 26,   // Monday to Saturday
   royaltyRate: 0.10,
+  collectionRate: 0.90,   // share of list fees actually collected (pauses, travel, late payers)
+  contingency: 0.05,
+  centralTeamCost: 140000,
 };
 
 const inr = (n) => (n < 0 ? "−" : "") + "₹" + Math.abs(Math.round(n)).toLocaleString("en-IN");
 
-/* ---- One economic model, used by the calculator and the analysis tables ---- */
-function batchModel({ members, fee, batches = 1, hireLeader = false, royalty = 0 }) {
-  const s = SITE.sessionsPerMonth;
-  const revenue = members * fee * batches;
-  const assistantsPerBatch = members > 15 ? 2 : 1; // second assistant beyond 15
-  const costs = {
-    leader: hireLeader ? 600 * s * batches : 0,
-    assistant: 100 * s * assistantsPerBatch * batches,
-    props: 50 * s * batches,
-    water: 20 * s * batches,
-    physio: 2000 + 1000 * (batches - 1) + (hireLeader ? 2000 : 0),
-    misc: 1500 + 500 * (batches - 1),
-  };
-  const operating = Object.values(costs).reduce((a, b) => a + b, 0);
+/* ---- Monthly running costs for one batch of up to 20 members ----
+   yours  = the founders' draft figures
+   low / likely / high = market-based estimates (see "basis")
+   perBatch lines repeat for every batch; the rest are per club. */
+const COST_LINES = [
+  { k: "leader", label: "Session leader", yours: 5200, low: 5000, likely: 10000, high: 15000, perBatch: true,
+    basis: "Draft: ₹200 a session. A Gurugram studio advertises ₹4,000–5,000 a month for a part-time morning trainer; freelance group rates of ₹240–480 an hour come to ₹9,400–18,700." },
+  { k: "assistants", label: "Two assistants, one man and one woman", yours: 6000, low: 7600, likely: 8000, high: 10000, perBatch: true,
+    basis: "Draft: ₹3,000 each. Haryana’s unskilled minimum wage of ₹585 a day works out to about ₹3,800 each for two hours a day." },
+  { k: "physio", label: "Physiotherapist visits", yours: 0, low: 1200, likely: 3000, high: 6000,
+    basis: "Not in the draft. Two to four visits a month at ₹600–1,500." },
+  { k: "props", label: "Props and consumables", yours: 1300, low: 1000, likely: 1300, high: 1500, perBatch: true,
+    basis: "Draft: ₹50 a session. This holds up." },
+  { k: "water", label: "Drinking water and cups", yours: 520, low: 520, likely: 800, high: 1000, perBatch: true,
+    basis: "Draft: ₹20 a session covers the water; cups add a little." },
+  { k: "venue", label: "Clubhouse charge", yours: 0, low: 0, likely: 2500, high: 5000, perSlot: true,
+    basis: "Draft: free. That needs the RWA’s agreement; many charge for paid activities." },
+  { k: "insurance", label: "Public liability insurance", yours: 0, low: 500, likely: 1000, high: 1500,
+    basis: "Not in the draft. An allowance until an insurer quotes." },
+  { k: "marketing", label: "Printing and marketing", yours: 0, low: 500, likely: 1500, high: 3000,
+    basis: "Not in the draft. Flyers, a standee, trial-week refreshments." },
+  { k: "admin", label: "Phone, accountant, payment fees", yours: 0, low: 500, likely: 1500, high: 2500,
+    basis: "Not in the draft. Books and tax returns, a club phone number." },
+  { k: "replace", label: "Equipment replacement", yours: 0, low: 500, likely: 1000, high: 1500,
+    basis: "Not in the draft. Bands snap and mats wear; the kit spread over about 18 months." },
+  { k: "celebrate", label: "Birthdays, prizes, festival mornings", yours: 0, low: 300, likely: 750, high: 1000, perBatch: true,
+    basis: "Not in the draft." },
+  { k: "cover", label: "Cover for staff leave", yours: 0, low: 0, likely: 800, high: 1500, perBatch: true,
+    basis: "Not in the draft. About two substitute days a month." },
+];
+const TEA = { yours: 2080, low: 3900, likely: 6500, high: 9100 }; // for 10 members, if bundled
+
+/* ---- One economic model, used by every calculator and table ---- */
+function batchModel({ members, fee, batches = 1, leader = "hire", scenario = "likely", royalty = 0, collection = SITE.collectionRate }) {
+  const extra = batches - 1;
+  const lines = {};
+  let operating = 0;
+  COST_LINES.forEach((c) => {
+    let v = c[scenario];
+    if (c.k === "leader" && leader === "self") v = 0;
+    if (c.perBatch || c.perSlot) v *= batches;
+    else if (c.k === "physio" || c.k === "replace") v *= 1 + 0.5 * extra;
+    lines[c.k] = v;
+    operating += v;
+  });
+  const cushion = scenario === "yours" ? 0 : operating * SITE.contingency;
+  operating += cushion;
+  const revenue = members * fee * batches * (scenario === "yours" ? 1 : collection);
   const royaltyDue = revenue * royalty;
-  return { revenue, costs, operating, royaltyDue, keep: revenue - operating - royaltyDue };
+  return { revenue, lines, cushion, operating, royaltyDue, keep: revenue - operating - royaltyDue };
+}
+
+function breakEven(opts) {
+  for (let m = 1; m <= 40; m += 1) if (batchModel({ ...opts, members: m }).keep >= 0) return m;
+  return null;
 }
 
 /* ---- The morning dial ---- */
@@ -158,51 +200,132 @@ function wireCalculator(root) {
     const members = +$("members").value;
     const batches = +$("batches").value;
     const fee = +$("fee").value;
-    const hireLeader = root.querySelector('[name="leader"]:checked').value === "hire";
-    const m = batchModel({ members, fee, batches, hireLeader, royalty: SITE.royaltyRate });
+    const leader = root.querySelector('[name="leader"]:checked').value;
+    const m = batchModel({ members, fee, batches, leader, royalty: SITE.royaltyRate });
+    const L = m.lines;
     out("members").textContent = members;
     out("batches").textContent = batches;
     out("keep").textContent = inr(m.keep);
     out("keep").classList.toggle("neg", m.keep < 0);
     out("revenue").textContent = inr(m.revenue);
-    out("leader").textContent = inr(m.costs.leader);
-    out("assistant").textContent = inr(m.costs.assistant);
-    out("supplies").textContent = inr(m.costs.props + m.costs.water);
-    out("physio").textContent = inr(m.costs.physio);
-    out("misc").textContent = inr(m.costs.misc);
+    out("leader").textContent = inr(L.leader);
+    out("assistant").textContent = inr(L.assistants);
+    out("physio").textContent = inr(L.physio);
+    out("venue").textContent = inr(L.venue + L.insurance);
+    out("other").textContent = inr(L.props + L.water + L.marketing + L.admin + L.replace + L.celebrate + L.cover + m.cushion);
     out("royalty").textContent = inr(m.royaltyDue);
-    const hours = batches * 2.5 * SITE.sessionsPerMonth;
-    out("hours").textContent = hireLeader
-      ? "You manage; a hired instructor leads the sessions."
-      : `For about ${Math.round(hours)} hours of your time a month, including set-up.`;
+    const hours = Math.round(batches * 2.5 * SITE.sessionsPerMonth);
+    out("hours").textContent = leader === "hire"
+      ? "You manage; a hired leader runs the sessions."
+      : m.keep > 0
+        ? `For about ${hours} hours of your time a month: ${inr(m.keep / hours)} an hour.`
+        : `For about ${hours} hours of your time a month. At this size the club costs you money.`;
   }
   root.addEventListener("input", run);
   run();
 }
 
-/* ---- Sensitivity table on the business-model page ---- */
-function fillSensitivity(table) {
-  const hire = table.dataset.leader === "hire";
-  const fees = [2000, 2500, 3000];
-  const sizes = [6, 8, 10, 12, 15, 20];
+/* ---- Tables on the business-model page ---- */
+function cell(tag, text, cls) {
+  const el = document.createElement(tag);
+  el.textContent = text;
+  if (cls) el.className = cls;
+  return el;
+}
+
+function fillCostTable(table) {
   const body = table.querySelector("tbody");
-  sizes.forEach((members) => {
+  const cols = ["yours", "low", "likely", "high"];
+  const totals = { yours: 0, low: 0, likely: 0, high: 0 };
+  COST_LINES.forEach((c) => {
     const tr = document.createElement("tr");
-    const th = document.createElement("th");
+    const th = cell("th", c.label);
     th.scope = "row";
-    th.textContent = `${members} members`;
     tr.appendChild(th);
-    fees.forEach((fee) => {
-      // Own-run lean club pays its leader 200 a session, as in the pilot budget.
-      const m = batchModel({ members, fee, hireLeader: hire });
-      const profit = hire ? m.keep : m.keep - 200 * SITE.sessionsPerMonth;
-      const td = document.createElement("td");
-      td.className = "num" + (profit < 0 ? " neg" : "");
-      td.textContent = inr(profit);
-      tr.appendChild(td);
+    cols.forEach((k) => { totals[k] += c[k]; tr.appendChild(cell("td", c[k] ? inr(c[k]) : "—", "num")); });
+    tr.appendChild(cell("td", c.basis, "basis"));
+    body.appendChild(tr);
+  });
+  const add = (label, vals, cls, basis) => {
+    const tr = document.createElement("tr");
+    if (cls) tr.className = cls;
+    const th = cell("th", label);
+    th.scope = "row";
+    tr.appendChild(th);
+    cols.forEach((k) => tr.appendChild(cell("td", vals[k] === null ? "—" : inr(vals[k]), "num")));
+    tr.appendChild(cell("td", basis || "", "basis"));
+    body.appendChild(tr);
+  };
+  const cushion = { yours: null, low: totals.low * 0.05, likely: totals.likely * 0.05, high: totals.high * 0.05 };
+  add("Contingency, 5%", cushion, "", "Not in the draft.");
+  add("Total each month", {
+    yours: totals.yours, low: totals.low * 1.05, likely: totals.likely * 1.05, high: totals.high * 1.05,
+  }, "total", "Tea and snacks excluded: sold separately.");
+  add("If tea and snacks are bundled in, add", TEA, "", "Draft: ₹80 a session for ten people, about ₹8 a head. Tea and a snack realistically cost ₹15–35 a head.");
+}
+
+function fillSensitivity(table) {
+  const leader = table.dataset.leader;
+  const body = table.querySelector("tbody");
+  [8, 10, 12, 15, 18, 20].forEach((members) => {
+    const tr = document.createElement("tr");
+    const th = cell("th", `${members} members`);
+    th.scope = "row";
+    tr.appendChild(th);
+    [2000, 2500, 3000, 3500].forEach((fee) => {
+      const p = batchModel({ members, fee, leader, royalty: +table.dataset.royalty || 0 }).keep;
+      tr.appendChild(cell("td", inr(p), "num" + (p < 0 ? " neg" : "")));
     });
     body.appendChild(tr);
   });
+}
+
+function fillNetwork(table) {
+  const body = table.querySelector("tbody");
+  const royalty = batchModel({ members: 15, fee: 2500, leader: "self", royalty: SITE.royaltyRate }).royaltyDue;
+  const own2500 = batchModel({ members: 15, fee: 2500 }).keep;
+  const own3000 = batchModel({ members: 18, fee: 3000 }).keep;
+  [10, 50, 200].forEach((n) => {
+    const tr = document.createElement("tr");
+    const th = cell("th", String(n));
+    th.scope = "row";
+    tr.appendChild(th);
+    [royalty, own2500, own3000].forEach((v) => tr.appendChild(cell("td", inr(v * n), "num" + (v < 0 ? " neg" : ""))));
+    body.appendChild(tr);
+  });
+}
+
+function fillFigures() {
+  const total = (s, leader) => batchModel({ members: 0, fee: 0, scenario: s, leader }).operating;
+  const figs = {
+    yoursTotal: inr(total("yours") + TEA.yours),
+    lowTotal: inr(total("low")),
+    likelyTotal: inr(total("likely")),
+    highTotal: inr(total("high")),
+    likelySelf: inr(total("likely", "self")),
+    beHire2500: breakEven({ fee: 2500 }),
+    beSelf2500: breakEven({ fee: 2500, leader: "self" }),
+    beHire3000: breakEven({ fee: 3000 }),
+    beSelf3000: breakEven({ fee: 3000, leader: "self" }),
+    beHire2000: breakEven({ fee: 2000 }),
+    beSelf2000: breakEven({ fee: 2000, leader: "self" }),
+    beLow2500: breakEven({ fee: 2500, scenario: "low" }),
+    beHigh2500: breakEven({ fee: 2500, scenario: "high" }),
+    p10Hire: inr(batchModel({ members: 10, fee: 2500 }).keep),
+    loss10Hire: inr(-batchModel({ members: 10, fee: 2500 }).keep),
+    p10Self: inr(batchModel({ members: 10, fee: 2500, leader: "self" }).keep),
+    p10Founding: inr(batchModel({ members: 10, fee: 2000 }).keep),
+    p18Hire3000: inr(batchModel({ members: 18, fee: 3000 }).keep),
+    p15Hire2500: inr(batchModel({ members: 15, fee: 2500 }).keep),
+    partner15: inr(batchModel({ members: 15, fee: 2500, leader: "self", royalty: SITE.royaltyRate }).keep),
+    partner18at3000: inr(batchModel({ members: 18, fee: 3000, leader: "self", royalty: SITE.royaltyRate }).keep),
+    partnerBE: breakEven({ fee: 2500, leader: "self", royalty: SITE.royaltyRate }),
+    royalty15: inr(batchModel({ members: 15, fee: 2500, leader: "self", royalty: SITE.royaltyRate }).royaltyDue),
+    centralBE: Math.ceil(SITE.centralTeamCost / batchModel({ members: 15, fee: 2500, leader: "self", royalty: SITE.royaltyRate }).royaltyDue),
+    workingCapital: inr(2 * total("likely")),
+  };
+  document.querySelectorAll("[data-fig]").forEach((el) => { el.textContent = figs[el.dataset.fig] ?? "?"; });
+  return figs;
 }
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -228,5 +351,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const calc = document.querySelector(".calc");
   if (calc) wireCalculator(calc);
 
+  document.querySelectorAll("table[data-costs]").forEach(fillCostTable);
   document.querySelectorAll("table[data-sensitivity]").forEach(fillSensitivity);
+  document.querySelectorAll("table[data-network]").forEach(fillNetwork);
+  if (document.querySelector("[data-fig]")) fillFigures();
 });

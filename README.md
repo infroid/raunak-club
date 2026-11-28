@@ -5,21 +5,45 @@ Static site for Raunaq Club, a daily morning activity club for people over 50, r
 | Page | Audience |
 | --- | --- |
 | `index.html` | Members and their families (the main site) |
+| `calendar.html` | The month's plan, day by day, in Active and Gentle versions |
 | `franchise.html` | People who want to run a club in their society |
-| `business-model.html` | Detailed business model analysis (set to `noindex`) |
+| `business-model.html` | Business model analysis with draft-vs-market costs (set to `noindex`) |
 
-No build step. Open `index.html`, or serve the folder:
+No build step and no backend. Open `index.html`, or serve the folder:
 
     python3 -m http.server 8000
+
+## Host on GitHub Pages
+
+1. Push this folder to the repository's `main` branch.
+2. In the repository: **Settings > Pages > Build and deployment > Deploy from a branch**, branch `main`, folder `/ (root)`. Save.
+3. The site appears at `https://infroid.github.io/<repo-name>/` within a minute or two. All links are relative, so it works there and on a custom domain without changes.
+
+Pages on a private repository needs a paid GitHub plan. On the free plan, make the repository public.
+
+### Custom domain (raunaq.infroid.in or raunaq.infroid.com)
+
+1. At the DNS provider for the chosen domain, add a record: type `CNAME`, name `raunaq`, value `infroid.github.io`.
+2. In **Settings > Pages > Custom domain**, enter `raunaq.infroid.in` (or `.com`) and save. GitHub adds a `CNAME` file to the repository.
+3. When the DNS check passes, tick **Enforce HTTPS**.
+
+`.nojekyll` is included so GitHub serves the files as they are. `404.html` handles mistyped links.
+
+## Updating the monthly plan
+
+- `assets/december.js` holds the whole month: games, both versions of each, warm-ups, and the day-by-day schedule.
+- `assets/figures.js` draws the exercise pictures. Each game points to a picture by key.
+- After editing the plan, rebuild the calendar file: `node scripts/make-ics.js`.
+
+## Changing the numbers
+
+Every cost, the royalty rate and the collection rate live at the top of `assets/site.js` (`SITE` and `COST_LINES`). The franchise calculator and all tables on the business-model page are computed from them.
 
 ## Before going live
 
 1. Set `whatsappNumber` in `assets/site.js` (digits with country code). Until then, forms open WhatsApp without a recipient.
 2. "Raunaq Club" is a working name. Check trademark and domain availability.
-3. Prices, franchise terms and the royalty rate are proposals. Change them in the HTML and in `SITE.royaltyRate`.
-4. The safety section states commitments (physiotherapist, CPR-trained staff, screening). Have them in place before publishing.
-5. Add a privacy policy before collecting health information.
-
-## Deploy
-
-GitHub Pages: Settings > Pages > deploy from branch `main`, folder `/`.
+3. Prices, franchise terms and the royalty rate are proposals.
+4. The safety section states commitments (physiotherapist, three CPR-trained staff, screening). Have them in place before publishing.
+5. Have a physiotherapist review `assets/december.js` before the first session.
+6. Add a privacy policy before collecting health information.
