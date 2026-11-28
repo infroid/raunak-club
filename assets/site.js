@@ -2,15 +2,16 @@
 
 /* ---- Settings: change these in one place ---- */
 const SITE = {
-  // WhatsApp number that receives trial and partner requests, digits only with
-  // country code, e.g. "919812345678". While empty, WhatsApp opens and asks
-  // the sender to pick a contact.
-  whatsappNumber: "",
+  // WhatsApp number that receives trial, enrolment and partner requests:
+  // digits only, with the country code.
+  whatsappNumber: "919818440694",
   sessionsPerMonth: 26,   // Monday to Saturday
   royaltyRate: 0.10,
   collectionRate: 0.90,   // share of list fees actually collected (pauses, travel, late payers)
   contingency: 0.05,
   centralTeamCost: 140000,
+  listFee: 3000,          // founding members pay 2,500; launch-day six-month plans pay 500 less
+  capacity: 20,
 };
 
 const inr = (n) => (n < 0 ? "−" : "") + "₹" + Math.abs(Math.round(n)).toLocaleString("en-IN");
@@ -74,12 +75,12 @@ function breakEven(opts) {
 
 /* ---- The morning dial ---- */
 const MORNING = [
-  { t: "10:00", min: 10, name: "Namaste and a short prayer", body: "Attendance, a two-minute prayer or thought for the day, and a quick “how did you sleep?” for everyone in the room." },
-  { t: "10:10", min: 15, name: "A game to warm up", body: "Balloon volleyball from your chair, a march to old Hindi songs, or pass-the-parcel. Your joints loosen while you are busy laughing." },
-  { t: "10:25", min: 20, name: "Strong legs, steady feet", body: "Sit-to-stand challenges, heel-to-toe walks and slow tai chi, always with a chair within reach. This is the part that keeps you steady on the stairs." },
-  { t: "10:45", min: 15, name: "Chai and gupshup", body: "Water, tea or coffee, and time to talk. Most friendships here begin in this quarter of an hour." },
-  { t: "11:00", min: 15, name: "Breathe and stretch", body: "Anulom vilom, humming-bee breath, laughter yoga and slow seated stretches to finish the body’s work for the day." },
-  { t: "11:15", min: 15, name: "Gyan of the day", body: "Ten minutes on your health or your phone: BP basics, spotting scam calls, UPI safety, WhatsApp video. Then antakshari, tambola or a quiz." },
+  { t: "0:00", min: 10, name: "Namaste and the team draw", body: "A two-minute prayer or thought for the day. Then everyone draws a ribbon from the bag, and today’s teams pick a captain and an umpire." },
+  { t: "0:10", min: 15, name: "A game to warm up", body: "Balloon keep-up, a march to old Hindi songs, or pass-the-parcel. Your joints loosen while you are busy laughing." },
+  { t: "0:25", min: 20, name: "Today’s contest", body: "Team against team: the chair-rise count, the tightrope walk, the slow-motion contest. Rivals keep the score, and steady beats fast. This is the part that keeps you strong on the stairs." },
+  { t: "0:45", min: 15, name: "Chai and gupshup", body: "Scores go up on the board. Water, tea or coffee, and time to talk. Most friendships here begin in this quarter of an hour." },
+  { t: "1:00", min: 15, name: "Breathe and stretch", body: "Anulom vilom, humming-bee breath, laughter yoga and slow seated stretches to finish the body’s work for the day." },
+  { t: "1:15", min: 15, name: "Gyan of the day", body: "Ten minutes on your health or your phone: BP basics, spotting scam calls, UPI safety. Then antakshari, tambola or a quiz, and a fair-play star for a rival." },
 ];
 
 function buildDial(root) {
@@ -107,7 +108,7 @@ function buildDial(root) {
     path.setAttribute("class", "seg");
     path.setAttribute("role", "button");
     path.setAttribute("tabindex", "0");
-    path.setAttribute("aria-label", `${m.t}, ${m.name}, ${m.min} minutes`);
+    path.setAttribute("aria-label", `${m.name}, starting ${m.t} into the morning, ${m.min} minutes`);
     path.addEventListener("click", () => select(i, true));
     path.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(i, true); }
@@ -128,7 +129,7 @@ function buildDial(root) {
     const b = document.createElement("button");
     b.type = "button";
     b.textContent = m.t;
-    b.setAttribute("aria-label", `${m.t}, ${m.name}`);
+    b.setAttribute("aria-label", `${m.name}, ${m.t} into the morning`);
     b.addEventListener("click", () => select(i, true));
     steps.appendChild(b);
     buttons.push(b);
@@ -145,7 +146,7 @@ function buildDial(root) {
     labels.forEach((l, j) => l.classList.toggle("on", j === i));
     buttons.forEach((b, j) => b.setAttribute("aria-pressed", j === i ? "true" : "false"));
     time.textContent = m.t;
-    sub.textContent = `${m.min} minutes`;
+    sub.textContent = `for ${m.min} minutes`;
     panel.innerHTML = "";
     const h = document.createElement("h3");
     h.textContent = m.name;
@@ -290,46 +291,51 @@ function fillSensitivity(table) {
 
 function fillNetwork(table) {
   const body = table.querySelector("tbody");
-  const royalty = batchModel({ members: 15, fee: 2500, leader: "self", royalty: SITE.royaltyRate }).royaltyDue;
-  const own2500 = batchModel({ members: 15, fee: 2500 }).keep;
-  const own3000 = batchModel({ members: 18, fee: 3000 }).keep;
+  const fee = SITE.listFee;
+  const royalty = batchModel({ members: 15, fee, leader: "self", royalty: SITE.royaltyRate }).royaltyDue;
+  const own15 = batchModel({ members: 15, fee }).keep;
+  const own20 = batchModel({ members: SITE.capacity, fee }).keep;
   [10, 50, 200].forEach((n) => {
     const tr = document.createElement("tr");
     const th = cell("th", String(n));
     th.scope = "row";
     tr.appendChild(th);
-    [royalty, own2500, own3000].forEach((v) => tr.appendChild(cell("td", inr(v * n), "num" + (v < 0 ? " neg" : ""))));
+    [royalty, own15, own20].forEach((v) => tr.appendChild(cell("td", inr(v * n), "num" + (v < 0 ? " neg" : ""))));
     body.appendChild(tr);
   });
 }
 
 function fillFigures() {
-  const total = (s, leader) => batchModel({ members: 0, fee: 0, scenario: s, leader }).operating;
+  const total = (sc, leader) => batchModel({ members: 0, fee: 0, scenario: sc, leader }).operating;
+  const fee = SITE.listFee, full = SITE.capacity, r = SITE.royaltyRate;
+  const keep = (o) => batchModel(o).keep;
   const figs = {
-    yoursTotal: inr(total("yours") + TEA.yours),
     lowTotal: inr(total("low")),
     likelyTotal: inr(total("likely")),
     highTotal: inr(total("high")),
     likelySelf: inr(total("likely", "self")),
-    beHire2500: breakEven({ fee: 2500 }),
-    beSelf2500: breakEven({ fee: 2500, leader: "self" }),
-    beHire3000: breakEven({ fee: 3000 }),
-    beSelf3000: breakEven({ fee: 3000, leader: "self" }),
-    beHire2000: breakEven({ fee: 2000 }),
-    beSelf2000: breakEven({ fee: 2000, leader: "self" }),
-    beLow2500: breakEven({ fee: 2500, scenario: "low" }),
-    beHigh2500: breakEven({ fee: 2500, scenario: "high" }),
-    p10Hire: inr(batchModel({ members: 10, fee: 2500 }).keep),
-    loss10Hire: inr(-batchModel({ members: 10, fee: 2500 }).keep),
-    p10Self: inr(batchModel({ members: 10, fee: 2500, leader: "self" }).keep),
-    p10Founding: inr(batchModel({ members: 10, fee: 2000 }).keep),
-    p18Hire3000: inr(batchModel({ members: 18, fee: 3000 }).keep),
-    p15Hire2500: inr(batchModel({ members: 15, fee: 2500 }).keep),
-    partner15: inr(batchModel({ members: 15, fee: 2500, leader: "self", royalty: SITE.royaltyRate }).keep),
-    partner18at3000: inr(batchModel({ members: 18, fee: 3000, leader: "self", royalty: SITE.royaltyRate }).keep),
-    partnerBE: breakEven({ fee: 2500, leader: "self", royalty: SITE.royaltyRate }),
-    royalty15: inr(batchModel({ members: 15, fee: 2500, leader: "self", royalty: SITE.royaltyRate }).royaltyDue),
-    centralBE: Math.ceil(SITE.centralTeamCost / batchModel({ members: 15, fee: 2500, leader: "self", royalty: SITE.royaltyRate }).royaltyDue),
+    // break-even members: list price, the founding blend, the launch-day blend
+    beHireList: breakEven({ fee }),
+    beSelfList: breakEven({ fee, leader: "self" }),
+    beHireBlend: breakEven({ fee: 2750 }),
+    beSelfBlend: breakEven({ fee: 2750, leader: "self" }),
+    beHireLaunch: breakEven({ fee: 2250 }),
+    beSelfLaunch: breakEven({ fee: 2250, leader: "self" }),
+    beLowList: breakEven({ fee, scenario: "low" }),
+    beHighList: breakEven({ fee, scenario: "high" }),
+    loss10Hire: inr(-keep({ members: 10, fee: 2500 })),
+    fullList: inr(keep({ members: full, fee })),
+    fullBlend: inr(keep({ members: full, fee: 2750 })),
+    fullLaunch: inr(keep({ members: full, fee: 2250 })),
+    own15: inr(keep({ members: 15, fee })),
+    own20: inr(keep({ members: full, fee })),
+    twoBatches: inr(keep({ members: full, fee: 2750, batches: 2 })),
+    partnerBE: breakEven({ fee, leader: "self", royalty: r }),
+    partnerHireBE: breakEven({ fee, royalty: r }),
+    partner15: inr(keep({ members: 15, fee, leader: "self", royalty: r })),
+    partner20: inr(keep({ members: full, fee, leader: "self", royalty: r })),
+    royalty15: inr(batchModel({ members: 15, fee, leader: "self", royalty: r }).royaltyDue),
+    centralBE: Math.ceil(SITE.centralTeamCost / batchModel({ members: 15, fee, leader: "self", royalty: r }).royaltyDue),
     workingCapital: inr(2 * total("likely")),
   };
   document.querySelectorAll("[data-fig]").forEach((el) => { el.textContent = figs[el.dataset.fig] ?? "?"; });
@@ -342,7 +348,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const join = document.getElementById("join-form");
   if (join) wireWhatsAppForm(join, (d) =>
-    `Namaste. I would like a free trial week at Raunaq Club.\n` +
+    `Namaste. ${d.get("want")}\n` +
     `Name: ${d.get("name")}\n` +
     `This is for: ${d.get("who")}\n` +
     `Society: ${d.get("society")}\n` +

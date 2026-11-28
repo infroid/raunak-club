@@ -129,6 +129,8 @@ const FIG = (() => {
       person(standF(100, { a1: [[84, 46], [74, 28]], a2: [[116, 56], [130, 48]], l2: [[109, 98], [120, 118]] })) + note(140, 30) + note(44, 52)],
     danceSeat: ["Seated, both arms raised to the music", () =>
       chairF(100) + person(sitF(100, { a1: [[84, 56], [74, 38]], a2: [[116, 56], [126, 38]] })) + note(144, 34) + note(40, 56)],
+    marchStand: ["Marching on the spot with arms swinging", () =>
+      person(standS(96, { l1: [[108, 90], [104, 108]], foot1: [112, 110], a1: [[90, 60], [84, 72]], a2: [[106, 58], [116, 50]] })) + line([150, 30], [150, 120], PROP, 4) + `<path d="M150 32h26l-6 9 6 9h-26z" fill="${HOT}"/>` + arrow([122, 100], [140, 100])],
     carryStand: ["Walking while carrying a bag in each hand", () =>
       person(standS(96, { a1: [[99, 60], [100, 78]], a2: [[94, 60], [90, 78]], l1: [[101, 98], [106, 118]], l2: [[93, 98], [86, 118]] })) + bag(101, 80) + bag(88, 80) + arrow([130, 100], [152, 100])],
     liftSeat: ["Seated, lifting a bag from a stool onto the lap", () =>

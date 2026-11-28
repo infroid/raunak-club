@@ -108,7 +108,7 @@ a:hover { color: var(--rani); }
 table { border-collapse: collapse; width: 100%; font-size: 1.08rem; }
 th, td { text-align: left; padding: 0.85rem 1rem 0.85rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
 thead th { font-family: var(--display); font-size: 1.05rem; border-bottom: 2px solid var(--ink); }
-tbody th { font-family: var(--display); font-weight: 700; white-space: nowrap; }
+tbody th { font-family: var(--display); font-weight: 700; min-width: 6.5rem; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; padding-right: 0; padding-left: 1rem; }
 tr.total th, tr.total td { border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); font-weight: 700; }
 .band--peacock th, .band--peacock td { border-color: rgba(246, 248, 244, 0.3); }
@@ -306,4 +306,59 @@ html { scroll-padding-top: calc(var(--head-h, 0px) + 0.5rem); }
   .site-nav.open { display: flex; }
   .site-nav a { padding: 0.95rem 0.25rem; border-top: 1px solid var(--line); font-size: 1.15rem; }
   .site-nav a.btn { margin-top: 0.75rem; text-align: center; border-top: 2px solid var(--ink); font-size: 1.1rem; padding: 0.9rem 1rem; }
+}
+
+/* ---- Daily plan: batches, phases, contest ---- */
+.level span { font-size: 0.9rem; }
+.phase-tabs { display: flex; gap: 0.5rem; padding-top: 0.6rem; }
+.phase-tabs button { font: 600 1rem var(--body); color: var(--ink); background: transparent; border: 2px solid var(--ink); border-radius: 999px; padding: 0.35rem 1rem; min-height: 2.6rem; cursor: pointer; }
+.phase-tabs button[aria-pressed="true"] { background: var(--ink); color: var(--chalk); }
+.strip { align-items: center; }
+.strip-month { flex: 0 0 auto; font: 800 1rem var(--display); color: var(--rani); padding: 0 0.2rem 0 0.5rem; }
+.strip-month:first-child { padding-left: 0; }
+.day-btn--trial { background: var(--marigold); }
+.week-tag--hot { background: var(--rani); color: var(--white); }
+.contest { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 2px solid var(--ink); }
+.contest > div { padding: 1.1rem 1.4rem; }
+.contest > div + div { border-left: 2px solid var(--ink); background: var(--leaf); }
+.contest > div:first-child { background: var(--marigold); }
+.contest p { margin: 0; }
+.game h4 { font: 800 1.15rem/1.2 var(--display); margin: 0 0 0.35rem; letter-spacing: -0.01em; }
+.ml-name em { font-style: normal; font-weight: 400; font-size: 0.92rem; background: var(--white); border-radius: 999px; padding: 0.1rem 0.6rem; margin-left: 0.3rem; white-space: nowrap; }
+.dates { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border: 2px solid var(--ink); border-radius: 1.5rem; overflow: hidden; background: var(--white); }
+.dates li { padding: 1.5rem 1.6rem; border-right: 2px solid var(--ink); }
+.dates li:last-child { border-right: 0; }
+.dates li:first-child { background: var(--marigold); }
+.dates .when { font: 800 clamp(1.5rem, 3vw, 2rem)/1.1 var(--display); letter-spacing: -0.02em; display: block; margin-bottom: 0.4rem; }
+.dates strong { display: block; font-size: 1.15rem; margin-bottom: 0.3rem; }
+.dates p { margin: 0; }
+.price-table { margin-top: 2rem; border: 2px solid var(--ink); border-radius: 1.5rem; overflow: hidden; background: var(--white); max-width: 52rem; }
+.price-table table { font-size: 1.1rem; }
+.price-table th, .price-table td { padding: 1rem 1.2rem; border-bottom: 1px solid var(--line); }
+.price-table tr:last-child th, .price-table tr:last-child td { border-bottom: 0; }
+.price-table thead th { background: var(--ink); color: var(--chalk); border-bottom: 0; font-size: 1.05rem; }
+.price-table td.num { font: 800 clamp(1.5rem, 4vw, 2.2rem)/1 var(--display); letter-spacing: -0.02em; padding-right: 1.2rem; }
+.price-table tr.launch th, .price-table tr.launch td { background: var(--marigold); }
+.price-table th small { display: block; font-weight: 400; font-size: 0.95rem; font-family: var(--body); margin-top: 0.2rem; }
+@media (max-width: 56rem) {
+  .contest { grid-template-columns: 1fr; }
+  .contest > div + div { border-left: 0; border-top: 2px solid var(--ink); }
+  .dates { grid-template-columns: 1fr; }
+  .dates li { border-right: 0; border-bottom: 2px solid var(--ink); }
+  .dates li:last-child { border-bottom: 0; }
+  .price-table th, .price-table td { padding: 0.85rem 0.8rem; }
+}
+.price-table table { min-width: 0; }
+.price-table tbody th { min-width: 0; }
+@media (max-width: 56rem) {
+  .price-table thead th { font-size: 0.92rem; }
+  .price-table td.num { font-size: 1.45rem; padding-left: 0.4rem; padding-right: 0.8rem; }
+}
+.price-table table { table-layout: fixed; }
+.price-table thead th.num { white-space: normal; }
+.price-table th:first-child { width: 44%; }
+@media (max-width: 56rem) {
+  .price-table th:first-child { width: 40%; }
+  .price-table td.num { font-size: 1.3rem; padding-left: 0.2rem; padding-right: 0.7rem; }
+  .price-table thead th.num { padding-left: 0.2rem; padding-right: 0.7rem; }
 }

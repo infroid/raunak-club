@@ -5,7 +5,7 @@
 
 const NAV = [
   { href: "index.html", label: "Home", pages: ["index.html"] },
-  { href: "calendar.html", label: "December plan", pages: ["calendar.html"] },
+  { href: "calendar.html", label: "Daily plan", pages: ["calendar.html"] },
   { href: "index.html#safety", label: "Safety" },
   { href: "index.html#price", label: "Price" },
   { href: "franchise.html", label: "For partners", pages: ["franchise.html", "business-model.html"] },
@@ -15,7 +15,7 @@ const CTA = { href: "index.html#join", label: "Book a free trial week" };
 const FOOTER = [
   { title: "The club", links: [
     { href: "index.html", label: "Home" },
-    { href: "calendar.html", label: "December plan" },
+    { href: "calendar.html", label: "Daily plan" },
     { href: "index.html#safety", label: "Safety" },
     { href: "index.html#price", label: "Price" },
     { href: "index.html#questions", label: "Questions people ask" },

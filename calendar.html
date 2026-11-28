@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>December plan: every morning at Raunaq Club</title>
-<meta name="description" content="The day-by-day plan for December 2026 at Raunaq Club. Every game comes in an Active and a Gentle version, with pictures and step-by-step instructions.">
+<title>Daily plan: trial week and January at Raunaq Club</title>
+<meta name="description" content="The day-by-day plan at Raunaq Club: a free trial week from 25 to 31 December 2026 and every morning of January 2027. Team contests with an Active and a Gentle version, pictures and step-by-step instructions.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Lexend:wght@300..700&display=swap" rel="stylesheet">
@@ -19,53 +19,69 @@
 
 <section class="cal-hero">
   <div class="wrap">
-    <h1>December, morning by morning</h1>
-    <p class="lede">Twenty-seven mornings, 10:00 to 11:30, Monday to Saturday. Every game comes in two versions. Choose yours once and the whole month follows.</p>
+    <h1>The plan, morning by morning</h1>
+    <p class="lede">A free trial week from 25 to 31 December, then 26 mornings in January. Every morning is a team contest, and every contest has a version for each batch.</p>
 
-    <div class="level" role="group" aria-label="Choose your version">
-      <button type="button" data-level="active" aria-pressed="true"><strong>Active</strong><span>physically fit</span></button>
-      <button type="button" data-level="gentle" aria-pressed="false"><strong>Gentle</strong><span>seated or supported</span></button>
-    </div>
-    <p class="small" id="level-help" aria-live="polite"></p>
-    <p class="small">Not sure? Start with Gentle. Our physiotherapist confirms your group in your first week.</p>
+    <div class="level" id="batches" role="group" aria-label="Choose your batch"></div>
+    <p class="small" id="batch-help" aria-live="polite"></p>
+    <p class="small">Not sure which is yours? Come to either session in trial week. Our physiotherapist confirms your batch, and batches and timings are announced on 31 December.</p>
 
     <p class="cal-links">
-      <a id="gcal" href="#" target="_blank" rel="noopener">Add to Google Calendar</a>
-      <a href="raunaq-december-2026.ics">Add to Apple or Outlook calendar</a>
+      <a id="ics" href="#">Add trial week and January to Apple or Outlook calendar</a>
+      <a id="gcal" href="#" target="_blank" rel="noopener">Add January to Google Calendar</a>
     </p>
   </div>
 </section>
 
 <div class="strip-wrap" id="plan">
   <div class="wrap">
-    <div class="strip" id="strip" role="group" aria-label="Days of December"></div>
+    <div class="phase-tabs" role="group" aria-label="Jump to">
+      <button type="button" data-phase="trial" aria-pressed="false">Free trial week</button>
+      <button type="button" data-phase="jan" aria-pressed="false">January</button>
+    </div>
+    <div class="strip" id="strip" role="group" aria-label="Days"></div>
   </div>
 </div>
 
 <section class="band band--white cal-day">
   <div class="wrap" id="day">
-    <noscript><p>This page needs JavaScript to show each day. The full month is listed in the calendar file above.</p></noscript>
+    <noscript><p>This page needs JavaScript to show each day.</p></noscript>
+  </div>
+</section>
+
+<section class="band band--peacock" id="teams">
+  <div class="wrap">
+    <h2>How teams keep it fair</h2>
+    <p class="lede">The leader runs the morning and the members run the scoring. It works because nobody ever scores their own team.</p>
+    <div class="promises">
+      <div><h3>New teams every morning</h3><p>Everyone draws a ribbon from the bag: Genda, Mor, Gulab or Neem. Up to five in a team, and different team-mates every day, so nobody is ever stuck on the losing side.</p></div>
+      <div><h3>Your rivals are your umpires</h3><p>Each team names an umpire who counts, times and judges another team. An umpire&rsquo;s word is final, and umpiring earns your own team a point.</p></div>
+      <div><h3>Steady beats fast</h3><p>Points are for full, controlled movements, for beating your own best and for turning up. Nothing is scored on speed alone.</p></div>
+      <div><h3>Rest is never punished</h3><p>Anyone may call a rest for themselves or a team-mate at any time, and it never costs a point. At the end, each umpire gives one fair-play star to a rival.</p></div>
+    </div>
+    <p style="margin-top:2rem">The day&rsquo;s winning team chooses tomorrow&rsquo;s opening song. Stars for attendance, personal bests and fair play go on the wall chart, and the star of the month is named at the Fun Olympics final on 30 January.</p>
   </div>
 </section>
 
 <section class="band band--leaf">
   <div class="wrap">
-    <h2>The whole month</h2>
-    <p>Sundays are rest days. Tap any morning to open it.</p>
+    <h2>Every morning at a glance</h2>
+    <p>In January, Sundays are rest days. Tap any morning to open it.</p>
     <div id="month"></div>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap">
-    <h2>How this month was built</h2>
+    <h2>How the plan was built</h2>
     <ul class="plain">
-      <li><strong>Strength and balance three or more days a week.</strong> Mondays and Wednesdays build strength, Tuesdays and Thursdays train balance, Fridays combine them, and Saturdays are games.</li>
-      <li><strong>Moves with evidence behind them.</strong> Sit-to-stand, heel and toe raises, heel-to-toe walking, one-leg standing, sideways and backwards walking and stair climbing all come from the Otago Exercise Programme, a falls-prevention routine for older adults that has been tested in trials.<sup><a href="#cal-src">1</a></sup></li>
-      <li><strong>A little more each week.</strong> Week one teaches, week two adds a set, week three slows the tempo and narrows the stance, and week four repeats the opening tests.</li>
-      <li><strong>Nobody sits out.</strong> The Gentle version of every game is done seated or holding a chair, so both groups play in the same room at the same time.</li>
+      <li><strong>One batch, one level.</strong> Members of similar fitness play together, up to 20 in a batch, so a contest is fair and nobody is held back or left behind. A new batch opens when a level fills.</li>
+      <li><strong>Strength and balance three or more days a week.</strong> Mondays and Wednesdays build strength, Tuesdays and Thursdays train balance, Fridays combine them, and Saturdays are pure games.</li>
+      <li><strong>Moves with evidence behind them.</strong> Sit-to-stand, heel and toe raises, heel-to-toe walking, one-leg standing, sideways walking, turning and stair climbing all come from the Otago Exercise Programme, a falls-prevention routine for older adults that has been tested in trials.<sup><a href="#cal-src">1</a></sup></li>
+      <li><strong>A little more each week.</strong> January starts with two measured numbers, adds a new game each day, gets harder in week four and repeats the measurements on 28 January.</li>
+      <li><strong>Trial week is gentle on purpose.</strong> Visitors have not been screened yet, so trial games are the low-risk ones and nobody is tested.</li>
     </ul>
-    <p class="small" id="cal-src">1. National Council on Aging, <a href="https://www.ncoa.org/article/evidence-based-program-otago-exercise-program">Otago Exercise Program</a>. This plan is a guide for group sessions led by trained staff. Our physiotherapist reviews it and sets each member&rsquo;s level. Check with your own doctor before starting any exercise.</p>
+    <p class="small" id="cal-src">1. National Council on Aging, <a href="https://www.ncoa.org/article/evidence-based-program-otago-exercise-program">Otago Exercise Program</a>. This plan is a guide for group sessions led by trained staff. Our physiotherapist reviews it and sets each member&rsquo;s batch. Check with your own doctor before starting any exercise.</p>
   </div>
 </section>
 
@@ -73,7 +89,7 @@
 
 <site-footer></site-footer>
 
-<script src="assets/december.js"></script>
+<script src="assets/plan.js"></script>
 <script src="assets/figures.js"></script>
 <script src="assets/calendar.js"></script>
 </body>
