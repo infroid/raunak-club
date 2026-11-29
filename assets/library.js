@@ -22,28 +22,6 @@
       </div>`).join("");
     $("#level-rules").innerHTML = LIBRARY.rules.map((r) => `<li>${esc(r)}</li>`).join("");
 
-    const c = LIBRARY.check;
-    $("#check-intro").textContent = c.intro;
-    $("#check-qs").innerHTML = c.questions.map((q, i) => `
-      <fieldset class="check-q">
-        <legend>${i + 1}. ${esc(q.q)}</legend>
-        <label><input type="radio" name="${q.id}" value="yes"> Yes</label>
-        <label><input type="radio" name="${q.id}" value="no"> No</label>
-      </fieldset>`).join("");
-    $("#check").addEventListener("change", () => {
-      const answers = Object.fromEntries(c.questions.map((q) => [q.id, (document.querySelector(`input[name="${q.id}"]:checked`) || {}).value]));
-      // Questions are in order of priority: the first answer that points to a level decides it.
-      const hit = (q) => (answers[q.id] === "yes" && q.ifYes) || (answers[q.id] === "no" && q.ifNo);
-      const first = c.questions.find(hit);
-      const done = c.questions.every((q) => answers[q.id]);
-      const result = first && c.questions.slice(0, c.questions.indexOf(first)).every((q) => answers[q.id])
-        ? hit(first) : done ? c.otherwise : null;
-      const out = $("#check-result");
-      if (!result) { out.innerHTML = ""; return; }
-      const l = LIBRARY.levels.find((x) => x.id === result);
-      out.innerHTML = `<p>Start at <strong>${esc(l.name)}</strong> (${esc(l.plain.toLowerCase())}). <button type="button" class="link-btn" data-level="${l.id}" data-show="1">Show me every activity at ${esc(l.name)}</button></p>`;
-    });
-    document.addEventListener("click", (e) => { if (e.target.closest("[data-show]")) $("#library-top").scrollIntoView(); });
   }
 
   /* ---- Filters ---- */

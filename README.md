@@ -4,9 +4,13 @@ Static site for Raunaq Club, a daily morning activity club for people over 50, r
 
 | Page | Audience |
 | --- | --- |
-| `index.html` | Members and their families (the main site) |
+| `index.html` | Members and their families (short home page) |
+| `safety.html` | How every fitness level is looked after, what to bring |
+| `pricing.html` | Fees, offers and the family section |
+| `join.html` | Book a free trial week (WhatsApp hand-over form) |
+| `assessment.html` | The fitness check: questions and tests that suggest a level |
 | `calendar.html` | The daily plan: free trial week and January, every part of the morning at your level |
-| `activities.html` | The activity library: every contest, warm-up and cool-down at three levels, with filters and a level self-check |
+| `activities.html` | The activity library: every contest, warm-up and cool-down at three levels, with filters |
 | `franchise.html` | People who want to run a club in their society |
 | `business-model.html` | Business model analysis with draft-vs-market costs (set to `noindex`) |
 
@@ -78,6 +82,6 @@ Every cost, the list price, the batch size, the royalty rate and the collection 
 1. "Raunaq Club" is a working name. Check trademark and domain availability.
 2. Batch start times in `assets/plan.js` (8:30 and 10:30) are provisional.
 3. Franchise terms and the royalty rate are proposals.
-4. The safety section states commitments (physiotherapist, three CPR-trained staff, screening). Have them in place before the trial week.
+4. The site promises a physiotherapist who confirms each member's level, and a leader with two helpers. Have them in place before the trial week. By decision, the site makes no claims about medical staff, CPR or first-aid certification, or nearby hospitals.
 5. Have a physiotherapist review the activities in `activities/` (all three levels) before the first session.
 6. Add a privacy policy before collecting health information.

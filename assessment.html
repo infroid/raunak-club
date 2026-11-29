@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fitness check: find your level at Raunaq Club</title>
+<meta name="description" content="A five-minute fitness check you can do at home: a few health questions, two simple tests and three everyday questions. It suggests your Raunaq Club level, Active, Steady or Gentle, straight away.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Lexend:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/layout.js"></script>
+</head>
+<body>
+
+<site-header></site-header>
+
+<main id="main">
+
+<section class="cal-hero">
+  <div class="wrap">
+    <h1>Find your level in five minutes</h1>
+    <p class="lede">A few questions and two simple tests, done at home with a family member. You see your suggested level straight away.</p>
+    <p class="small">Your answers stay on this page unless you send them to us on WhatsApp.</p>
+  </div>
+</section>
+
+<section class="band band--white assess">
+  <div class="wrap">
+    <form id="assess" class="assess-form" novalidate>
+      <noscript><p>This page needs JavaScript to work out your level.</p></noscript>
+      <fieldset class="assess-part" id="part-screen"></fieldset>
+      <fieldset class="assess-part" id="part-tests"></fieldset>
+      <p class="assess-progress" id="progress" aria-live="polite"></p>
+      <button type="submit" class="btn">See my level</button>
+    </form>
+    <div id="result" class="assess-result" tabindex="-1" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="band band--leaf">
+  <div class="wrap">
+    <h2>How the check works</h2>
+    <ul class="plain">
+      <li><strong>The tests are the ones clinics use.</strong> The chair stand and balance tests follow CDC standards.</li>
+      <li><strong>Each answer earns points.</strong> Your total suggests Active, Steady or Gentle.</li>
+      <li><strong>The physiotherapist has the final word.</strong> <span id="final-note"></span></li>
+      <li><strong>Your level can change.</strong> You can move up as you get stronger. See <a href="activities.html">every activity at all three levels</a>.</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<site-footer></site-footer>
+
+<script src="assets/activities.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/assessment.js"></script>
+</body>
+</html>
