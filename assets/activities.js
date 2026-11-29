@@ -694,8 +694,8 @@ const LIBRARY = {
    ],
    "contest": {
     "teams": 2,
-    "play": "Each team learns a four-count pattern, then performs it together to a song. Points for keeping time, for every player taking part, and for one new move the team invents.",
-    "fair": "The other team’s captain and the leader score each performance out of ten together."
+    "play": "Each team learns a four-count pattern, then performs it together to a song. Every player scores one point for each verse they keep time, at any level. The team earns two bonus points for one new move it invents.",
+    "fair": "The other team’s captain and the leader agree on each verse’s points together."
    },
    "levels": {
     "active": {
@@ -708,7 +708,7 @@ const LIBRARY = {
       "Change partners at the end of each verse by stepping one place along the line."
      ],
      "dose": "Three songs of three to four minutes.",
-     "score": "The team score counts every player who keeps time, at any level, equally."
+     "score": "One point for each verse you keep time. The same at every level."
     },
     "steady": {
      "title": "Standing on the spot",
@@ -720,7 +720,7 @@ const LIBRARY = {
       "Sit for a verse whenever you want."
      ],
      "dose": "Three songs of three to four minutes.",
-     "score": "Same as Active: one point for each verse in time."
+     "score": "One point for each verse you keep time. The same at every level."
     },
     "gentle": {
      "title": "Seated dandiya",
@@ -732,7 +732,7 @@ const LIBRARY = {
       "Seated players change partners by the standing players moving, not you."
      ],
      "dose": "Three songs of three to four minutes.",
-     "score": "Same as Active: one point for each verse in time."
+     "score": "One point for each verse you keep time. The same at every level."
     }
    },
    "cues": [
@@ -2516,7 +2516,7 @@ const LIBRARY = {
     }
    },
    "cues": [
-    "If you are short of breath, sing softer, not stop marching.",
+    "If you feel short of breath, slow down or sit and rest. You can keep singing from your chair.",
     "Help each other with the words."
    ],
    "safety": "Breathing should stay easy enough to sing.",
