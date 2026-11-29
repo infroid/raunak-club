@@ -76,7 +76,7 @@
   .brand .deva { color: var(--rani); font-size: 16pt; }
   .where { font: 600 11pt/1 var(--body); border: 0.6mm solid var(--ink); border-radius: 99px; padding: 2.4mm 4.2mm; }
 
-  .hero-grid { display: grid; grid-template-columns: 1fr 70mm; gap: 6mm; align-items: center; margin-top: 7mm; }
+  .hero-grid { display: grid; grid-template-columns: 1fr 76mm; gap: 6mm; align-items: center; margin-top: 7mm; }
   .hero h1 { font-size: 37pt; font-weight: 800; letter-spacing: -0.035em; line-height: 0.98; }
   .hero h1 em { font-style: normal; color: var(--white); white-space: nowrap;
     background: linear-gradient(var(--rani), var(--rani)) no-repeat 0 92% / 100% 0.16em; padding-bottom: 0.04em; }
@@ -84,11 +84,7 @@
   .meaning { margin-top: 4.5mm; font-size: 11pt; border-left: 1.2mm solid var(--ink); padding-left: 3mm; max-width: 104mm; }
 
 
-  .hero-qr { background: var(--white); border: 0.7mm solid var(--ink); border-radius: 5mm; padding: 4mm 4mm 4.2mm; text-align: center; }
-  .hero-qr img { display: block; width: 60mm; height: 60mm; margin: 3mm auto 2.6mm; }
-  .hq-title { font: 800 13pt/1.1 var(--display); letter-spacing: -0.01em; }
-  .hq-url { font: 700 11pt/1.2 var(--body); color: var(--peacock); }
-  .hq-sub { font-size: 9.5pt; line-height: 1.3; margin-top: 1.2mm; }
+  .art { display: block; width: 76mm; height: auto; border: 0.7mm solid var(--ink); border-radius: 6mm; }
   .sticker {
     position: absolute; right: calc(var(--bleed) + 9mm); bottom: -33mm; z-index: 3;
     width: 36mm; height: 36mm; border-radius: 50%;
@@ -129,9 +125,9 @@
   .day h3 { font-size: 13.5pt; font-weight: 800; margin-top: 1.4mm; }
   .day p { font-size: 10pt; line-height: 1.35; margin-top: 1.3mm; }
   .day:nth-child(3) { background: var(--marigold); }
-  .rest { font-size: 10.5pt; margin-top: 3.5mm; }
+  .rest { font-size: 10.5pt; margin-top: 2.8mm; }
 
-  .back-main { flex: 1; padding-top: 6mm; display: flex; flex-direction: column; gap: 6mm; }
+  .back-main { flex: 1; padding-top: 5.5mm; display: flex; flex-direction: column; gap: 5.5mm; }
   .levels { display: grid; grid-template-columns: 42mm 1fr 1fr 1fr; border: 0.6mm solid var(--ink); border-radius: 4mm; overflow: hidden; background: var(--white); }
   .levels > div { padding: 3.2mm 3.6mm; border-left: 0.6mm solid var(--ink); }
   .levels > div:first-child { border-left: 0; background: var(--ink); color: var(--chalk); display: flex; flex-direction: column; justify-content: center; }
@@ -162,14 +158,14 @@
   .price .note { font-size: 9.5pt; line-height: 1.35; padding: 2.6mm 4.5mm 3.2mm; background: var(--leaf); border-top: 0.3mm solid var(--line); }
 
   .cta { background: var(--peacock); color: var(--chalk); padding-top: 6.5mm; padding-bottom: calc(var(--bleed) + 7mm); }
-  .cta-grid { display: grid; grid-template-columns: 1fr auto auto; gap: 5mm; align-items: center; }
+  .cta-grid { display: grid; grid-template-columns: 1fr auto auto; gap: 4mm; align-items: center; }
   .cta h2 { font-size: 20pt; color: var(--white); margin: 0; }
   .cta h2 span { color: var(--marigold); }
   .cta p { font-size: 11pt; line-height: 1.42; margin-top: 2.6mm; max-width: 92mm; }
   .cta .phone { font: 800 19pt/1 var(--display); color: var(--marigold); margin-top: 3.5mm; letter-spacing: -0.01em; }
   .cta .phone small { font: 500 10.5pt var(--body); color: var(--chalk); letter-spacing: 0; margin-left: 1mm; }
-  .qr { text-align: center; width: 34mm; align-self: start; }
-  .qr .box { background: var(--white); border-radius: 3mm; padding: 2.8mm; width: 31mm; margin-inline: auto; }
+  .qr { text-align: center; width: 40mm; align-self: start; }
+  .qr .box { background: var(--white); border-radius: 3mm; padding: 3mm; width: 38mm; margin-inline: auto; }
   .qr img { display: block; width: 100%; height: auto; }
   .qr .lbl { white-space: nowrap; font: 700 10pt/1.2 var(--body); margin-top: 2.2mm; }
   .qr .sub { font-size: 8.5pt; line-height: 1.25; opacity: 0.88; margin-top: 0.5mm; }
@@ -204,12 +200,7 @@
         <p class="meaning"><strong>Raunaq</strong> <span class="deva" lang="hi">(रौनक़)</span> means the joy and liveliness of a happy home. Monday to Saturday, from 1 Jan 2027.</p>
       </div>
 
-      <div class="hero-qr">
-        <div class="hq-title">Scan to visit our website</div>
-        <img src="qr-website.svg" alt="QR code for raunaq-club.infroid.in">
-        <div class="hq-url">raunaq-club.infroid.in</div>
-        <div class="hq-sub">See the daily plan and fees, and book your free trial.</div>
-      </div>
+      <img class="art" src="hero-art.svg" alt="Three neighbours playing balloon volleyball at sunrise">
     </div>
 
     <div class="sticker"><div><b>FREE<br>trial week</b><span>25 to 31 Dec</span></div></div>

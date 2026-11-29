@@ -8,12 +8,13 @@ Two-sided A4 pamphlet for circulating in Santur Aspira before enrolment opens on
 | `raunaq-club-pamphlet-A4.pdf` | Trimmed A4 (210 x 297 mm). For an office printer, WhatsApp or email. |
 | `preview-front.png`, `preview-back.png` | Quick look at each side, 150 dpi. |
 | `pamphlet.html` | The source. Edit text here, then rebuild. |
-| `qr-whatsapp.svg`, `qr-website.svg` | QR codes (vector). |
+| `hero-art.svg` | Front illustration: neighbours playing balloon volleyball at sunrise (original vector art, site palette). |
+| `qr-whatsapp.svg`, `qr-website.svg` | QR codes on the back, 32 mm each (vector). |
 | `fonts/` | Bricolage Grotesque, Lexend and Anek Devanagari (SIL Open Font License, from Google Fonts), so the build works offline. |
 
 ## Print notes
 
-- Everything is vector: text stays text (fonts embedded), shapes and QR codes are paths. No raster images, so it prints sharp at 300 dpi and above.
+- Everything is vector: text stays text (fonts embedded); the illustration, shapes and QR codes are paths. No raster images, so it prints sharp at 300 dpi and above.
 - Text sits at least 11 mm inside the trim edge at the sides. Body text is 10 to 13.5 pt, headings 14 to 40 pt, for readers over 50.
 - Colours are the website's (marigold `#f5b301`, peacock `#0b5c5e`, ink `#102a2b`, rani `#b8245e`). The PDF is RGB; ask the printer to convert to CMYK and to send a proof, because marigold can print slightly duller.
 - Suggested paper: 130 to 170 gsm matt or silk art paper.
@@ -21,7 +22,7 @@ Two-sided A4 pamphlet for circulating in Santur Aspira before enrolment opens on
 ## What it links to
 
 - WhatsApp QR: opens a chat with 98184 40694 (the number in `assets/site.js`) with "Namaste! I want to join the Raunaq Club free trial week." filled in.
-- Website QR (large, on the front; also on the back): `https://raunaq-club.infroid.in`. 60 mm wide, error correction level Q.
+- Website QR (back): `https://raunaq-club.infroid.in`, error correction level Q.
 
 If the number or domain changes, regenerate the QR codes (Python, `pip install segno`):
 
