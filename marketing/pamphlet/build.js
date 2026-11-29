@@ -39,7 +39,13 @@ const src = "file://" + path.join(here, "pamphlet.html");
   const frames = await page.$$(".frame");
   const names = ["preview-front.png", "preview-back.png"];
   for (let i = 0; i < frames.length; i++) {
-    await frames[i].screenshot({ path: path.join(here, names[i]) });
+    // Clip to whole CSS pixels inside the side, so no sliver of the other side shows.
+    const b = await frames[i].boundingBox();
+    const x = Math.ceil(b.x), y = Math.ceil(b.y);
+    await page.screenshot({
+      path: path.join(here, names[i]), fullPage: true,
+      clip: { x, y, width: Math.floor(b.x + b.width) - x, height: Math.floor(b.y + b.height) - y - 1 },
+    });
     console.log("wrote", names[i]);
   }
   await browser.close();
