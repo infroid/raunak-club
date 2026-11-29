@@ -78,6 +78,6 @@ Every cost, the list price, the batch size, the royalty rate and the collection 
 1. "Raunaq Club" is a working name. Check trademark and domain availability.
 2. Batch start times in `assets/plan.js` (8:30 and 10:30) are provisional.
 3. Franchise terms and the royalty rate are proposals.
-4. The safety section states commitments (physiotherapist, three CPR-trained staff, screening). Have them in place before the trial week.
+4. The site promises a physiotherapist who confirms each member's level, and a leader with two helpers. Have them in place before the trial week. By decision, the site makes no claims about medical staff, CPR or first-aid certification, or nearby hospitals.
 5. Have a physiotherapist review the activities in `activities/` (all three levels) before the first session.
 6. Add a privacy policy before collecting health information.
