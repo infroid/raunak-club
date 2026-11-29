@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Activities at three levels: Raunaq Club</title>
+<meta name="description" content="Every Raunaq Club contest, warm-up and cool-down, each in an Active, a Steady and a Gentle version, with pictures, step-by-step instructions, how much to do and how to stay safe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Lexend:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/layout.js"></script>
+</head>
+<body>
+
+<site-header></site-header>
+
+<main id="main">
+
+<section class="cal-hero lib-hero">
+  <div class="wrap">
+    <h1>Every activity, at three levels</h1>
+    <p class="lede">One batch holds neighbours of every fitness. So every contest, warm-up and cool-down is written three times, and each version earns your team the same points.</p>
+    <div class="lvl-cards" id="level-cards"></div>
+  </div>
+</section>
+
+<section class="band band--white lib-check" id="levels">
+  <div class="wrap lib-check-grid">
+    <form id="check" class="check" onsubmit="return false">
+      <h2>Which level are you?</h2>
+      <p id="check-intro"></p>
+      <div id="check-qs"></div>
+      <div id="check-result" aria-live="polite"></div>
+    </form>
+    <div>
+      <h2>How levels work</h2>
+      <ul class="plain" id="level-rules"></ul>
+    </div>
+  </div>
+</section>
+
+<div class="lib-bar" id="library-top">
+  <div class="wrap">
+    <div class="lib-bar-row">
+      <div class="seg" id="f-type" role="group" aria-label="Kind of activity"></div>
+      <label class="lib-search"><span class="sr">Search activities</span><input type="search" id="f-q" placeholder="Search: chair, balance, band…" autocomplete="off"></label>
+    </div>
+    <div class="lib-bar-row">
+      <div class="chips chips--filter" id="f-focus" role="group" aria-label="Focus"></div>
+    </div>
+    <div class="lib-bar-row lib-bar-level"><span>Show cards for</span><div id="f-level"></div></div>
+  </div>
+</div>
+
+<section class="band lib-list">
+  <div class="wrap" id="library">
+    <noscript><p>This page needs JavaScript to show the activities.</p></noscript>
+  </div>
+</section>
+
+<section class="band band--leaf">
+  <div class="wrap">
+    <h2>How the activities were chosen</h2>
+    <ul class="plain">
+      <li><strong>Strength and balance with trial evidence.</strong> Sit-to-stand, heel and toe raises, heel-to-toe walking, one-leg standing, sideways walking and stair climbing come from the Otago Exercise Programme. Balance and functional exercise like this cut falls in older people by about a quarter in a Cochrane review of 108 trials.</li>
+      <li><strong>Measured the way clinics measure.</strong> The chair-rise count and the statue holds follow the CDC&rsquo;s 30-second chair stand and 4-stage balance test, so your numbers mean something to your doctor.</li>
+      <li><strong>Enough to count.</strong> WHO advises older adults to do strength work on two or more days a week and balance work on three or more. The month&rsquo;s plan does both.</li>
+      <li><strong>Effort you can talk through.</strong> Every level has an effort target out of ten. If you can&rsquo;t talk, slow down or drop a level.</li>
+    </ul>
+    <p class="small">Each activity lists its sources under &ldquo;Where this comes from&rdquo;. This is a guide for group sessions led by trained staff. Our physiotherapist reviews it and confirms each member&rsquo;s level. Check with your own doctor before starting any exercise.</p>
+  </div>
+</section>
+
+</main>
+
+<site-footer></site-footer>
+
+<script src="assets/activities.js"></script>
+<script src="assets/figures.js"></script>
+<script src="assets/activity-view.js"></script>
+<script src="assets/library.js"></script>
+</body>
+</html>

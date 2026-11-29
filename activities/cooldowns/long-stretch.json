@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema.json",
+  "name": "Long stretch",
+  "summary": "Eight slow stretches from neck to ankles, each held long enough to work.",
+  "focus": [
+    "mobility",
+    "relaxation"
+  ],
+  "sources": [
+    "who"
+  ],
+  "kit": [
+    "Quiet music",
+    "A chair for each player"
+  ],
+  "levels": {
+    "active": {
+      "title": "Standing and seated mix",
+      "steps": [
+        "Standing: calf stretch at the wall, hip-flexor stretch in a split stance holding the chair, side bend.",
+        "Seated: hamstrings, chest, upper back, neck, wrists.",
+        "Breathe slowly; ease further on the out-breath."
+      ],
+      "dose": "Eight stretches, each held for 20 to 30 seconds."
+    },
+    "steady": {
+      "title": "Mostly seated, two standing",
+      "steps": [
+        "Standing holding the chair: calf stretch and side bend.",
+        "Seated: hamstrings, chest, upper back, neck, wrists, ankles.",
+        "Breathe slowly."
+      ],
+      "dose": "Eight stretches, each held for 20 seconds."
+    },
+    "gentle": {
+      "title": "All seated",
+      "steps": [
+        "Seated: neck, shoulders, chest, upper back.",
+        "Seated: a gentle twist holding the chair back.",
+        "Seated: hamstrings with the heel on the floor, then ankles and wrists."
+      ],
+      "dose": "Eight stretches, each held for 20 seconds."
+    }
+  },
+  "cues": [
+    "A stretch is a gentle pull, never pain.",
+    "No bouncing."
+  ],
+  "safety": "Hip replacement: avoid crossing your legs or bending far forward from the hip."
+}

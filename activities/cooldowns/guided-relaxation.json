@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema.json",
+  "name": "Guided relaxation",
+  "summary": "Five quiet minutes, relaxing the body from toes to forehead.",
+  "focus": [
+    "relaxation",
+    "breathing"
+  ],
+  "sources": [],
+  "kit": [
+    "Quiet music"
+  ],
+  "levels": {
+    "active": {
+      "title": "Seated relaxation",
+      "steps": [
+        "Sit back, feet flat, hands on your thighs, eyes closed if comfortable.",
+        "Follow the leader’s voice from toes to forehead, softening each part.",
+        "Finish with three deep breaths and a stretch before standing."
+      ],
+      "dose": "Five minutes."
+    },
+    "steady": {
+      "title": "Seated relaxation",
+      "steps": [
+        "Sit back with your feet flat.",
+        "Follow the leader from toes to forehead.",
+        "Three deep breaths, then wiggle fingers and toes before standing slowly."
+      ],
+      "dose": "Five minutes."
+    },
+    "gentle": {
+      "title": "Seated relaxation",
+      "steps": [
+        "Sit back with a cushion behind you if you like.",
+        "Follow the leader from toes to forehead.",
+        "Three deep breaths, then wait for an assistant before you stand."
+      ],
+      "dose": "Five minutes."
+    }
+  },
+  "cues": [
+    "Let the chair hold you."
+  ],
+  "safety": "Stand up slowly afterwards; blood pressure can dip after relaxing."
+}

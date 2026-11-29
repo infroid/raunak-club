@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "name": "Four-station final",
+  "summary": "Everything from three weeks, put together.",
+  "focus": [
+    "strength",
+    "balance",
+    "stamina"
+  ],
+  "sources": [
+    "otago"
+  ],
+  "kit": [
+    "Chairs",
+    "A clear wall",
+    "A taped line",
+    "Bands"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "Four teams, four stations, two rounds. Every player does their own level’s version. Reps are counted aloud as one team total and the highest grand total wins.",
+    "fair": "At each station an umpire from the team behind you counts, and ignores rushed or half reps."
+  },
+  "levels": {
+    "active": {
+      "title": "Standing stations",
+      "art": "sideStep",
+      "steps": [
+        "Station one: sit-to-stand, arms crossed.",
+        "Station two: heel-to-toe stand, hand hovering over the chair.",
+        "Station three: wall push-ups at arm’s length.",
+        "Station four: side steps along the chair row. One minute at each."
+      ],
+      "dose": "Two rounds of all four."
+    },
+    "steady": {
+      "title": "Supported stations",
+      "art": "sideStepChair",
+      "steps": [
+        "Station one: sit-to-stand, hands on thighs.",
+        "Station two: heel-to-toe stand, fingertips on the chair.",
+        "Station three: close-in wall push-ups.",
+        "Station four: side steps holding the chairs. One minute at each."
+      ],
+      "dose": "Two rounds of all four."
+    },
+    "gentle": {
+      "title": "Seated and supported stations",
+      "art": "seatedMarch",
+      "steps": [
+        "Station one: seated marching.",
+        "Station two: seated heel and toe lifts.",
+        "Station three: seated band row.",
+        "Station four: stand holding the chair, feet together, for as long as is comfortable."
+      ],
+      "dose": "Two rounds of all four."
+    }
+  },
+  "cues": [
+    "Take the rest minute. It is part of the exercise."
+  ],
+  "safety": "You should be able to talk throughout. Drop a level at any station if you need to."
+}

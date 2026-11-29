@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema.json",
+  "name": "Humming-bee breath",
+  "summary": "Bhramari: a long humming out-breath that slows the heart and settles the mind.",
+  "focus": [
+    "breathing",
+    "relaxation",
+    "mobility"
+  ],
+  "sources": [],
+  "kit": [],
+  "levels": {
+    "active": {
+      "title": "Bhramari, then back stretches",
+      "steps": [
+        "Sit tall, eyes closed. Breathe in through the nose.",
+        "Hum softly like a bee as you breathe out, as long as is comfortable.",
+        "Then standing: a gentle back extension with hands on hips, and a hamstring stretch at the chair."
+      ],
+      "dose": "Five to seven rounds, then each stretch held for 20 seconds."
+    },
+    "steady": {
+      "title": "Bhramari, then chair stretches",
+      "steps": [
+        "Sit tall and hum on the out-breath, five rounds.",
+        "Seated: lean forward gently over your knees to stretch the back.",
+        "Seated: straighten one leg, heel on the floor, and lean forward a little for the hamstring."
+      ],
+      "dose": "Five rounds, then each stretch held for 20 seconds."
+    },
+    "gentle": {
+      "title": "Bhramari, seated",
+      "steps": [
+        "Sit back in the chair, eyes closed if comfortable.",
+        "Hum softly on the out-breath, five rounds.",
+        "Seated: slow shoulder rolls and a gentle twist, holding the chair back."
+      ],
+      "dose": "Five rounds."
+    }
+  },
+  "cues": [
+    "Hum, don’t force. The sound should be soft."
+  ],
+  "safety": "Fingers may rest lightly on the ears, never pressing. Skip it with an ear infection."
+}

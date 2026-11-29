@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema.json",
+  "name": "Patang pull",
+  "summary": "Pull the band as if hauling in a kite string: upper-back and arm strength for posture, reaching and carrying.",
+  "focus": [
+    "strength"
+  ],
+  "sources": [
+    "who"
+  ],
+  "kit": [
+    "Resistance bands: medium (Active), light (Steady and Gentle)"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "A relay through three pulls. Each clean set passes the band to the next player, and the first team through twice wins. Sets are shorter at gentler levels, so every player takes about the same time.",
+    "fair": "The rival umpire counts the reps and sends back any set done with a jerk."
+  },
+  "levels": {
+    "active": {
+      "title": "Standing band set",
+      "art": "bandPullStand",
+      "steps": [
+        "Pull-apart: hold a medium band at chest height and pull your hands wide, squeezing your shoulder blades. Ten times.",
+        "Row: a partner holds the middle, you pull both ends to your ribs. Ten times.",
+        "Curl: stand on the band and curl both hands to your shoulders. Ten times.",
+        "Swap with your partner."
+      ],
+      "dose": "Two rounds of all three."
+    },
+    "steady": {
+      "title": "Stand and sit band set",
+      "art": "bandPullStand",
+      "steps": [
+        "Pull-apart, standing in front of your chair with a light band. Ten times.",
+        "Row, seated: loop the band round your feet and pull back to your ribs. Ten times.",
+        "Curl, seated: sit on the band and curl both hands. Ten times.",
+        "Rest between each."
+      ],
+      "dose": "Two rounds of all three."
+    },
+    "gentle": {
+      "title": "Seated band set",
+      "art": "bandPullSeat",
+      "steps": [
+        "Pull-apart: hold a light band at chest height and pull your hands wide. Eight times.",
+        "Row: loop the band round your feet and pull back to your ribs. Eight times.",
+        "Curl: sit on the band and curl one hand at a time. Eight times.",
+        "Rest between each."
+      ],
+      "dose": "Two rounds of all three."
+    }
+  },
+  "cues": [
+    "Pull for two, return for two. Don’t let the band snap back.",
+    "Shoulders down away from your ears."
+  ],
+  "safety": "Check the band for nicks before you start. Keep it away from your face."
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "name": "Clock reach",
+  "summary": "Balance while reaching, for stepping round obstacles and reaching a shelf.",
+  "focus": [
+    "balance",
+    "mobility"
+  ],
+  "sources": [
+    "otago"
+  ],
+  "kit": [
+    "A chair for each player",
+    "A chalk or tape clock face on the floor"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "The caller shouts a time: ‘three o’clock!’ Everyone taps it at their own level. Slow and exact wins.",
+    "fair": "Each umpire watches one rival and awards a point for the right number tapped without a wobble or a grab at the chair."
+  },
+  "levels": {
+    "active": {
+      "title": "Standing clock, one hand",
+      "art": "clockStand",
+      "steps": [
+        "Stand in the middle of the clock with one hand on your chair.",
+        "Stand on your left leg and tap your right toes at 12 o’clock, then back to centre.",
+        "Tap at 3 o’clock, then at 6 o’clock.",
+        "Change legs and tap at 12, 9 and 6."
+      ],
+      "dose": "Five rounds on each leg.",
+      "harder": "Fingertips only on the chair."
+    },
+    "steady": {
+      "title": "Standing clock, short reach",
+      "art": "clockStand",
+      "steps": [
+        "Stand in the middle of a smaller clock with both hands on your chair.",
+        "Tap your right toes at 12 o’clock and back.",
+        "Tap at 3 o’clock and back. Skip 6 o’clock; that is a backward reach.",
+        "Change feet and tap 12 and 9."
+      ],
+      "dose": "Five rounds with each foot.",
+      "harder": "Add 6 o’clock with an assistant behind you."
+    },
+    "gentle": {
+      "title": "Seated clock",
+      "art": "clockSeat",
+      "steps": [
+        "Sit at the front of your chair with the clock under your feet.",
+        "Reach your right foot to tap 12 o’clock, then back.",
+        "Tap 3 o’clock, then as far round as is comfortable.",
+        "Change feet and tap 12 and 9."
+      ],
+      "dose": "Five rounds with each foot."
+    }
+  },
+  "cues": [
+    "Tap lightly, like touching a hot pan.",
+    "Stand tall on the standing leg."
+  ],
+  "safety": "No weight goes onto the reaching foot."
+}

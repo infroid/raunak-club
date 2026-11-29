@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema.json",
+  "name": "Fun Olympics final",
+  "summary": "Three favourite games, team scores and medals. Families are invited.",
+  "focus": [
+    "coordination",
+    "mobility",
+    "mind"
+  ],
+  "sources": [],
+  "kit": [
+    "Balloons",
+    "Bean bags and buckets",
+    "Soft balls",
+    "Medals"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "Three events, team scores added up. Every level’s points count the same. Medals for everyone, a trophy for the winners and a star of the month.",
+    "fair": "Each event is umpired by the two teams not playing in it."
+  },
+  "levels": {
+    "active": {
+      "title": "Standing events",
+      "art": "balloonStand",
+      "steps": [
+        "Event one: balloon volleyball, back row standing.",
+        "Event two: target toss from the standing line, stepping through.",
+        "Event three: pass-it-on relay, standing with overhead passes.",
+        "Each team must field every member at least once."
+      ],
+      "dose": "Ten minutes for each event."
+    },
+    "steady": {
+      "title": "Supported events",
+      "art": "tossStand",
+      "steps": [
+        "Event one: balloon volleyball, back row standing at a chair.",
+        "Event two: target toss from the closer line, beside a chair.",
+        "Event three: pass-it-on relay, side passes only.",
+        "Sit whenever you like; your points still count."
+      ],
+      "dose": "Ten minutes for each event."
+    },
+    "gentle": {
+      "title": "Seated events",
+      "art": "balloonSeat",
+      "steps": [
+        "Event one: balloon volleyball, front row seated.",
+        "Event two: target toss from a chair, a metre closer.",
+        "Event three: pass-it-on relay, seated.",
+        "Seated points count exactly the same as standing points."
+      ],
+      "dose": "Ten minutes for each event."
+    }
+  },
+  "cues": [
+    "Cheer for the other teams too."
+  ],
+  "safety": "Excitement makes people forget their limits. Assistants call time-outs freely."
+}

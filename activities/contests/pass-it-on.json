@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema.json",
+  "name": "Pass-it-on relay",
+  "summary": "Shoulder reach and trunk rotation, with team spirit.",
+  "focus": [
+    "mobility",
+    "coordination"
+  ],
+  "sources": [],
+  "kit": [
+    "Two soft balls",
+    "A chair behind every player"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "The ball travels down the line and back. Every player has a chair behind them; Gentle players sit, the others stand. Three races. A dropped ball restarts from the player who dropped it.",
+    "fair": "A rival umpire walks the line and checks that every player handles the ball."
+  },
+  "levels": {
+    "active": {
+      "title": "Standing, overhead and twist",
+      "art": "relayStand",
+      "steps": [
+        "Stand in front of your chair, feet wide.",
+        "Pass the ball backwards overhead to the person behind.",
+        "On the next race, turn at the waist and pass it to the side.",
+        "Keep your feet still; turn from your middle."
+      ],
+      "dose": "Three races."
+    },
+    "steady": {
+      "title": "Standing, side pass only",
+      "art": "relayStand",
+      "steps": [
+        "Stand in front of your chair, feet wide.",
+        "Pass the ball at chest height, turning gently at the waist.",
+        "Skip the overhead pass: hand it to the side instead.",
+        "Sit down whenever you like and keep passing."
+      ],
+      "dose": "Three races."
+    },
+    "gentle": {
+      "title": "Seated line",
+      "art": "relaySeat",
+      "steps": [
+        "Sit tall at the front of your chair.",
+        "Take the ball at chest height and lift it overhead if your shoulders allow, or pass it to the side.",
+        "Turn at the waist slowly, both feet flat.",
+        "An assistant carries the ball back to the front."
+      ],
+      "dose": "Three races."
+    }
+  },
+  "cues": [
+    "Slow hands win this race.",
+    "Turn your chest, not just your arms."
+  ],
+  "safety": "No bending down and no fast twisting. Back pain or a recent spinal operation: side passes only, small turns."
+}

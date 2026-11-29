@@ -1,0 +1,10 @@
+{
+  "$comment": "Evidence an activity can cite by key in its \"sources\" list.",
+  "sources": {
+    "otago": { "label": "Otago Exercise Programme: strength and balance moves for falls prevention (National Council on Aging)", "url": "https://www.ncoa.org/article/evidence-based-program-otago-exercise-program" },
+    "steadi": { "label": "CDC STEADI: the 30-second chair stand and the 4-stage balance test", "url": "https://www.cdc.gov/steadi/" },
+    "cochrane": { "label": "Sherrington C et al. Exercise for preventing falls in older people living in the community. Cochrane Review, 2019", "url": "https://pubmed.ncbi.nlm.nih.gov/30703272/" },
+    "who": { "label": "WHO guidelines on physical activity and sedentary behaviour, 2020: strength on 2 or more days and balance on 3 or more days a week for older adults", "url": "https://www.who.int/publications/i/item/9789240015128" },
+    "taichi": { "label": "Li F et al. Tai chi and fall reductions in older adults: a randomised controlled trial. J Gerontol A, 2005", "url": "https://doi.org/10.1093/gerona/60.2.187" }
+  }
+}

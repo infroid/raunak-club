@@ -6,6 +6,7 @@
 const NAV = [
   { href: "index.html", label: "Home", pages: ["index.html"] },
   { href: "calendar.html", label: "Daily plan", pages: ["calendar.html"] },
+  { href: "activities.html", label: "Activities", pages: ["activities.html"] },
   { href: "index.html#safety", label: "Safety" },
   { href: "index.html#price", label: "Price" },
   { href: "franchise.html", label: "For partners", pages: ["franchise.html", "business-model.html"] },
@@ -16,6 +17,7 @@ const FOOTER = [
   { title: "The club", links: [
     { href: "index.html", label: "Home" },
     { href: "calendar.html", label: "Daily plan" },
+    { href: "activities.html", label: "Activities at three levels" },
     { href: "index.html#safety", label: "Safety" },
     { href: "index.html#price", label: "Price" },
     { href: "index.html#questions", label: "Questions people ask" },

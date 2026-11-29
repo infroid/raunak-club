@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema.json",
+  "name": "Leg-day ladder",
+  "summary": "The month’s three leg moves, back to back.",
+  "focus": [
+    "strength",
+    "stamina"
+  ],
+  "sources": [
+    "otago"
+  ],
+  "kit": [
+    "A sturdy chair for each player"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "Each rung a team finishes together is chalked on its ladder. A rung is the same three moves at every level. The tallest ladder after fifteen minutes wins.",
+    "fair": "The rival umpire ticks a rung only when every member of the team has finished it."
+  },
+  "levels": {
+    "active": {
+      "title": "Standing ladder",
+      "art": "miniSquat",
+      "steps": [
+        "Five sit-to-stands, arms crossed.",
+        "Ten heel raises, fingertips on the chair.",
+        "Ten small knee bends holding the chair.",
+        "Rest for a minute. That is one rung."
+      ],
+      "dose": "Three rungs."
+    },
+    "steady": {
+      "title": "Supported ladder",
+      "art": "heelRaise",
+      "steps": [
+        "Five sit-to-stands, hands on thighs.",
+        "Ten heel raises, both hands on the chair.",
+        "Six very small knee bends, both hands on the chair.",
+        "Rest seated for a minute. That is one rung."
+      ],
+      "dose": "Two or three rungs."
+    },
+    "gentle": {
+      "title": "Seated ladder",
+      "art": "seatedHeel",
+      "steps": [
+        "Five assisted stands or half-rises.",
+        "Fifteen seated heel lifts.",
+        "Eight knee straightens on each leg.",
+        "Rest for a minute. That is one rung."
+      ],
+      "dose": "Two rungs."
+    }
+  },
+  "cues": [
+    "Legs shaking is a signal to rest, not to push on."
+  ],
+  "safety": "Stop if a knee or hip hurts, rather than just feeling tired."
+}

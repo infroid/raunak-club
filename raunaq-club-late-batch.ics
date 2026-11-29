@@ -1,0 +1,677 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Raunaq Club//Late batch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Raunaq Club, Late batch
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:raunaq-2026-12-25-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20261225T103000
+DTEND;TZID=Asia/Kolkata:20261225T120000
+SUMMARY:Raunaq Club: Balloon volleyball (Christmas open house)
+LOCATION:Society clubhouse
+DESCRIPTION:Free trial week\n\n10:30  Namaste and the team draw (2 teams)
+ \n10:40  Warm-up: Name and a move\n10:55  Today's contest: Balloon volle
+ yball\n   How you win: First team to eleven wins a game\; best of three.
+  On each side\, Gentle players sit in the front row at the net and Stead
+ y and Active players stand in the back row. The balloon must touch two d
+ ifferent players before it goes back over.\n   Active: Back row\, standi
+ ng. Three games of four minutes.\n   Steady: Back row\, standing at a ch
+ air. Three games of four minutes.\n   Gentle: Front row\, seated. Three 
+ games of four minutes.\n11:15  Chai and gupshup\n11:30  Breathe and stre
+ tch: Laughter yoga\n11:45  How the club works\, and what January holds. 
+ Then: Antakshari\, team against team\n\nBring: walking shoes\, a 500 ml 
+ water bottle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2026-12-26-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20261226T103000
+DTEND;TZID=Asia/Kolkata:20261226T120000
+SUMMARY:Raunaq Club: Target toss
+LOCATION:Society clubhouse
+DESCRIPTION:Free trial week\n\n10:30  Namaste and the team draw (4 teams)
+ \n10:40  Warm-up: Keep it up\n10:55  Today's contest: Target toss\n   Ho
+ w you win: The near bucket scores one\, the middle two\, the far three. 
+ Six throws each\, from your level’s line\, and team totals go on the b
+ oard.\n   Active: Standing throw\, step through. Three turns of six thro
+ ws each.\n   Steady: Standing throw beside a chair. Three turns of six t
+ hrows each.\n   Gentle: Seated throw. Three turns of six throws each.\n1
+ 1:15  Chai and gupshup\n11:30  Breathe and stretch: Smell the rose\, blo
+ w the candle\n11:45  Phone: spotting a scam call (OTP\, KYC\, ‘digital
+  arrest’). Then: Tambola\n\nBring: walking shoes\, a 500 ml water bott
+ le\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2026-12-27-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20261227T103000
+DTEND;TZID=Asia/Kolkata:20261227T120000
+SUMMARY:Raunaq Club: Pass-it-on relay (Family Sunday)
+LOCATION:Society clubhouse
+DESCRIPTION:Free trial week\n\n10:30  Namaste and the team draw (4 teams)
+ \n10:40  Warm-up: Pass the parcel\n10:55  Today's contest: Pass-it-on re
+ lay\n   How you win: The ball travels down the line and back. Every play
+ er has a chair behind them\; Gentle players sit\, the others stand. Thre
+ e races. A dropped ball restarts from the player who dropped it.\n   Act
+ ive: Standing\, overhead and twist. Three races.\n   Steady: Standing\, 
+ side pass only. Three races.\n   Gentle: Seated line. Three races.\n11:1
+ 5  Chai and gupshup\n11:30  Breathe and stretch: Laughter yoga\n11:45  F
+ or families: what the club does and how members are kept safe. Then: Qui
+ z: grandparents against grandchildren\n\nBring: walking shoes\, a 500 ml
+  water bottle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2026-12-28-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20261228T103000
+DTEND;TZID=Asia/Kolkata:20261228T120000
+SUMMARY:Raunaq Club: Bottle beat battle
+LOCATION:Society clubhouse
+DESCRIPTION:Free trial week\n\n10:30  Namaste and the team draw (2 teams)
+ \n10:40  Warm-up: Musical march\n10:55  Today's contest: Bottle beat bat
+ tle\n   How you win: Two teams lift in time to the same song: up for two
+  beats\, down for two. The team that stays together on the beat wins the
+  round. Best of three songs. Every level lifts to the same beat\, so eve
+ ryone counts.\n   Active: Standing curl and press. Two sets of ten curls
+  and ten presses\, one song each.\n   Steady: Standing curl\, seated pre
+ ss. Two sets of ten curls and eight presses.\n   Gentle: Seated curl and
+  raise. Two sets of eight curls on each arm and eight raises.\n11:15  Ch
+ ai and gupshup\n11:30  Breathe and stretch: Anulom vilom\n11:45  Health:
+  what your two BP numbers mean. Then: Finish the proverb\n\nBring: walki
+ ng shoes\, a 500 ml water bottle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2026-12-29-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20261229T103000
+DTEND;TZID=Asia/Kolkata:20261229T120000
+SUMMARY:Raunaq Club: Statue
+LOCATION:Society clubhouse
+DESCRIPTION:Free trial week\n\n10:30  Namaste and the team draw (4 teams)
+ \n10:40  Warm-up: Mirror me\n10:55  Today's contest: Statue\n   How you 
+ win: One player from each team\, all on the same level\, holds a statue 
+ at the same moment. Each hold is scored out of ten\, and team totals dec
+ ide it.\n   Active: One-leg stand. Three holds on each leg. We record yo
+ ur best time. A point for every three seconds\, up to ten points (30 sec
+ onds).\n   Steady: Heel-to-toe stand. Three holds with each foot in fron
+ t. A point for every two seconds\, up to ten points (20 seconds).\n   Ge
+ ntle: Feet together\, then half a step. Three holds in each position. A 
+ point for every second\, up to ten points (10 seconds).\n11:15  Chai and
+  gupshup\n11:30  Breathe and stretch: Humming-bee breath\n11:45  Meet th
+ e physiotherapist: is Active\, Steady or Gentle right for you?. Then: Me
+ mory tray: fifteen objects\, thirty seconds\n\nBring: walking shoes\, a 
+ 500 ml water bottle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2026-12-30-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20261230T103000
+DTEND;TZID=Asia/Kolkata:20261230T120000
+SUMMARY:Raunaq Club: Dance-off
+LOCATION:Society clubhouse
+DESCRIPTION:Free trial week\n\n10:30  Namaste and the team draw (2 teams)
+ \n10:40  Warm-up: Dupatta waves\n10:55  Today's contest: Dance-off\n   H
+ ow you win: Two teams learn the same four-move routine\, each player at 
+ their own level\, then perform for each other. Marks are for staying in 
+ step and for smiles.\n   Active: Four-move routine. Three songs\, with w
+ ater between each.\n   Steady: Routine without turns. Three songs\, sitt
+ ing out any verse you like.\n   Gentle: Chair dance. Three songs\, with 
+ water between each.\n11:15  Chai and gupshup\n11:30  Breathe and stretch
+ : Guided relaxation\n11:45  Health: fall-proofing your bathroom. Then: N
+ ame the film from the song\n\nBring: walking shoes\, a 500 ml water bott
+ le\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2026-12-31-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20261231T103000
+DTEND;TZID=Asia/Kolkata:20261231T120000
+SUMMARY:Raunaq Club: Year-end mela (Year-end mela)
+LOCATION:Society clubhouse
+DESCRIPTION:Free trial week\n\n10:30  Namaste and the team draw (4 teams)
+ \n10:40  Warm-up: Clap on threes\n10:55  Today's contest: Year-end mela\
+ n   How you win: Teams collect a stamp at each stall. Every full card go
+ es into the draw for today’s prize.\n   Active: Three stalls\, standin
+ g. Six minutes at each stall.\n   Steady: Three stalls\, supported. Six 
+ minutes at each stall.\n   Gentle: Three stalls\, seated. Six minutes at
+  each stall.\n11:15  Chai and gupshup\n11:30  Breathe and stretch: Long 
+ stretch\n11:45  Batch timings for January are announced\, and level card
+ s handed out. Then: Group photograph and New Year wishes\n\nBring: walki
+ ng shoes\, a 500 ml water bottle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-01-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270101T103000
+DTEND;TZID=Asia/Kolkata:20270101T120000
+SUMMARY:Raunaq Club: Chair-rise count (New Year’s Day)
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 1: Starting line\n\n10:30  Namaste and the tea
+ m draw (4 teams)\n10:40  Warm-up: Name and a move\n10:55  Today's contes
+ t: Chair-rise count\n   How you win: Each player does the test for their
+  own level. Reaching your level’s target scores three points for your 
+ team\, and beating your own best scores two more. Team totals go on the 
+ board.\n   Active: Arms crossed\, 30 seconds. Two rounds of 30 seconds\,
+  with two minutes’ rest between. Your best round is your number. Targe
+ t: 12 full stands in 30 seconds.\n   Steady: Hands on thighs\, 30 second
+ s. Two rounds of 30 seconds\, with two minutes’ rest between. Target: 
+ 8 full stands in 30 seconds.\n   Gentle: Assisted stands. Two sets of fi
+ ve\, with a minute’s rest between. Target: five assisted stands or hal
+ f-rises in a set.\n11:15  Chai and gupshup\n11:30  Breathe and stretch: 
+ Smell the rose\, blow the candle\n11:45  How teams\, umpires and stars w
+ ork. Then: Two truths about me\n\nBring: walking shoes\, a 500 ml water 
+ bottle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-02-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270102T103000
+DTEND;TZID=Asia/Kolkata:20270102T120000
+SUMMARY:Raunaq Club: Statue
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 1: Starting line\n\n10:30  Namaste and the tea
+ m draw (4 teams)\n10:40  Warm-up: Keep it up\n10:55  Today's contest: St
+ atue\n   How you win: One player from each team\, all on the same level\
+ , holds a statue at the same moment. Each hold is scored out of ten\, an
+ d team totals decide it.\n   Active: One-leg stand. Three holds on each 
+ leg. We record your best time. A point for every three seconds\, up to t
+ en points (30 seconds).\n   Steady: Heel-to-toe stand. Three holds with 
+ each foot in front. A point for every two seconds\, up to ten points (20
+  seconds).\n   Gentle: Feet together\, then half a step. Three holds in 
+ each position. A point for every second\, up to ten points (10 seconds).
+ \n11:15  Chai and gupshup\n11:30  Breathe and stretch: Laughter yoga\n11
+ :45  Physiotherapist’s visit: your starting numbers explained. Then: A
+ ntakshari\, first round\n\nBring: walking shoes\, a 500 ml water bottle\
+ , a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-04-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270104T103000
+DTEND;TZID=Asia/Kolkata:20270104T120000
+SUMMARY:Raunaq Club: Tip-toe wave
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 2: Learn the moves\n\n10:30  Namaste and the t
+ eam draw (4 teams)\n10:40  Warm-up: Musical march\n10:55  Today's contes
+ t: Tip-toe wave\n   How you win: Each team sends a wave of heel raises d
+ own its line and back\, each player doing their own level’s raise in t
+ urn. Most clean waves in two minutes wins.\n   Active: Fingertip heel an
+ d toe raises. Two sets of ten heel raises and ten toe raises.\n   Steady
+ : Two-hand heel and toe raises. Two sets of ten heel raises and ten toe 
+ raises.\n   Gentle: Seated heel and toe lifts. Two sets of fifteen heel 
+ lifts and fifteen toe lifts.\n11:15  Chai and gupshup\n11:30  Breathe an
+ d stretch: Anulom vilom\n11:45  Health: what your two BP numbers mean. T
+ hen: Word chain: cities of India\n\nBring: walking shoes\, a 500 ml wate
+ r bottle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-05-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270105T103000
+DTEND;TZID=Asia/Kolkata:20270105T120000
+SUMMARY:Raunaq Club: Tightrope walk
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 2: Learn the moves\n\n10:30  Namaste and the t
+ eam draw (4 teams)\n10:40  Warm-up: Mirror me\n10:55  Today's contest: T
+ ightrope walk\n   How you win: Steadiness beats speed. Each player takes
+  their level’s turn and scores up to three points.\n   Active: Heel-to
+ -toe walk with a bean bag. Three lengths\, with a rest between. A clean 
+ length scores three\, one touch of the chairs scores two\, a dropped bag
+  scores one.\n   Steady: Heel-to-toe walk at the rail. Three lengths\, w
+ ith a seated rest between. A length without a grab scores three\, one gr
+ ab scores two\, two or more score one.\n   Gentle: Heel-to-toe stand and
+  sway. Three holds each side\, and two sets of rocking. Each 10-second h
+ old scores three\; a hold that needs a re-grip scores two.\n11:15  Chai 
+ and gupshup\n11:30  Breathe and stretch: Humming-bee breath\n11:45  Phon
+ e: spotting a scam call (OTP\, KYC\, ‘digital arrest’). Then: Finish
+  the proverb\n\nBring: walking shoes\, a 500 ml water bottle\, a small t
+ owel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-06-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270106T103000
+DTEND;TZID=Asia/Kolkata:20270106T120000
+SUMMARY:Raunaq Club: Bottle beat battle
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 2: Learn the moves\n\n10:30  Namaste and the t
+ eam draw (2 teams)\n10:40  Warm-up: Head-to-toe joint roll\n10:55  Today
+ 's contest: Bottle beat battle\n   How you win: Two teams lift in time t
+ o the same song: up for two beats\, down for two. The team that stays to
+ gether on the beat wins the round. Best of three songs. Every level lift
+ s to the same beat\, so everyone counts.\n   Active: Standing curl and p
+ ress. Two sets of ten curls and ten presses\, one song each.\n   Steady:
+  Standing curl\, seated press. Two sets of ten curls and eight presses.\
+ n   Gentle: Seated curl and raise. Two sets of eight curls on each arm a
+ nd eight raises.\n11:15  Chai and gupshup\n11:30  Breathe and stretch: S
+ mell the rose\, blow the candle\n11:45  Health: why knees ache in the co
+ ld\, and what helps. Then: Memory tray: fifteen objects\, thirty seconds
+ \n\nBring: walking shoes\, a 500 ml water bottle\, a small towel\, your 
+ own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-07-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270107T103000
+DTEND;TZID=Asia/Kolkata:20270107T120000
+SUMMARY:Raunaq Club: Crab-walk delivery
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 2: Learn the moves\n\n10:30  Namaste and the t
+ eam draw (4 teams)\n10:40  Warm-up: Clap on threes\n10:55  Today's conte
+ st: Crab-walk delivery\n   How you win: Teams deliver soft balls to a bu
+ cket at the far end\, moving only sideways. Each player’s level sets h
+ ow they move. Each ball delivered is a point.\n   Active: Sideways and b
+ ackwards. Three rounds. A point for each ball carried the length of the 
+ chair row.\n   Steady: Side steps along the chairs. Three rounds. A poin
+ t for each length of the chair row.\n   Gentle: Side taps at the chair. 
+ Two sets of ten each side. A point for each set of ten clean side taps\;
+  your rival counts.\n11:15  Chai and gupshup\n11:30  Breathe and stretch
+ : Long stretch\n11:45  Phone: UPI safely. A PIN is for paying\, never fo
+ r receiving. Then: Name the film from the dialogue\n\nBring: walking sho
+ es\, a 500 ml water bottle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-08-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270108T103000
+DTEND;TZID=Asia/Kolkata:20270108T120000
+SUMMARY:Raunaq Club: Station championship
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 2: Learn the moves\n\n10:30  Namaste and the t
+ eam draw (4 teams)\n10:40  Warm-up: Pass the parcel\n10:55  Today's cont
+ est: Station championship\n   How you win: Four teams rotate round three
+  stations\, every player doing the move for their own level and counting
+  reps aloud as one team total. The grand total over two rounds decides t
+ he champions.\n   Active: Standing stations. Two rounds of all three sta
+ tions.\n   Steady: Supported stations. Two rounds of all three stations.
+ \n   Gentle: Seated stations. Two rounds\, with a minute’s rest after 
+ each station.\n11:15  Chai and gupshup\n11:30  Breathe and stretch: Guid
+ ed relaxation\n11:45  Health: fall-proofing your bathroom. Then: Quiz: o
+ ld Hindi film songs\n\nBring: walking shoes\, a 500 ml water bottle\, a 
+ small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-09-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270109T103000
+DTEND;TZID=Asia/Kolkata:20270109T120000
+SUMMARY:Raunaq Club: Balloon volleyball
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 2: Learn the moves\n\n10:30  Namaste and the t
+ eam draw (2 teams)\n10:40  Warm-up: Keep it up\n10:55  Today's contest: 
+ Balloon volleyball\n   How you win: First team to eleven wins a game\; b
+ est of three. On each side\, Gentle players sit in the front row at the 
+ net and Steady and Active players stand in the back row. The balloon mus
+ t touch two different players before it goes back over.\n   Active: Back
+  row\, standing. Three games of four minutes.\n   Steady: Back row\, sta
+ nding at a chair. Three games of four minutes.\n   Gentle: Front row\, s
+ eated. Three games of four minutes.\n11:15  Chai and gupshup\n11:30  Bre
+ athe and stretch: Laughter yoga\n11:45  Show and tell: bring one old pho
+ tograph. Then: Tambola\n\nBring: walking shoes\, a 500 ml water bottle\,
+  a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-11-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270111T103000
+DTEND;TZID=Asia/Kolkata:20270111T120000
+SUMMARY:Raunaq Club: Slow-motion contest
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 3: Build the habit\n\n10:30  Namaste and the t
+ eam draw (4 teams)\n10:40  Warm-up: Head-to-toe joint roll\n10:55  Today
+ 's contest: Slow-motion contest\n   How you win: The slowest wins. One p
+ layer from each team\, all on the same level\, goes at the same moment\,
+  and the last to finish takes the point.\n   Active: Four-count lowering
+ . Two sets of eight. Last to touch the seat wins the point.\n   Steady: 
+ Hands-assisted slow sit. Two sets of six. Last to touch the seat wins th
+ e point.\n   Gentle: Five-count knee hold. Two sets of eight on each leg
+ . Longest steady knee hold wins the point\, up to ten seconds.\n11:15  C
+ hai and gupshup\n11:30  Breathe and stretch: Anulom vilom\n11:45  Health
+ : protein after fifty. Dal\, paneer\, eggs\, curd. Then: Mental maths: t
+ he sabzi bill\n\nBring: walking shoes\, a 500 ml water bottle\, a small 
+ towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-12-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270112T103000
+DTEND;TZID=Asia/Kolkata:20270112T120000
+SUMMARY:Raunaq Club: Tai chi mirror
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 3: Build the habit\n\n10:30  Namaste and the t
+ eam draw (2 teams)\n10:40  Warm-up: Mirror me\n10:55  Today's contest: T
+ ai chi mirror\n   How you win: Two teams face each other. One leads the 
+ cloud hands and the other mirrors\, then they swap. Each player follows 
+ at their own level. The team that moves most as one wins.\n   Active: Cl
+ oud hands\, standing. Two rounds of five minutes.\n   Steady: Cloud hand
+ s\, chair behind. Two rounds of five minutes\, sitting for a minute betw
+ een.\n   Gentle: Cloud hands\, seated. Two rounds of five minutes.\n11:1
+ 5  Chai and gupshup\n11:30  Breathe and stretch: Guided relaxation\n11:4
+ 5  Phone: a WhatsApp video call\, practised in pairs. Then: Twenty quest
+ ions\n\nBring: walking shoes\, a 500 ml water bottle\, a small towel\, y
+ our own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-13-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270113T103000
+DTEND;TZID=Asia/Kolkata:20270113T120000
+SUMMARY:Raunaq Club: Dance-off (Lohri)
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 3: Build the habit\n\n10:30  Namaste and the t
+ eam draw (2 teams)\n10:40  Warm-up: Dupatta waves\n10:55  Today's contes
+ t: Dance-off\n   How you win: Two teams learn the same four-move routine
+ \, each player at their own level\, then perform for each other. Marks a
+ re for staying in step and for smiles.\n   Active: Four-move routine. Th
+ ree songs\, with water between each.\n   Steady: Routine without turns. 
+ Three songs\, sitting out any verse you like.\n   Gentle: Chair dance. T
+ hree songs\, with water between each.\n11:15  Chai and gupshup\n11:30  B
+ reathe and stretch: Laughter yoga\n11:45  Rewri\, gajak and peanuts with
+  the chai. Then: Lohri songs\, team against team\n\nBring: walking shoes
+ \, a 500 ml water bottle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-14-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270114T103000
+DTEND;TZID=Asia/Kolkata:20270114T120000
+SUMMARY:Raunaq Club: Patang pull (Makar Sankranti)
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 3: Build the habit\n\n10:30  Namaste and the t
+ eam draw (4 teams)\n10:40  Warm-up: Clap on threes\n10:55  Today's conte
+ st: Patang pull\n   How you win: A relay through three pulls. Each clean
+  set passes the band to the next player\, and the first team through twi
+ ce wins. Sets are shorter at gentler levels\, so every player takes abou
+ t the same time.\n   Active: Standing band set. Two rounds of all three.
+ \n   Steady: Stand and sit band set. Two rounds of all three.\n   Gentle
+ : Seated band set. Two rounds of all three.\n11:15  Chai and gupshup\n11
+ :30  Breathe and stretch: Humming-bee breath\n11:45  Health: bones\, cal
+ cium\, vitamin D and winter sun. Then: Quiz: festivals of India\n\nBring
+ : walking shoes\, a 500 ml water bottle\, a small towel\, your own medic
+ ines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-15-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270115T103000
+DTEND;TZID=Asia/Kolkata:20270115T120000
+SUMMARY:Raunaq Club: Hips-and-shoulders cup
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 3: Build the habit\n\n10:30  Namaste and the t
+ eam draw (4 teams)\n10:40  Warm-up: Musical march\n10:55  Today's contes
+ t: Hips-and-shoulders cup\n   How you win: Four teams rotate round three
+  stations\, counting reps aloud as one total. Highest grand total lifts 
+ the cup.\n   Active: Standing stations. Two rounds.\n   Steady: Supporte
+ d stations. Two rounds.\n   Gentle: Seated stations. Two rounds.\n11:15 
+  Chai and gupshup\n11:30  Breathe and stretch: Long stretch\n11:45  Heal
+ th: bad-air days\, masks and exercising indoors. Then: Story chain: one 
+ sentence each\n\nBring: walking shoes\, a 500 ml water bottle\, a small 
+ towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-16-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270116T103000
+DTEND;TZID=Asia/Kolkata:20270116T120000
+SUMMARY:Raunaq Club: Target toss
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 3: Build the habit\n\n10:30  Namaste and the t
+ eam draw (4 teams)\n10:40  Warm-up: Keep it up\n10:55  Today's contest: 
+ Target toss\n   How you win: The near bucket scores one\, the middle two
+ \, the far three. Six throws each\, from your level’s line\, and team 
+ totals go on the board.\n   Active: Standing throw\, step through. Three
+  turns of six throws each.\n   Steady: Standing throw beside a chair. Th
+ ree turns of six throws each.\n   Gentle: Seated throw. Three turns of s
+ ix throws each.\n11:15  Chai and gupshup\n11:30  Breathe and stretch: La
+ ughter yoga\n11:45  Phone: booking a cab and sharing your trip. Then: An
+ takshari semi-final\n\nBring: walking shoes\, a 500 ml water bottle\, a 
+ small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-18-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270118T103000
+DTEND;TZID=Asia/Kolkata:20270118T120000
+SUMMARY:Raunaq Club: Stair master
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 4: A little harder\n\n10:30  Namaste and the t
+ eam draw (4 teams)\n10:40  Warm-up: Musical march\n10:55  Today's contes
+ t: Stair master\n   How you win: Teams climb a mountain together. Every 
+ completed set at any level adds ten metres on the wall chart\, and the f
+ irst team to 300 metres plants its flag.\n   Active: Step-ups. Two sets 
+ of ten on each leg. Ten step-ups add ten metres.\n   Steady: Step-ups\, 
+ both hands. Two sets of six on each leg. Six step-ups add ten metres.\n 
+   Gentle: High-knee march. Three rounds of thirty seconds. Thirty second
+ s of unbroken marching adds ten metres.\n11:15  Chai and gupshup\n11:30 
+  Breathe and stretch: Anulom vilom\n11:45  Health: diabetes and your fee
+ t. Then: Memory tray: twenty objects\n\nBring: walking shoes\, a 500 ml 
+ water bottle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-19-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270119T103000
+DTEND;TZID=Asia/Kolkata:20270119T120000
+SUMMARY:Raunaq Club: Clock reach
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 4: A little harder\n\n10:30  Namaste and the t
+ eam draw (4 teams)\n10:40  Warm-up: Mirror me\n10:55  Today's contest: C
+ lock reach\n   How you win: The caller shouts a time: ‘three o’clock
+ !’ Everyone taps it at their own level. Slow and exact wins.\n   Activ
+ e: Standing clock\, one hand. Five rounds on each leg.\n   Steady: Stand
+ ing clock\, short reach. Five rounds with each foot.\n   Gentle: Seated 
+ clock. Five rounds with each foot.\n11:15  Chai and gupshup\n11:30  Brea
+ the and stretch: Humming-bee breath\n11:45  Phone: bigger text\, louder 
+ ring\, and the emergency SOS button. Then: Spot the difference\n\nBring:
+  walking shoes\, a 500 ml water bottle\, a small towel\, your own medici
+ nes.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-20-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270120T103000
+DTEND;TZID=Asia/Kolkata:20270120T120000
+SUMMARY:Raunaq Club: Wall push-up relay
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 4: A little harder\n\n10:30  Namaste and the t
+ eam draw (4 teams)\n10:40  Warm-up: Dupatta waves\n10:55  Today's contes
+ t: Wall push-up relay\n   How you win: A relay: finish your set\, walk (
+ or signal) back and tag the next player. The umpires score form\, not sp
+ eed. Each clean set earns the team a point.\n   Active: Wall push-ups at
+  arm’s length. Two sets of ten. A clean set is ten push-ups with a str
+ aight body.\n   Steady: Close-in wall push-ups. Two sets of eight. A cle
+ an set is eight push-ups without sagging at the hips.\n   Gentle: Row th
+ e boat. Two sets of ten. A clean set is ten rows with elbows back and sh
+ oulder blades squeezed.\n11:15  Chai and gupshup\n11:30  Breathe and str
+ etch: Smell the rose\, blow the candle\n11:45  Health: sleeping well in 
+ winter. Then: Quiz: India’s states and capitals\n\nBring: walking shoe
+ s\, a 500 ml water bottle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-21-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270121T103000
+DTEND;TZID=Asia/Kolkata:20270121T120000
+SUMMARY:Raunaq Club: Waiter’s walk
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 4: A little harder\n\n10:30  Namaste and the t
+ eam draw (4 teams)\n10:40  Warm-up: Clap on threes\n10:55  Today's conte
+ st: Waiter’s walk\n   How you win: A relay. Each player must name some
+ thing new from today’s list while they move. Each level scores up to t
+ wo points a turn.\n   Active: Figure of eight with a tray. Four laps eac
+ h. A clean lap scores two. A lap where the ball rolls off scores one.\n 
+   Steady: Straight walk\, naming. Four lengths each. A length without st
+ opping or repeating scores two\; one stop scores one.\n   Gentle: Foot a
+ lphabet. Two rounds on each leg. Every five letters drawn and named scor
+ es two.\n11:15  Chai and gupshup\n11:30  Breathe and stretch: Guided rel
+ axation\n11:45  Phone: DigiLocker for Aadhaar and health records. Then: 
+ Mental maths: the electricity bill\n\nBring: walking shoes\, a 500 ml wa
+ ter bottle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-22-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270122T103000
+DTEND;TZID=Asia/Kolkata:20270122T120000
+SUMMARY:Raunaq Club: Four-station final
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 4: A little harder\n\n10:30  Namaste and the t
+ eam draw (4 teams)\n10:40  Warm-up: Head-to-toe joint roll\n10:55  Today
+ 's contest: Four-station final\n   How you win: Four teams\, four statio
+ ns\, two rounds. Every player does their own level’s version. Reps are
+  counted aloud as one team total and the highest grand total wins.\n   A
+ ctive: Standing stations. Two rounds of all four.\n   Steady: Supported 
+ stations. Two rounds of all four.\n   Gentle: Seated and supported stati
+ ons. Two rounds of all four.\n11:15  Chai and gupshup\n11:30  Breathe an
+ d stretch: Long stretch\n11:45  Health: a medicine list for your wallet.
+  Then: Finish the song line\n\nBring: walking shoes\, a 500 ml water bot
+ tle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-23-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270123T103000
+DTEND;TZID=Asia/Kolkata:20270123T120000
+SUMMARY:Raunaq Club: Pass-it-on relay
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 4: A little harder\n\n10:30  Namaste and the t
+ eam draw (4 teams)\n10:40  Warm-up: Pass the parcel\n10:55  Today's cont
+ est: Pass-it-on relay\n   How you win: The ball travels down the line an
+ d back. Every player has a chair behind them\; Gentle players sit\, the 
+ others stand. Three races. A dropped ball restarts from the player who d
+ ropped it.\n   Active: Standing\, overhead and twist. Three races.\n   S
+ teady: Standing\, side pass only. Three races.\n   Gentle: Seated line. 
+ Three races.\n11:15  Chai and gupshup\n11:30  Breathe and stretch: Laugh
+ ter yoga\n11:45  Health: looking after your eyes and ears. Then: Tambola
+ \n\nBring: walking shoes\, a 500 ml water bottle\, a small towel\, your 
+ own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-25-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270125T103000
+DTEND;TZID=Asia/Kolkata:20270125T120000
+SUMMARY:Raunaq Club: Leg-day ladder
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 5: Show your progress\n\n10:30  Namaste and th
+ e team draw (4 teams)\n10:40  Warm-up: Musical march\n10:55  Today's con
+ test: Leg-day ladder\n   How you win: Each rung a team finishes together
+  is chalked on its ladder. A rung is the same three moves at every level
+ . The tallest ladder after fifteen minutes wins.\n   Active: Standing la
+ dder. Three rungs.\n   Steady: Supported ladder. Two or three rungs.\n  
+  Gentle: Seated ladder. Two rungs.\n11:15  Chai and gupshup\n11:30  Brea
+ the and stretch: Anulom vilom\n11:45  Health: heart warning signs\, and 
+ calling 112. Then: Word chain: foods\n\nBring: walking shoes\, a 500 ml 
+ water bottle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-26-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270126T103000
+DTEND;TZID=Asia/Kolkata:20270126T120000
+SUMMARY:Raunaq Club: Republic Day parade (Republic Day)
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 5: Show your progress\n\n10:30  Namaste and th
+ e team draw (4 teams)\n10:40  Warm-up: Head-to-toe joint roll\n10:55  To
+ day's contest: Republic Day parade\n   How you win: Each team rehearses\
+ , then performs a march-past for the others\, every player at their own 
+ level within the same formation. Marks out of ten for staying in step.\n
+    Active: March-past. Three rehearsals\, then one judged march-past for
+  each team.\n   Steady: March-past beside the chairs. Three rehearsals\,
+  then one judged march-past.\n   Gentle: Seated march-past. Three rehear
+ sals\, then one judged march-past.\n11:15  Chai and gupshup\n11:30  Brea
+ the and stretch: Humming-bee breath\n11:45  Members share a memory of an
+  early Republic Day. Then: Quiz: India\n\nBring: walking shoes\, a 500 m
+ l water bottle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-27-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270127T103000
+DTEND;TZID=Asia/Kolkata:20270127T120000
+SUMMARY:Raunaq Club: Shopping-bag relay
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 5: Show your progress\n\n10:30  Namaste and th
+ e team draw (4 teams)\n10:40  Warm-up: Dupatta waves\n10:55  Today's con
+ test: Shopping-bag relay\n   How you win: A relay to the ‘market’ an
+ d back. The bag is handed over on a stool\, never the floor. Each trip a
+ t any level scores a point.\n   Active: Carry and turn. Four trips. Each
+  trip walked tall scores a point.\n   Steady: Short carry\, lighter bags
+ . Four trips. Each trip walked tall scores a point.\n   Gentle: Stool to
+  lap. Two sets of eight. Each clean lift from stool to lap to chest scor
+ es a point.\n11:15  Chai and gupshup\n11:30  Breathe and stretch: Smell 
+ the rose\, blow the candle\n11:45  Phone: taking\, finding and sending p
+ hotographs. Then: Quiz: cricket\n\nBring: walking shoes\, a 500 ml water
+  bottle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-28-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270128T103000
+DTEND;TZID=Asia/Kolkata:20270128T120000
+SUMMARY:Raunaq Club: Results day (Results day)
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 5: Show your progress\n\n10:30  Namaste and th
+ e team draw (4 teams)\n10:40  Warm-up: Head-to-toe joint roll\n10:55  To
+ day's contest: Results day\n   How you win: Today you compete with yours
+ elf. Every member who matches or beats their starting number earns a poi
+ nt for the team\, at any level.\n   Active: Chair-rise count and one-leg
+  stand. One timed attempt at each\, after a practice.\n   Steady: Hands-
+ on chair rise and heel-to-toe stand. One timed attempt at each\, after a
+  practice.\n   Gentle: Assisted rises and feet-together stand. One attem
+ pt at each\, with an assistant beside you.\n11:15  Chai and gupshup\n11:
+ 30  Breathe and stretch: Long stretch\n11:45  Reading your four-week num
+ bers. Then: Antakshari final\n\nBring: walking shoes\, a 500 ml water bo
+ ttle\, a small towel\, your own medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-29-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270129T103000
+DTEND;TZID=Asia/Kolkata:20270129T120000
+SUMMARY:Raunaq Club: Lift and push
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 5: Show your progress\n\n10:30  Namaste and th
+ e team draw (4 teams)\n10:40  Warm-up: Clap on threes\n10:55  Today's co
+ ntest: Lift and push\n   How you win: Teams work as a chain: the next pl
+ ayer starts only when the one before has finished. Each clean round scor
+ es a point\, whatever the level.\n   Active: Curl\, press\, push. Three 
+ rounds.\n   Steady: Curl standing\, press seated\, push. Two rounds.\n  
+  Gentle: Seated curl\, lift\, squeeze. Two rounds.\n11:15  Chai and gups
+ hup\n11:30  Breathe and stretch: Guided relaxation\n11:45  Health: habit
+ s that help memory. Names\, lists\, routines. Then: Quiz of the month\n\
+ nBring: walking shoes\, a 500 ml water bottle\, a small towel\, your own
+  medicines.
+END:VEVENT
+BEGIN:VEVENT
+UID:raunaq-2027-01-30-late@raunaq-club
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Asia/Kolkata:20270130T103000
+DTEND;TZID=Asia/Kolkata:20270130T120000
+SUMMARY:Raunaq Club: Fun Olympics final (Fun Olympics final)
+LOCATION:Society clubhouse
+DESCRIPTION:January\, week 5: Show your progress\n\n10:30  Namaste and th
+ e team draw (4 teams)\n10:40  Warm-up: Keep it up\n10:55  Today's contes
+ t: Fun Olympics final\n   How you win: Three events\, team scores added 
+ up. Every level’s points count the same. Medals for everyone\, a troph
+ y for the winners and a star of the month.\n   Active: Standing events. 
+ Ten minutes for each event.\n   Steady: Supported events. Ten minutes fo
+ r each event.\n   Gentle: Seated events. Ten minutes for each event.\n11
+ :15  Chai and gupshup\n11:30  Breathe and stretch: Laughter yoga\n11:45 
+  A guest doctor answers your questions. Then: Medals\, star of the month
+  and a group photograph\n\nBring: walking shoes\, a 500 ml water bottle\
+ , a small towel\, your own medicines.
+END:VEVENT
+END:VCALENDAR

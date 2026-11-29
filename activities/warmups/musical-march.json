@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema.json",
+  "name": "Musical march",
+  "summary": "Raise the heart rate gently and practise stopping on a signal.",
+  "focus": [
+    "stamina",
+    "balance"
+  ],
+  "sources": [
+    "who"
+  ],
+  "kit": [
+    "Speaker",
+    "Old Hindi film songs"
+  ],
+  "levels": {
+    "active": {
+      "title": "Knees-high march",
+      "art": "marchStand",
+      "steps": [
+        "March on the spot, knees high, arms swinging.",
+        "When the music stops, freeze like a statue for three counts.",
+        "Start again on the next beat."
+      ],
+      "dose": "Two songs, building from slow to brisk."
+    },
+    "steady": {
+      "title": "March at the chair",
+      "art": "marchStand",
+      "steps": [
+        "Stand behind your chair, one hand on it.",
+        "March on the spot, knees to a comfortable height.",
+        "Freeze when the music stops, both hands on the chair."
+      ],
+      "dose": "Two songs, sitting for a verse if you need to."
+    },
+    "gentle": {
+      "title": "Seated march",
+      "art": "seatedMarch",
+      "steps": [
+        "Sit tall, away from the chair back.",
+        "Lift knees in turn and swing your arms.",
+        "Freeze when the music stops."
+      ],
+      "dose": "Two songs."
+    }
+  },
+  "cues": [
+    "Start slow; the first song is the warm-up for the warm-up."
+  ],
+  "safety": "Breathing should be a little faster, never gasping."
+}

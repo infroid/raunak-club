@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema.json",
+  "name": "Keep it up",
+  "summary": "Quick hands, quick eyes and a lot of laughing.",
+  "focus": [
+    "coordination"
+  ],
+  "sources": [],
+  "kit": [
+    "Balloons"
+  ],
+  "levels": {
+    "active": {
+      "title": "Standing pairs",
+      "art": "balloonStand",
+      "steps": [
+        "In pairs, standing an arm’s length apart.",
+        "Keep one balloon in the air together for a count of thirty.",
+        "If it drops, an assistant hands you a new one."
+      ],
+      "dose": "Ten minutes, changing partners twice."
+    },
+    "steady": {
+      "title": "Pairs at the chairs",
+      "art": "balloonStand",
+      "steps": [
+        "Stand in front of your chair, facing your partner’s chair.",
+        "Tap the balloon to each other; reach only as far as you can without stepping.",
+        "Sit and play whenever you like."
+      ],
+      "dose": "Ten minutes."
+    },
+    "gentle": {
+      "title": "Seated pairs",
+      "art": "balloonSeat",
+      "steps": [
+        "Sit facing your partner, knees not quite touching.",
+        "Keep one balloon in the air for a count of thirty.",
+        "Use either hand, or a foot."
+      ],
+      "dose": "Ten minutes."
+    }
+  },
+  "cues": [
+    "Watch the balloon all the way to your hand."
+  ],
+  "safety": "Don’t chase a balloon that drifts away."
+}

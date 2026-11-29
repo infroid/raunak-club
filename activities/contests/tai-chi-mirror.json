@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema.json",
+  "name": "Tai chi mirror",
+  "summary": "Slow weight-shifting, shown in trials to reduce falls.",
+  "focus": [
+    "balance",
+    "mobility",
+    "relaxation"
+  ],
+  "sources": [
+    "taichi"
+  ],
+  "kit": [
+    "Quiet music",
+    "Chairs"
+  ],
+  "contest": {
+    "teams": 2,
+    "play": "Two teams face each other. One leads the cloud hands and the other mirrors, then they swap. Each player follows at their own level. The team that moves most as one wins.",
+    "fair": "Each team marks the other out of five for moving together, and both hold up their marks at once."
+  },
+  "levels": {
+    "active": {
+      "title": "Cloud hands, standing",
+      "art": "taiChiStand",
+      "steps": [
+        "Stand with feet wider than your hips and knees soft.",
+        "Shift your weight slowly to the right as your hands float across to the right, upper hand at face height.",
+        "Shift left as your hands float back, changing which hand is on top.",
+        "Breathe out with every shift."
+      ],
+      "dose": "Two rounds of five minutes.",
+      "harder": "Add a slow side step with each shift."
+    },
+    "steady": {
+      "title": "Cloud hands, chair behind",
+      "art": "taiChiStand",
+      "steps": [
+        "Stand in front of your chair, feet hip-width apart, knees soft.",
+        "Shift your weight a little to the right as your hands float to the right.",
+        "Shift back to the left.",
+        "Sit down whenever you like and carry on seated."
+      ],
+      "dose": "Two rounds of five minutes, sitting for a minute between.",
+      "harder": "Widen your stance."
+    },
+    "gentle": {
+      "title": "Cloud hands, seated",
+      "art": "taiChiSeat",
+      "steps": [
+        "Sit tall, away from the chair back, feet flat and apart.",
+        "Let your hands float to the right as you turn your chest to the right.",
+        "Float back to the left.",
+        "Add a gentle foot tap on each side when you feel ready."
+      ],
+      "dose": "Two rounds of five minutes."
+    }
+  },
+  "cues": [
+    "Move like honey: slow and unbroken.",
+    "Your hands follow your waist; your eyes follow your top hand."
+  ],
+  "safety": "Keep the knees soft, never locked, and move only as far as feels steady."
+}

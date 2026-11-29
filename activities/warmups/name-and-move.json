@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema.json",
+  "name": "Name and a move",
+  "summary": "Learn everyone’s name while every joint wakes up.",
+  "focus": [
+    "mobility",
+    "mind"
+  ],
+  "sources": [],
+  "kit": [
+    "A circle of chairs"
+  ],
+  "levels": {
+    "active": {
+      "title": "Standing circle",
+      "art": "danceStand",
+      "steps": [
+        "Stand in a circle, a chair behind you.",
+        "Say your name and add a move: a reach, a march, a side step.",
+        "Everyone repeats every name and move so far, in order."
+      ],
+      "dose": "Ten minutes, about two rounds of the circle."
+    },
+    "steady": {
+      "title": "Standing at your chair",
+      "art": "danceStand",
+      "steps": [
+        "Stand in front of your chair, one hand on its back.",
+        "Say your name and add an arm or leg move that keeps both feet near the chair.",
+        "Repeat the moves so far; sit for any you don’t fancy."
+      ],
+      "dose": "Ten minutes."
+    },
+    "gentle": {
+      "title": "Seated circle",
+      "art": "danceSeat",
+      "steps": [
+        "Sit tall in the circle.",
+        "Say your name and add an arm, shoulder or foot move.",
+        "Everyone copies every move so far."
+      ],
+      "dose": "Ten minutes."
+    }
+  },
+  "cues": [
+    "Small moves are fine: the memory is the hard part."
+  ],
+  "safety": "Pick moves the whole circle can copy at their own level."
+}

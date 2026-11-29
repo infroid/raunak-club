@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema.json",
+  "name": "Lift and push",
+  "summary": "Arm strength in combination, for lifting something onto a shelf.",
+  "focus": [
+    "strength"
+  ],
+  "sources": [
+    "who"
+  ],
+  "kit": [
+    "Two bottles each",
+    "A clear wall"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "Teams work as a chain: the next player starts only when the one before has finished. Each clean round scores a point, whatever the level.",
+    "fair": "The rival umpire counts, and sends back rushed reps to be done again."
+  },
+  "levels": {
+    "active": {
+      "title": "Curl, press, push",
+      "art": "pressStand",
+      "steps": [
+        "Ten curl-and-press with 1-litre bottles: curl to your shoulders, then press overhead.",
+        "Put the bottles down on a chair, not the floor.",
+        "Eight wall push-ups at arm’s length.",
+        "Rest for a minute and repeat."
+      ],
+      "dose": "Three rounds."
+    },
+    "steady": {
+      "title": "Curl standing, press seated, push",
+      "art": "pressSeat",
+      "steps": [
+        "Eight standing curls with 500 ml bottles.",
+        "Sit and press the bottles overhead eight times, or to forehead height.",
+        "Six close-in wall push-ups.",
+        "Rest for a minute and repeat."
+      ],
+      "dose": "Two rounds."
+    },
+    "gentle": {
+      "title": "Seated curl, lift, squeeze",
+      "art": "pressSeat",
+      "steps": [
+        "Eight seated curls with light bottles or none.",
+        "Eight lifts to forehead height, or overhead if your shoulders allow.",
+        "Press your palms together in front of your chest for five counts, five times.",
+        "Rest for a minute and repeat."
+      ],
+      "dose": "Two rounds."
+    }
+  },
+  "cues": [
+    "Breathe out on every lift and push."
+  ],
+  "safety": "Shoulder pain: stay below shoulder height."
+}
