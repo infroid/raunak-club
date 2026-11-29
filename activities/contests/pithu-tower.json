@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "name": "Pithu tower",
+  "summary": "The old street game of pithu, rebuilt for a clubhouse: knock the tower down, then rebuild it as a team.",
+  "focus": [
+    "coordination",
+    "balance",
+    "mind"
+  ],
+  "sources": [],
+  "kit": [
+    "Ten plastic cups per team",
+    "A table for each tower",
+    "Three soft balls per team"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "Each team throws at its own tower of ten cups on a table. When the tower falls, the team rebuilds it in the same shape at the table before throwing again. The team with the most towers knocked and rebuilt in ten minutes wins.",
+    "fair": "A rival umpire checks each rebuilt tower is the right shape before it counts."
+  },
+  "levels": {
+    "active": {
+      "title": "Throw from three metres, then rebuild",
+      "art": "tossStand",
+      "steps": [
+        "Throw underarm from the far line, three metres from the table.",
+        "After the tower falls, walk to the table and rebuild your share of cups.",
+        "Stand at the table, feet apart, to stack.",
+        "Walk back to the line along the side, not across."
+      ],
+      "dose": "Turns for ten minutes.",
+      "harder": "Use your other hand to throw.",
+      "score": "Each player knocks and rebuilds the same share of cups, so every level adds equally to the tower count."
+    },
+    "steady": {
+      "title": "Throw from two metres, rebuild standing",
+      "art": "tossStand",
+      "steps": [
+        "Throw underarm from the middle line, with a chair beside you.",
+        "Rebuild at the table with one hand on the table edge if you like.",
+        "Pass cups to Gentle players at the table.",
+        "Sit whenever you need to."
+      ],
+      "dose": "Turns for ten minutes.",
+      "score": "Your nearer line keeps your share of the count equal to Active."
+    },
+    "gentle": {
+      "title": "Seated throw and seated rebuild",
+      "art": "tossSeat",
+      "steps": [
+        "Sit at the near line, one and a half metres from the table, and throw underarm.",
+        "Then sit at the table and build the bottom row of the tower.",
+        "Team-mates pass you the cups.",
+        "Count the cups aloud as you build."
+      ],
+      "dose": "Turns for ten minutes.",
+      "score": "Your nearer line and seated building keep your share of the count equal to Active."
+    }
+  },
+  "cues": [
+    "Throw, then walk. Never run to the table.",
+    "Bottom row wide and steady."
+  ],
+  "safety": "Cups stay on the table. Any that fall to the floor are picked up by assistants only."
+}

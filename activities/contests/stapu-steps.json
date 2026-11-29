@@ -1,0 +1,69 @@
+{
+  "$schema": "../schema.json",
+  "name": "Stapu steps",
+  "summary": "Step patterns on a floor grid, like a slow game of stapu: better balance, quicker feet and a sharper memory.",
+  "focus": [
+    "balance",
+    "coordination",
+    "mind"
+  ],
+  "sources": [
+    "squarestep",
+    "stepping"
+  ],
+  "kit": [
+    "Masking tape for a grid of 4 squares across and 10 long, each square about 25 cm",
+    "Pattern cards, from easy to hard",
+    "Chairs along both sides of the grid"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "The leader shows a step pattern for ten seconds, then turns the card over. Players step it from memory. Every level scores up to three points a pattern, and team totals go on the board.",
+    "fair": "A rival umpire holds the card and checks each step against it."
+  },
+  "levels": {
+    "active": {
+      "title": "Walk the grid from memory",
+      "art": "sideStep",
+      "steps": [
+        "Look at the pattern card, then step the pattern forward along the grid.",
+        "Forward, sideways and diagonal steps, one square at a time.",
+        "Keep your eyes ahead, not on your feet.",
+        "Walk back beside the grid to your team."
+      ],
+      "dose": "Six patterns, two lengths each.",
+      "score": "A pattern with no mistakes scores three. One mistake scores two. Finishing scores one.",
+      "harder": "Patterns with backward steps, or the leader calls the pattern aloud instead of showing it."
+    },
+    "steady": {
+      "title": "Short grid beside the chairs",
+      "art": "sideStepChair",
+      "steps": [
+        "Use the first five rows only, with the row of chairs on your side.",
+        "Step the pattern with one hand free to touch a chair back.",
+        "Only forward and sideways steps.",
+        "Pause on any square for as long as you like."
+      ],
+      "dose": "Six patterns, one length each.",
+      "score": "Same as Active: three for no mistakes, two for one mistake, one for finishing.",
+      "harder": "Step without touching the chairs."
+    },
+    "gentle": {
+      "title": "Seated foot pattern",
+      "art": "footCircle",
+      "steps": [
+        "Sit with a small grid of four squares taped in front of your chair.",
+        "Move one foot to each square in the pattern, then back to the start.",
+        "Say the square aloud as you touch it: front, side, back.",
+        "Change feet each pattern."
+      ],
+      "dose": "Six patterns, each foot in turn.",
+      "score": "Same as Active: three for no mistakes, two for one mistake, one for finishing."
+    }
+  },
+  "cues": [
+    "Look, remember, then step.",
+    "Small, sure steps. Speed earns no points."
+  ],
+  "safety": "Use flat masking tape only, never mats or rope. Each player starts when the player ahead has left the grid."
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema.json",
+  "name": "Housie moves",
+  "summary": "Tambola, with a move for every number called: listening, memory and gentle movement in one.",
+  "focus": [
+    "mind",
+    "stamina",
+    "mobility"
+  ],
+  "sources": [
+    "dualtask"
+  ],
+  "kit": [
+    "Housie tickets, one per team",
+    "Number board or a phone app to call the numbers",
+    "A move chart on the wall: 1 to 30 arm moves, 31 to 60 leg moves, 61 to 90 a clap pattern"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "The leader calls a number. Every player does that number’s move for ten counts. Teams mark their ticket only if the whole team did the move. Prizes for early five, each line and full house.",
+    "fair": "A rival umpire checks the ticket at every claim, against the called numbers."
+  },
+  "levels": {
+    "active": {
+      "title": "Standing moves",
+      "art": "marchStand",
+      "steps": [
+        "Stand with your chair behind you.",
+        "Arm moves: overhead reach, punches or arm circles.",
+        "Leg moves: marching, heel raises or side steps.",
+        "Clap moves: clap a rhythm while marching."
+      ],
+      "dose": "Ten counts a number, about 30 numbers.",
+      "score": "A number counts for the team when every player has done its move at their own level."
+    },
+    "steady": {
+      "title": "Standing at the chair",
+      "art": "marchStand",
+      "steps": [
+        "Stand behind your chair, one hand on it.",
+        "Arm moves with your free arm, then swap.",
+        "Leg moves: march, heel raises or a small side step.",
+        "Sit for any number you like and do it seated."
+      ],
+      "dose": "Ten counts a number, about 30 numbers.",
+      "score": "Same as Active: your seated or standing version counts the same."
+    },
+    "gentle": {
+      "title": "Seated moves",
+      "art": "seatedMarch",
+      "steps": [
+        "Sit tall, away from the chair back.",
+        "Arm moves: reach, punch or circle.",
+        "Leg moves: seated march, heel and toe taps, or knee lifts.",
+        "Clap moves: clap and tap your knees."
+      ],
+      "dose": "Ten counts a number, about 30 numbers.",
+      "score": "Same as Active: your seated version counts the same."
+    }
+  },
+  "cues": [
+    "Move first, then mark the ticket.",
+    "Use the old housie rhymes: ‘two little ducks, twenty-two’."
+  ],
+  "safety": "The leader calls slowly, about one number every 30 seconds, so nobody rushes."
+}

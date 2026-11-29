@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema.json",
+  "name": "Bucket band",
+  "summary": "Drum on upturned buckets in call and response: rhythm, shoulder movement and a team sound.",
+  "focus": [
+    "coordination",
+    "mobility",
+    "stamina"
+  ],
+  "sources": [],
+  "kit": [
+    "An upturned plastic bucket or a sturdy box per player",
+    "Two wooden spoons or rolled newspapers per player"
+  ],
+  "levels": {
+    "active": {
+      "title": "Standing drummer",
+      "art": "pressStand",
+      "steps": [
+        "Stand with the bucket on a chair in front of you.",
+        "The leader plays a short rhythm; everyone plays it back.",
+        "Add a step to the side on every fourth beat."
+      ],
+      "dose": "About ten rhythms, ten minutes."
+    },
+    "steady": {
+      "title": "Standing at the bucket",
+      "art": "pressStand",
+      "steps": [
+        "Stand with the bucket on a chair in front of you, feet still.",
+        "Play back each rhythm, using both arms.",
+        "Sit and drum whenever you like."
+      ],
+      "dose": "About ten rhythms, ten minutes."
+    },
+    "gentle": {
+      "title": "Seated drummer",
+      "art": "pressSeat",
+      "steps": [
+        "Sit with the bucket between your feet or on a stool in front of you.",
+        "Play back each rhythm.",
+        "Add a foot tap on the last beat."
+      ],
+      "dose": "About ten rhythms, ten minutes."
+    }
+  },
+  "cues": [
+    "Loose wrists, strong shoulders.",
+    "Listen, then play."
+  ],
+  "safety": "Keep the sound moderate. The bucket stays at waist height, so nobody bends down to play."
+}

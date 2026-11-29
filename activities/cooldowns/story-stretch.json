@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema.json",
+  "name": "Story stretch",
+  "summary": "Slow seated stretches, each held while one person shares a short memory: stretching and good company.",
+  "focus": [
+    "mobility",
+    "relaxation"
+  ],
+  "sources": [],
+  "kit": [
+    "A chair for each player in a circle",
+    "A bowl of prompt slips such as ‘your first film in a cinema hall’ or ‘a favourite festival meal’"
+  ],
+  "levels": {
+    "active": {
+      "title": "Seated and standing stretches",
+      "steps": [
+        "The leader names a stretch and picks a slip.",
+        "Hold the stretch while one person answers the prompt in about 30 seconds.",
+        "Standing stretches: calf and side bend holding the chair. Seated: hamstrings, chest, neck."
+      ],
+      "dose": "Six stretches, each held for 30 seconds."
+    },
+    "steady": {
+      "title": "Mostly seated",
+      "steps": [
+        "Same stories, with all stretches seated except the calf stretch at the chair.",
+        "Breathe slowly while you listen."
+      ],
+      "dose": "Six stretches, each held for 30 seconds."
+    },
+    "gentle": {
+      "title": "All seated",
+      "steps": [
+        "All stretches seated: shoulders, chest, gentle twist, hamstrings with the heel on the floor, ankles.",
+        "Listen, breathe and ease into each stretch."
+      ],
+      "dose": "Six stretches, each held for 30 seconds."
+    }
+  },
+  "cues": [
+    "Ease a little further on each out-breath.",
+    "Everyone may pass on a prompt."
+  ],
+  "safety": "Stretch to mild tension, never pain."
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema.json",
+  "name": "Dandiya rounds",
+  "summary": "Partner dandiya to old garba songs: rhythm, memory, footwork and a great deal of joy.",
+  "focus": [
+    "coordination",
+    "stamina",
+    "mind"
+  ],
+  "sources": [
+    "dance"
+  ],
+  "kit": [
+    "Foam or rolled-newspaper sticks, two per player",
+    "Speaker and slow garba songs",
+    "Chairs in two rows facing each other"
+  ],
+  "contest": {
+    "teams": 2,
+    "play": "Each team learns a four-count pattern, then performs it together to a song. Points for keeping time, for every player taking part, and for one new move the team invents.",
+    "fair": "The other team’s captain and the leader score each performance out of ten together."
+  },
+  "levels": {
+    "active": {
+      "title": "Standing, stepping with a partner",
+      "art": "danceStand",
+      "steps": [
+        "Face your partner, an arm’s length apart.",
+        "Tap your own sticks, then tap your partner’s right stick, then your own, then their left.",
+        "Add a step to the side and back on counts three and four.",
+        "Change partners at the end of each verse by stepping one place along the line."
+      ],
+      "dose": "Three songs of three to four minutes.",
+      "score": "The team score counts every player who keeps time, at any level, equally."
+    },
+    "steady": {
+      "title": "Standing on the spot",
+      "art": "danceStand",
+      "steps": [
+        "Stand in front of your chair, facing your partner.",
+        "Same stick pattern, with no stepping: just bend your knees to the beat.",
+        "Hold one stick and touch the chair back with that hand if you like.",
+        "Sit for a verse whenever you want."
+      ],
+      "dose": "Three songs of three to four minutes.",
+      "score": "Same as Active: one point for each verse in time."
+    },
+    "gentle": {
+      "title": "Seated dandiya",
+      "art": "danceSeat",
+      "steps": [
+        "Sit facing a seated partner, knees not touching.",
+        "Tap your own sticks, then your partner’s, at chest height.",
+        "Add a foot tap on counts three and four.",
+        "Seated players change partners by the standing players moving, not you."
+      ],
+      "dose": "Three songs of three to four minutes.",
+      "score": "Same as Active: one point for each verse in time."
+    }
+  },
+  "cues": [
+    "Soft taps at chest height.",
+    "Slow song, small steps."
+  ],
+  "safety": "Foam or paper sticks only, never wooden ones. Songs stay at a slow tempo, and nobody turns on the spot."
+}

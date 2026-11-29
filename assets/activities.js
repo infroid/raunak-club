@@ -103,6 +103,26 @@ const LIBRARY = {
   "taichi": {
    "label": "Li F et al. Tai chi and fall reductions in older adults: a randomised controlled trial. J Gerontol A, 2005",
    "url": "https://doi.org/10.1093/gerona/60.2.187"
+  },
+  "stepping": {
+   "label": "Okubo Y, Schoene D, Lord SR. Step training improves reaction time, gait and balance and reduces falls in older people: a systematic review and meta-analysis. Br J Sports Med, 2017",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26746905/"
+  },
+  "squarestep": {
+   "label": "Square Stepping Exercise and physical and cognitive function in adults aged 60 and over: a systematic review, 2024",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641620/"
+  },
+  "dualtask": {
+   "label": "Dual-task training, balance and falls in older adults: a systematic review. Int J Environ Res Public Health, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9778940/"
+  },
+  "dance": {
+   "label": "Hwang PW, Braun KL. The effectiveness of dance interventions to improve older adults’ health: a systematic literature review. Altern Ther Health Med, 2015",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26393993/"
+  },
+  "juggling": {
+   "label": "Boyke J et al. Training-induced brain structure changes in the elderly (learning to juggle at age 60 and over). J Neurosci, 2008",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18614670/"
   }
  },
  "activities": {
@@ -382,6 +402,76 @@ const LIBRARY = {
     "2027-01-19"
    ]
   },
+  "colour-call": {
+   "id": "colour-call",
+   "type": "contests",
+   "name": "Colour call",
+   "summary": "Step to the colour the leader calls: fast, safe stepping is what saves you from a trip.",
+   "focus": [
+    "balance",
+    "coordination",
+    "mind"
+   ],
+   "sources": [
+    "stepping",
+    "dualtask"
+   ],
+   "kit": [
+    "Four coloured paper plates taped to the floor around each player: red front, green left, blue right, yellow back",
+    "Chairs"
+   ],
+   "contest": {
+    "teams": 4,
+    "play": "The leader calls a colour, and every player steps to it and back. A wrong step is a miss. After each round of ten calls, each player adds their score to the team board.",
+    "fair": "Each team has a rival umpire watching four players."
+   },
+   "levels": {
+    "active": {
+     "title": "Four colours, standing",
+     "art": "sideStep",
+     "steps": [
+      "Stand in the middle of your four plates, chair behind you.",
+      "When a colour is called, step onto it with the nearest foot and come back to the middle.",
+      "For yellow, step back carefully with a look over your shoulder first.",
+      "Later rounds: the leader calls the colour and shows a different one. Follow the voice."
+     ],
+     "dose": "Four rounds of ten calls.",
+     "score": "One point a correct step, up to ten a round.",
+     "harder": "Two colours in a row, such as ‘red, then blue’."
+    },
+    "steady": {
+     "title": "Three colours, at the chair",
+     "art": "sideStepChair",
+     "steps": [
+      "Stand beside your chair, one hand on its back.",
+      "Use only red, green and blue. Yellow means ‘clap twice’.",
+      "Step onto the colour and come back to the middle.",
+      "Sit for a round whenever you like."
+     ],
+     "dose": "Four rounds of ten calls.",
+     "score": "One point a correct step or clap, up to ten a round.",
+     "harder": "Let go of the chair for the side steps."
+    },
+    "gentle": {
+     "title": "Seated colour taps",
+     "art": "seatedHeel",
+     "steps": [
+      "Sit tall with your plates within easy reach of your feet.",
+      "Tap the called colour with your nearest foot, then bring the foot back.",
+      "Yellow means ‘tap both heels’.",
+      "Keep your hands on your thighs or the chair."
+     ],
+     "dose": "Four rounds of ten calls.",
+     "score": "One point a correct tap, up to ten a round."
+    }
+   },
+   "cues": [
+    "Back to the middle every time.",
+    "Listen first, then step."
+   ],
+   "safety": "Plates are taped flat at every edge. Call slowly at first, with three seconds between calls.",
+   "dates": []
+  },
   "crab-walk": {
    "id": "crab-walk",
    "type": "contests",
@@ -452,6 +542,73 @@ const LIBRARY = {
     "2027-01-07"
    ]
   },
+  "cup-stack-relay": {
+   "id": "cup-stack-relay",
+   "type": "contests",
+   "name": "Cup-stack relay",
+   "summary": "Build and unbuild a cup pyramid against the clock: quick hands, sharp eyes and standing balance.",
+   "focus": [
+    "coordination",
+    "mind",
+    "balance"
+   ],
+   "sources": [],
+   "kit": [
+    "Six plastic cups per player station",
+    "A table for each team",
+    "A stopwatch"
+   ],
+   "contest": {
+    "teams": 4,
+    "play": "A relay at the team’s table. Each player stacks six cups into a pyramid of three, two and one, then takes it down into a single stack, and the next player goes. The fastest team over three rounds wins.",
+    "fair": "A rival umpire checks every pyramid stands before it is taken down."
+   },
+   "levels": {
+    "active": {
+     "title": "Standing, both hands, six cups",
+     "art": "relayStand",
+     "steps": [
+      "Stand at the table, feet hip-width apart.",
+      "Build a pyramid of three, two, one using both hands.",
+      "Take it down into one stack.",
+      "Step aside for the next player."
+     ],
+     "dose": "Three rounds.",
+     "harder": "Ten cups: four, three, two, one.",
+     "score": "Your turn counts when the pyramid stands. Each level’s task takes about the same time."
+    },
+    "steady": {
+     "title": "Standing, three cups",
+     "art": "relayStand",
+     "steps": [
+      "Stand at the table with your hip touching its edge.",
+      "Build a pyramid of two and one.",
+      "Take it down into one stack.",
+      "Do it twice, to match the time of a six-cup build."
+     ],
+     "dose": "Three rounds.",
+     "score": "Two three-cup pyramids match one six-cup pyramid."
+    },
+    "gentle": {
+     "title": "Seated, three cups",
+     "art": "relaySeat",
+     "steps": [
+      "Sit at the table, close in.",
+      "Build a pyramid of two and one.",
+      "Take it down into one stack.",
+      "Do it twice."
+     ],
+     "dose": "Three rounds.",
+     "score": "Two three-cup pyramids match one six-cup pyramid."
+    }
+   },
+   "cues": [
+    "Smooth is fast.",
+    "Eyes on the cups, feet still."
+   ],
+   "safety": "Cups that fall to the floor stay there until an assistant picks them up.",
+   "dates": []
+  },
   "dance-off": {
    "id": "dance-off",
    "type": "contests",
@@ -516,6 +673,74 @@ const LIBRARY = {
     "2026-12-30",
     "2027-01-13"
    ]
+  },
+  "dandiya-rounds": {
+   "id": "dandiya-rounds",
+   "type": "contests",
+   "name": "Dandiya rounds",
+   "summary": "Partner dandiya to old garba songs: rhythm, memory, footwork and a great deal of joy.",
+   "focus": [
+    "coordination",
+    "stamina",
+    "mind"
+   ],
+   "sources": [
+    "dance"
+   ],
+   "kit": [
+    "Foam or rolled-newspaper sticks, two per player",
+    "Speaker and slow garba songs",
+    "Chairs in two rows facing each other"
+   ],
+   "contest": {
+    "teams": 2,
+    "play": "Each team learns a four-count pattern, then performs it together to a song. Points for keeping time, for every player taking part, and for one new move the team invents.",
+    "fair": "The other team’s captain and the leader score each performance out of ten together."
+   },
+   "levels": {
+    "active": {
+     "title": "Standing, stepping with a partner",
+     "art": "danceStand",
+     "steps": [
+      "Face your partner, an arm’s length apart.",
+      "Tap your own sticks, then tap your partner’s right stick, then your own, then their left.",
+      "Add a step to the side and back on counts three and four.",
+      "Change partners at the end of each verse by stepping one place along the line."
+     ],
+     "dose": "Three songs of three to four minutes.",
+     "score": "The team score counts every player who keeps time, at any level, equally."
+    },
+    "steady": {
+     "title": "Standing on the spot",
+     "art": "danceStand",
+     "steps": [
+      "Stand in front of your chair, facing your partner.",
+      "Same stick pattern, with no stepping: just bend your knees to the beat.",
+      "Hold one stick and touch the chair back with that hand if you like.",
+      "Sit for a verse whenever you want."
+     ],
+     "dose": "Three songs of three to four minutes.",
+     "score": "Same as Active: one point for each verse in time."
+    },
+    "gentle": {
+     "title": "Seated dandiya",
+     "art": "danceSeat",
+     "steps": [
+      "Sit facing a seated partner, knees not touching.",
+      "Tap your own sticks, then your partner’s, at chest height.",
+      "Add a foot tap on counts three and four.",
+      "Seated players change partners by the standing players moving, not you."
+     ],
+     "dose": "Three songs of three to four minutes.",
+     "score": "Same as Active: one point for each verse in time."
+    }
+   },
+   "cues": [
+    "Soft taps at chest height.",
+    "Slow song, small steps."
+   ],
+   "safety": "Foam or paper sticks only, never wooden ones. Songs stay at a slow tempo, and nobody turns on the spot.",
+   "dates": []
   },
   "four-station-final": {
    "id": "four-station-final",
@@ -712,6 +937,74 @@ const LIBRARY = {
    "dates": [
     "2027-01-15"
    ]
+  },
+  "housie-moves": {
+   "id": "housie-moves",
+   "type": "contests",
+   "name": "Housie moves",
+   "summary": "Tambola, with a move for every number called: listening, memory and gentle movement in one.",
+   "focus": [
+    "mind",
+    "stamina",
+    "mobility"
+   ],
+   "sources": [
+    "dualtask"
+   ],
+   "kit": [
+    "Housie tickets, one per team",
+    "Number board or a phone app to call the numbers",
+    "A move chart on the wall: 1 to 30 arm moves, 31 to 60 leg moves, 61 to 90 a clap pattern"
+   ],
+   "contest": {
+    "teams": 4,
+    "play": "The leader calls a number. Every player does that number’s move for ten counts. Teams mark their ticket only if the whole team did the move. Prizes for early five, each line and full house.",
+    "fair": "A rival umpire checks the ticket at every claim, against the called numbers."
+   },
+   "levels": {
+    "active": {
+     "title": "Standing moves",
+     "art": "marchStand",
+     "steps": [
+      "Stand with your chair behind you.",
+      "Arm moves: overhead reach, punches or arm circles.",
+      "Leg moves: marching, heel raises or side steps.",
+      "Clap moves: clap a rhythm while marching."
+     ],
+     "dose": "Ten counts a number, about 30 numbers.",
+     "score": "A number counts for the team when every player has done its move at their own level."
+    },
+    "steady": {
+     "title": "Standing at the chair",
+     "art": "marchStand",
+     "steps": [
+      "Stand behind your chair, one hand on it.",
+      "Arm moves with your free arm, then swap.",
+      "Leg moves: march, heel raises or a small side step.",
+      "Sit for any number you like and do it seated."
+     ],
+     "dose": "Ten counts a number, about 30 numbers.",
+     "score": "Same as Active: your seated or standing version counts the same."
+    },
+    "gentle": {
+     "title": "Seated moves",
+     "art": "seatedMarch",
+     "steps": [
+      "Sit tall, away from the chair back.",
+      "Arm moves: reach, punch or circle.",
+      "Leg moves: seated march, heel and toe taps, or knee lifts.",
+      "Clap moves: clap and tap your knees."
+     ],
+     "dose": "Ten counts a number, about 30 numbers.",
+     "score": "Same as Active: your seated version counts the same."
+    }
+   },
+   "cues": [
+    "Move first, then mark the ticket.",
+    "Use the old housie rhymes: ‘two little ducks, twenty-two’."
+   ],
+   "safety": "The leader calls slowly, about one number every 30 seconds, so nobody rushes.",
+   "dates": []
   },
   "leg-day-ladder": {
    "id": "leg-day-ladder",
@@ -965,6 +1258,73 @@ const LIBRARY = {
    "dates": [
     "2027-01-14"
    ]
+  },
+  "pithu-tower": {
+   "id": "pithu-tower",
+   "type": "contests",
+   "name": "Pithu tower",
+   "summary": "The old street game of pithu, rebuilt for a clubhouse: knock the tower down, then rebuild it as a team.",
+   "focus": [
+    "coordination",
+    "balance",
+    "mind"
+   ],
+   "sources": [],
+   "kit": [
+    "Ten plastic cups per team",
+    "A table for each tower",
+    "Three soft balls per team"
+   ],
+   "contest": {
+    "teams": 4,
+    "play": "Each team throws at its own tower of ten cups on a table. When the tower falls, the team rebuilds it in the same shape at the table before throwing again. The team with the most towers knocked and rebuilt in ten minutes wins.",
+    "fair": "A rival umpire checks each rebuilt tower is the right shape before it counts."
+   },
+   "levels": {
+    "active": {
+     "title": "Throw from three metres, then rebuild",
+     "art": "tossStand",
+     "steps": [
+      "Throw underarm from the far line, three metres from the table.",
+      "After the tower falls, walk to the table and rebuild your share of cups.",
+      "Stand at the table, feet apart, to stack.",
+      "Walk back to the line along the side, not across."
+     ],
+     "dose": "Turns for ten minutes.",
+     "harder": "Use your other hand to throw.",
+     "score": "Each player knocks and rebuilds the same share of cups, so every level adds equally to the tower count."
+    },
+    "steady": {
+     "title": "Throw from two metres, rebuild standing",
+     "art": "tossStand",
+     "steps": [
+      "Throw underarm from the middle line, with a chair beside you.",
+      "Rebuild at the table with one hand on the table edge if you like.",
+      "Pass cups to Gentle players at the table.",
+      "Sit whenever you need to."
+     ],
+     "dose": "Turns for ten minutes.",
+     "score": "Your nearer line keeps your share of the count equal to Active."
+    },
+    "gentle": {
+     "title": "Seated throw and seated rebuild",
+     "art": "tossSeat",
+     "steps": [
+      "Sit at the near line, one and a half metres from the table, and throw underarm.",
+      "Then sit at the table and build the bottom row of the tower.",
+      "Team-mates pass you the cups.",
+      "Count the cups aloud as you build."
+     ],
+     "dose": "Turns for ten minutes.",
+     "score": "Your nearer line and seated building keep your share of the count equal to Active."
+    }
+   },
+   "cues": [
+    "Throw, then walk. Never run to the table.",
+    "Bottom row wide and steady."
+   ],
+   "safety": "Cups stay on the table. Any that fall to the floor are picked up by assistants only.",
+   "dates": []
   },
   "republic-day-parade": {
    "id": "republic-day-parade",
@@ -1232,6 +1592,74 @@ const LIBRARY = {
     "2027-01-11"
    ]
   },
+  "soft-boccia": {
+   "id": "soft-boccia",
+   "type": "contests",
+   "name": "Soft boccia",
+   "summary": "A target-ball game played the world over by seated and standing players alike: aim, a steady trunk and calm nerves.",
+   "focus": [
+    "coordination",
+    "balance",
+    "mind"
+   ],
+   "sources": [],
+   "kit": [
+    "Six soft fabric balls per team, in two colours",
+    "One white target ball (the jack)",
+    "Masking tape for the throwing lines"
+   ],
+   "contest": {
+    "teams": 2,
+    "play": "Each end, the jack is rolled out first. Teams take turns to roll or throw their balls. The team with the ball nearest the jack scores a point for every ball nearer than the other team’s best. First to seven points wins.",
+    "fair": "One umpire from each team measures with a tape when it is close. Both must agree."
+   },
+   "levels": {
+    "active": {
+     "title": "Standing roll",
+     "art": "tossStand",
+     "steps": [
+      "Stand behind the line, one foot a small step ahead.",
+      "Swing the ball underarm and let it go low, so it rolls.",
+      "Bend at the knees, not the back.",
+      "Stay behind the line until the ball stops."
+     ],
+     "dose": "Six ends, one or two balls each an end.",
+     "harder": "Throw from the back line, two metres further.",
+     "score": "Each ball counts the same, whatever the level. Lines are set so every level has the same chance."
+    },
+    "steady": {
+     "title": "Standing roll beside a chair",
+     "art": "tossStand",
+     "steps": [
+      "Stand behind the line with a chair at your side to touch.",
+      "Roll the ball underarm without leaning past your front foot.",
+      "Use either hand.",
+      "Sit between turns."
+     ],
+     "dose": "Six ends, one or two balls each an end.",
+     "harder": "Roll without touching the chair.",
+     "score": "Your line is one metre closer than Active, so each ball counts the same."
+    },
+    "gentle": {
+     "title": "Seated roll",
+     "art": "tossSeat",
+     "steps": [
+      "Sit at the front of your chair at the line, feet flat and apart.",
+      "Swing the ball beside the chair and let it go forward.",
+      "Sit back tall after each ball.",
+      "An assistant hands you each ball."
+     ],
+     "dose": "Six ends, one or two balls each an end.",
+     "score": "Your line is one and a half metres closer than Active, so each ball counts the same."
+    }
+   },
+   "cues": [
+    "Look at the jack, not your hand.",
+    "Soft and low beats hard and high."
+   ],
+   "safety": "Assistants fetch every ball. Nobody walks onto the court until the umpires call the end.",
+   "dates": []
+  },
   "stair-master": {
    "id": "stair-master",
    "type": "contests",
@@ -1302,6 +1730,77 @@ const LIBRARY = {
    "dates": [
     "2027-01-18"
    ]
+  },
+  "stapu-steps": {
+   "id": "stapu-steps",
+   "type": "contests",
+   "name": "Stapu steps",
+   "summary": "Step patterns on a floor grid, like a slow game of stapu: better balance, quicker feet and a sharper memory.",
+   "focus": [
+    "balance",
+    "coordination",
+    "mind"
+   ],
+   "sources": [
+    "squarestep",
+    "stepping"
+   ],
+   "kit": [
+    "Masking tape for a grid of 4 squares across and 10 long, each square about 25 cm",
+    "Pattern cards, from easy to hard",
+    "Chairs along both sides of the grid"
+   ],
+   "contest": {
+    "teams": 4,
+    "play": "The leader shows a step pattern for ten seconds, then turns the card over. Players step it from memory. Every level scores up to three points a pattern, and team totals go on the board.",
+    "fair": "A rival umpire holds the card and checks each step against it."
+   },
+   "levels": {
+    "active": {
+     "title": "Walk the grid from memory",
+     "art": "sideStep",
+     "steps": [
+      "Look at the pattern card, then step the pattern forward along the grid.",
+      "Forward, sideways and diagonal steps, one square at a time.",
+      "Keep your eyes ahead, not on your feet.",
+      "Walk back beside the grid to your team."
+     ],
+     "dose": "Six patterns, two lengths each.",
+     "score": "A pattern with no mistakes scores three. One mistake scores two. Finishing scores one.",
+     "harder": "Patterns with backward steps, or the leader calls the pattern aloud instead of showing it."
+    },
+    "steady": {
+     "title": "Short grid beside the chairs",
+     "art": "sideStepChair",
+     "steps": [
+      "Use the first five rows only, with the row of chairs on your side.",
+      "Step the pattern with one hand free to touch a chair back.",
+      "Only forward and sideways steps.",
+      "Pause on any square for as long as you like."
+     ],
+     "dose": "Six patterns, one length each.",
+     "score": "Same as Active: three for no mistakes, two for one mistake, one for finishing.",
+     "harder": "Step without touching the chairs."
+    },
+    "gentle": {
+     "title": "Seated foot pattern",
+     "art": "footCircle",
+     "steps": [
+      "Sit with a small grid of four squares taped in front of your chair.",
+      "Move one foot to each square in the pattern, then back to the start.",
+      "Say the square aloud as you touch it: front, side, back.",
+      "Change feet each pattern."
+     ],
+     "dose": "Six patterns, each foot in turn.",
+     "score": "Same as Active: three for no mistakes, two for one mistake, one for finishing."
+    }
+   },
+   "cues": [
+    "Look, remember, then step.",
+    "Small, sure steps. Speed earns no points."
+   ],
+   "safety": "Use flat masking tape only, never mats or rope. Each player starts when the player ahead has left the grid.",
+   "dates": []
   },
   "station-championship": {
    "id": "station-championship",
@@ -1917,6 +2416,166 @@ const LIBRARY = {
     "2026-12-31"
    ]
   },
+  "action-charades": {
+   "id": "action-charades",
+   "type": "warmups",
+   "name": "Action charades",
+   "summary": "Act out a film title or an everyday task without words: big movements and big laughs.",
+   "focus": [
+    "mobility",
+    "mind",
+    "coordination"
+   ],
+   "sources": [],
+   "kit": [
+    "Slips with film titles and daily tasks such as kneading dough, flying a kite or hanging washing"
+   ],
+   "levels": {
+    "active": {
+     "title": "Standing, whole body",
+     "art": "danceStand",
+     "steps": [
+      "Pick a slip and act it out for your team, standing, with big arm and leg movements.",
+      "Your team has one minute to guess.",
+      "Everyone copies the action ten times once it is guessed."
+     ],
+     "dose": "One turn each, about ten minutes."
+    },
+    "steady": {
+     "title": "Standing at the chair",
+     "art": "danceStand",
+     "steps": [
+      "Act standing by your chair, using one or both arms.",
+      "Sit to act whenever you like.",
+      "Copy the action ten times once it is guessed."
+     ],
+     "dose": "One turn each, about ten minutes."
+    },
+    "gentle": {
+     "title": "Seated acting",
+     "art": "danceSeat",
+     "steps": [
+      "Act seated, using arms, shoulders, face and feet.",
+      "Copy the action ten times once it is guessed."
+     ],
+     "dose": "One turn each, about ten minutes."
+    }
+   },
+   "cues": [
+    "Make it big: reach high, reach wide.",
+    "No words, but you may hum the song."
+   ],
+   "safety": "No crouching or kneeling in an act. Mime it from standing or seated.",
+   "dates": []
+  },
+  "antakshari-march": {
+   "id": "antakshari-march",
+   "type": "warmups",
+   "name": "Antakshari march",
+   "summary": "March to a song, then sing the next one from its last letter: a warm-up for the legs and the memory.",
+   "focus": [
+    "stamina",
+    "mind"
+   ],
+   "sources": [
+    "dualtask"
+   ],
+   "kit": [
+    "A clear floor and a chair for each player"
+   ],
+   "levels": {
+    "active": {
+     "title": "Marching and singing",
+     "art": "marchStand",
+     "steps": [
+      "March on the spot while the group sings a song together.",
+      "When the leader claps, the song stops. The next team must start a song with its last letter.",
+      "Keep marching while you think."
+     ],
+     "dose": "Eight to ten songs, about ten minutes."
+    },
+    "steady": {
+     "title": "Marching at the chair",
+     "art": "marchStand",
+     "steps": [
+      "Stand behind your chair, one hand on it.",
+      "March to a comfortable height while singing.",
+      "Sit and keep marching whenever you like."
+     ],
+     "dose": "Eight to ten songs, about ten minutes."
+    },
+    "gentle": {
+     "title": "Seated march and sing",
+     "art": "seatedMarch",
+     "steps": [
+      "Sit tall, away from the chair back.",
+      "Lift knees in turn and swing your arms while you sing.",
+      "Clap on every line ending."
+     ],
+     "dose": "Eight to ten songs, about ten minutes."
+    }
+   },
+   "cues": [
+    "If you are short of breath, sing softer, not stop marching.",
+    "Help each other with the words."
+   ],
+   "safety": "Breathing should stay easy enough to sing.",
+   "dates": []
+  },
+  "bucket-band": {
+   "id": "bucket-band",
+   "type": "warmups",
+   "name": "Bucket band",
+   "summary": "Drum on upturned buckets in call and response: rhythm, shoulder movement and a team sound.",
+   "focus": [
+    "coordination",
+    "mobility",
+    "stamina"
+   ],
+   "sources": [],
+   "kit": [
+    "An upturned plastic bucket or a sturdy box per player",
+    "Two wooden spoons or rolled newspapers per player"
+   ],
+   "levels": {
+    "active": {
+     "title": "Standing drummer",
+     "art": "pressStand",
+     "steps": [
+      "Stand with the bucket on a chair in front of you.",
+      "The leader plays a short rhythm; everyone plays it back.",
+      "Add a step to the side on every fourth beat."
+     ],
+     "dose": "About ten rhythms, ten minutes."
+    },
+    "steady": {
+     "title": "Standing at the bucket",
+     "art": "pressStand",
+     "steps": [
+      "Stand with the bucket on a chair in front of you, feet still.",
+      "Play back each rhythm, using both arms.",
+      "Sit and drum whenever you like."
+     ],
+     "dose": "About ten rhythms, ten minutes."
+    },
+    "gentle": {
+     "title": "Seated drummer",
+     "art": "pressSeat",
+     "steps": [
+      "Sit with the bucket between your feet or on a stool in front of you.",
+      "Play back each rhythm.",
+      "Add a foot tap on the last beat."
+     ],
+     "dose": "About ten rhythms, ten minutes."
+    }
+   },
+   "cues": [
+    "Loose wrists, strong shoulders.",
+    "Listen, then play."
+   ],
+   "safety": "Keep the sound moderate. The bucket stays at waist height, so nobody bends down to play.",
+   "dates": []
+  },
   "clap-on-threes": {
    "id": "clap-on-threes",
    "type": "warmups",
@@ -2358,6 +3017,62 @@ const LIBRARY = {
     "2027-01-23"
    ]
   },
+  "scarf-juggling": {
+   "id": "scarf-juggling",
+   "type": "warmups",
+   "name": "Scarf juggling",
+   "summary": "Learn to juggle with light scarves that float down slowly. Learning a new skill like this is good for the brain at any age.",
+   "focus": [
+    "coordination",
+    "mind",
+    "mobility"
+   ],
+   "sources": [
+    "juggling"
+   ],
+   "kit": [
+    "Two or three light chiffon scarves or dupattas per player"
+   ],
+   "levels": {
+    "active": {
+     "title": "Two, then three scarves",
+     "art": "relayStand",
+     "steps": [
+      "Throw one scarf up across your body and catch it with the other hand.",
+      "Then two scarves: throw the first, and as it peaks, throw the second.",
+      "Try three when two feels easy."
+     ],
+     "dose": "Five minutes, building up."
+    },
+    "steady": {
+     "title": "One, then two scarves at the chair",
+     "art": "relayStand",
+     "steps": [
+      "Stand in front of your chair.",
+      "Throw one scarf across and catch it with the other hand.",
+      "Try two scarves when one feels easy.",
+      "Let a dropped scarf lie; an assistant picks it up."
+     ],
+     "dose": "Five minutes, sitting whenever you like."
+    },
+    "gentle": {
+     "title": "Seated, one or two scarves",
+     "art": "relaySeat",
+     "steps": [
+      "Sit tall, away from the chair back.",
+      "Throw a scarf up and catch it with the same hand, then the other hand.",
+      "Try two scarves when one feels easy."
+     ],
+     "dose": "Five minutes."
+    }
+   },
+   "cues": [
+    "Throw high, catch low.",
+    "Claw down on the scarf, like picking a mango."
+   ],
+   "safety": "Nobody bends to the floor for a scarf. Assistants collect them.",
+   "dates": []
+  },
   "anulom-vilom": {
    "id": "anulom-vilom",
    "type": "cooldowns",
@@ -2684,6 +3399,54 @@ const LIBRARY = {
     "2027-01-20",
     "2027-01-27"
    ]
+  },
+  "story-stretch": {
+   "id": "story-stretch",
+   "type": "cooldowns",
+   "name": "Story stretch",
+   "summary": "Slow seated stretches, each held while one person shares a short memory: stretching and good company.",
+   "focus": [
+    "mobility",
+    "relaxation"
+   ],
+   "sources": [],
+   "kit": [
+    "A chair for each player in a circle",
+    "A bowl of prompt slips such as ‘your first film in a cinema hall’ or ‘a favourite festival meal’"
+   ],
+   "levels": {
+    "active": {
+     "title": "Seated and standing stretches",
+     "steps": [
+      "The leader names a stretch and picks a slip.",
+      "Hold the stretch while one person answers the prompt in about 30 seconds.",
+      "Standing stretches: calf and side bend holding the chair. Seated: hamstrings, chest, neck."
+     ],
+     "dose": "Six stretches, each held for 30 seconds."
+    },
+    "steady": {
+     "title": "Mostly seated",
+     "steps": [
+      "Same stories, with all stretches seated except the calf stretch at the chair.",
+      "Breathe slowly while you listen."
+     ],
+     "dose": "Six stretches, each held for 30 seconds."
+    },
+    "gentle": {
+     "title": "All seated",
+     "steps": [
+      "All stretches seated: shoulders, chest, gentle twist, hamstrings with the heel on the floor, ankles.",
+      "Listen, breathe and ease into each stretch."
+     ],
+     "dose": "Six stretches, each held for 30 seconds."
+    }
+   },
+   "cues": [
+    "Ease a little further on each out-breath.",
+    "Everyone may pass on a prompt."
+   ],
+   "safety": "Stretch to mild tension, never pain.",
+   "dates": []
   }
  }
 };
