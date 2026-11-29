@@ -17,6 +17,8 @@ const NAV = [
   ] },
 ];
 const CTA = { href: "join.html", label: "Book a free trial", pages: ["join.html"] };
+// The latest approved A4 pamphlet (source and print files in marketing/pamphlet/).
+const PAMPHLET = { href: "marketing/pamphlet/raunaq-club-pamphlet-A4.pdf", label: "Download our pamphlet (PDF)", download: "raunaq-club-pamphlet.pdf" };
 
 const FOOTER = [
   { title: "The club", links: [
@@ -27,6 +29,7 @@ const FOOTER = [
     { href: "safety.html", label: "Safety" },
     { href: "pricing.html", label: "Price" },
     { href: "join.html", label: "Book a free trial week" },
+    PAMPHLET,
   ] },
   { title: "For partners", links: NAV.find((n) => n.menu).menu },
 ];
@@ -102,7 +105,7 @@ class SiteFooter extends HTMLElement {
     const cols = FOOTER.map((c) => `
       <nav aria-label="${c.title}">
         <h2>${c.title}</h2>
-        <ul>${c.links.map((l) => `<li><a href="${l.href}">${l.label}</a></li>`).join("")}</ul>
+        <ul>${c.links.map((l) => `<li><a href="${l.href}"${l.download ? ` download="${l.download}"` : ""}>${l.label}</a></li>`).join("")}</ul>
       </nav>`).join("");
     this.innerHTML = `
       <footer class="site-foot">
