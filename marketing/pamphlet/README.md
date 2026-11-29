@@ -8,7 +8,7 @@ Two-sided A4 pamphlet for circulating in Santur Aspira before enrolment opens on
 | `raunaq-club-pamphlet-A4.pdf` | Trimmed A4 (210 x 297 mm). For an office printer, WhatsApp or email. |
 | `preview-front.png`, `preview-back.png` | Quick look at each side, 150 dpi. |
 | `pamphlet.html` | The source. Edit text here, then rebuild. |
-| `hero-art.svg` | Front illustration: neighbours playing balloon volleyball at sunrise (original vector art, site palette). |
+| (front, inline) | The morning dial from the website: the six parts of the 90-minute session, drawn as vector in `pamphlet.html`. |
 | `qr-whatsapp.svg`, `qr-website.svg` | QR codes on the back, 32 mm each (vector). |
 | `fonts/` | Bricolage Grotesque, Lexend and Anek Devanagari (SIL Open Font License, from Google Fonts), so the build works offline. |
 
