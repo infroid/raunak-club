@@ -17,6 +17,7 @@ const { FIG } = require("../assets/figures.js");
 const levelsFile = readJSON("levels.json");
 const { sources } = readJSON("sources.json");
 const tags = readJSON("tags.json");
+const assessment = readJSON("assessment.json");
 const LEVEL_IDS = levelsFile.levels.map((l) => l.id);
 
 /* ---- Load and check every activity ---- */
@@ -91,6 +92,36 @@ PLAN.days.forEach((d) => {
 });
 PLAN.batches.forEach((b) => { if (!/^\d{2}:\d{2}$/.test(b.start)) fail(`assets/plan.js, batch ${b.id}`, "start must look like 08:30"); });
 
+/* ---- Check the fitness check rules ---- */
+(() => {
+  const where = "activities/assessment.json";
+  const outcomes = ["notEligible", "physioFirst"];
+  const testIds = new Set();
+  (assessment.screening.questions || []).forEach((q) => {
+    if (!isText(q.id) || !isText(q.q)) fail(where, "every screening question needs an id and a question");
+    if (!outcomes.includes(q.ifYes)) fail(where, `screening "${q.id}": ifYes must be one of ${outcomes.join(", ")}`);
+  });
+  (assessment.tests.questions || []).forEach((q) => {
+    testIds.add(q.id);
+    if (!isText(q.id) || !isText(q.q)) fail(where, "every test needs an id and a question");
+    if (!Array.isArray(q.options) || q.options.length < 2) fail(where, `test "${q.id}" needs at least two options`);
+    else q.options.forEach((o) => {
+      if (!isText(o.label) || typeof o.points !== "number") fail(where, `test "${q.id}": each option needs a label and numeric points`);
+      if (o.result !== undefined && o.result !== "notEligible") fail(where, `test "${q.id}": an option's result can only be notEligible`);
+    });
+  });
+  let last = Infinity;
+  (assessment.levels || []).forEach((r) => {
+    if (!LEVEL_IDS.includes(r.level)) fail(where, `unknown level "${r.level}"`);
+    if (typeof r.minScore !== "number" || r.minScore > last) fail(where, "levels must run from hardest to easiest with falling minScore");
+    last = r.minScore;
+    Object.keys(r.require || {}).filter((k) => !testIds.has(k)).forEach((k) => fail(where, `level "${r.level}" requires unknown test "${k}"`));
+  });
+  [...LEVEL_IDS, ...outcomes].filter((k) => !isText((assessment.results || {})[k])).forEach((k) => fail(where, `missing result text for "${k}"`));
+  if (!isText(assessment.final)) fail(where, `"final" must be text`);
+  delete assessment.$comment;
+})();
+
 if (errors.length) {
   console.error(`Found ${errors.length} problem${errors.length > 1 ? "s" : ""}:\n  ${errors.join("\n  ")}`);
   process.exit(1);
@@ -105,7 +136,7 @@ Object.values(activities).forEach((a) => { a.dates = used[a.id] || []; });
 const outputs = {};
 
 const library = {
-  levels: levelsFile.levels, check: levelsFile.check, rules: levelsFile.rules,
+  levels: levelsFile.levels, rules: levelsFile.rules, assessment,
   focus: tags.focus, types: tags.types, sources, activities,
 };
 outputs["assets/activities.js"] =
