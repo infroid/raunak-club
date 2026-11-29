@@ -26,7 +26,7 @@ Two-sided A4 pamphlet for circulating in Santur Aspira before enrolment opens on
 
 If the number or domain changes, regenerate the QR codes (Python, `pip install segno`):
 
-    python3 -c "import segno; segno.make('https://raunaq-club.infroid.in', error='q').save('qr-website.svg', border=0, dark='#102a2b', xmldecl=False, omitsize=True)"
+    python3 -c "import segno; segno.make('https://raunaq-club.infroid.in', error='q').save('qr-website.svg', border=4, light='#ffffff', dark='#102a2b', xmldecl=False, omitsize=True)"
 
 ## Rebuild
 
