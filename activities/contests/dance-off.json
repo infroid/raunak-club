@@ -1,7 +1,7 @@
 {
   "$schema": "../schema.json",
   "name": "Dance-off",
-  "summary": "Twenty minutes of dancing is the best-disguised exercise there is.",
+  "summary": "Twenty minutes of dancing: good exercise that feels like fun.",
   "focus": [
     "stamina",
     "coordination",
