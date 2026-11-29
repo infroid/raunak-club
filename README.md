@@ -5,7 +5,8 @@ Static site for Raunaq Club, a daily morning activity club for people over 50, r
 | Page | Audience |
 | --- | --- |
 | `index.html` | Members and their families (the main site) |
-| `calendar.html` | The daily plan: free trial week and January, with a version for each batch |
+| `calendar.html` | The daily plan: free trial week and January, every part of the morning at your level |
+| `activities.html` | The activity library: every contest, warm-up and cool-down at three levels, with filters and a level self-check |
 | `franchise.html` | People who want to run a club in their society |
 | `business-model.html` | Business model analysis with draft-vs-market costs (set to `noindex`) |
 
@@ -37,13 +38,36 @@ Other shared pieces: all styles in `assets/site.css`, the WhatsApp hand-over for
 
 To add a page: copy the `<head>` of an existing page, add the two tags above around a `<main id="main">`, and add the page to `NAV` or `FOOTER`.
 
-## Updating the daily plan
+## Activities and the daily plan
 
-- `assets/plan.js` holds everything: the batches and their start times, the team names, every game (with its contest rules and a version for each batch), warm-ups, cool-downs and the day-by-day schedule.
-- To add or retime a batch, edit the `batches` list at the top of that file. Each batch has a `level` (`active` or `gentle`) that decides which version of each game it plays.
-- To plan the next month, add lines to `days` with their dates and update `phases` and `weeks`.
-- `assets/figures.js` draws the exercise pictures. Each game version points to a picture by key.
-- After editing the plan, rebuild the calendar files (one per batch): `node scripts/make-ics.js`.
+Every activity has three versions, one per fitness level, so one batch can mix fitness levels:
+
+| Level | Plain words | Who |
+| --- | --- | --- |
+| Active | Fully fit | Walks briskly unaided, stairs without the rail |
+| Steady | Partly fit | Walks unaided but slower, needs hands or a rail at times |
+| Gentle | Needs support | Stick or walker, recent fall or operation, told to go slow |
+
+```
+activities/
+  contests/*.json    one file per team contest (file name = id)
+  warmups/*.json     one file per warm-up
+  cooldowns/*.json   one file per cool-down
+  levels.json        the three levels, the self-check questions, the level rules
+  tags.json          allowed focus tags and the three kinds of activity
+  sources.json       evidence an activity can cite
+  schema.json        the shape of an activity file (editors autocomplete from it)
+assets/plan.js       batches, weeks and which activity runs on which morning
+scripts/build.js     checks everything, writes assets/activities.js and the .ics files
+```
+
+**Add an activity:** copy a similar file in the right folder, rename it (lower-case words with hyphens; that is its id), fill in all three levels, then run `node scripts/build.js`. It appears in the library straight away. To put it on a morning, use its id as `warm`, `game` or `cool` in a line of `days` in `assets/plan.js` and build again.
+
+**What the build checks:** every level is present with 2 to 6 steps and a dose, contests have rules and a picture, pictures exist in `assets/figures.js`, focus tags and sources are known, and every morning in the plan points to a real activity of the right kind. It stops with a list of problems if anything is wrong. GitHub runs `node scripts/build.js --check` on every push and pull request, so a forgotten build fails the check.
+
+**Contest scoring with mixed levels:** each level has its own `score` line set so every level can earn the same points, and teams are drawn level by level.
+
+Other plan edits: retime batches in `batches` at the top of `assets/plan.js`; plan the next month by adding lines to `days` and updating `phases` and `weeks`. `assets/figures.js` draws the exercise pictures; a version points to one with `art`.
 
 ## Changing the numbers
 
@@ -55,5 +79,5 @@ Every cost, the list price, the batch size, the royalty rate and the collection 
 2. Batch start times in `assets/plan.js` (8:30 and 10:30) are provisional.
 3. Franchise terms and the royalty rate are proposals.
 4. The safety section states commitments (physiotherapist, three CPR-trained staff, screening). Have them in place before the trial week.
-5. Have a physiotherapist review `assets/plan.js` before the first session.
+5. Have a physiotherapist review the activities in `activities/` (all three levels) before the first session.
 6. Add a privacy policy before collecting health information.

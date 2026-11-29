@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "name": "Tip-toe wave",
+  "summary": "Strong calves and ankles for steadier walking and climbing kerbs.",
+  "focus": [
+    "strength",
+    "balance"
+  ],
+  "sources": [
+    "otago"
+  ],
+  "kit": [
+    "A sturdy chair for each player"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "Each team sends a wave of heel raises down its line and back, each player doing their own level’s raise in turn. Most clean waves in two minutes wins.",
+    "fair": "A rival umpire stands at the end of your line and cancels any wave where a heel is skipped or bounced."
+  },
+  "levels": {
+    "active": {
+      "title": "Fingertip heel and toe raises",
+      "art": "heelRaise",
+      "steps": [
+        "Stand behind your chair, fingertips on its back, feet hip-width apart.",
+        "Rise onto the balls of your feet for two counts, lower for two counts.",
+        "Then rock back onto your heels and lift your toes, keeping your hips still.",
+        "Stand tall throughout; don’t lean on the chair."
+      ],
+      "dose": "Two sets of ten heel raises and ten toe raises.",
+      "harder": "Single-leg heel raises, holding the chair with one hand."
+    },
+    "steady": {
+      "title": "Two-hand heel and toe raises",
+      "art": "heelRaise",
+      "steps": [
+        "Stand behind your chair with both hands on its back, feet hip-width apart.",
+        "Rise onto your toes for two counts, lower for two counts.",
+        "Lift your toes, keeping your heels down, for two counts.",
+        "Rest seated between sets."
+      ],
+      "dose": "Two sets of ten heel raises and ten toe raises.",
+      "harder": "Lighten your grip to fingertips."
+    },
+    "gentle": {
+      "title": "Seated heel and toe lifts",
+      "art": "seatedHeel",
+      "steps": [
+        "Sit tall with feet flat, hip-width apart.",
+        "Lift both heels as high as you can, hold for two counts, lower.",
+        "Then lift your toes, keeping your heels down.",
+        "For more work, press your hands down on your knees as you lift."
+      ],
+      "dose": "Two sets of fifteen heel lifts and fifteen toe lifts.",
+      "harder": "Stand holding the chair with both hands for the last five."
+    }
+  },
+  "cues": [
+    "Up through the big toe, not rolling to the little toe.",
+    "Two counts up, two counts down. No bouncing."
+  ],
+  "safety": "Cramp in the calf: stop, sit and pull the foot towards you."
+}

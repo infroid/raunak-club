@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "name": "Bottle beat battle",
+  "summary": "Arm and shoulder strength for lifting a pressure cooker, a shopping bag or a grandchild.",
+  "focus": [
+    "strength",
+    "coordination"
+  ],
+  "sources": [
+    "who"
+  ],
+  "kit": [
+    "Two bottles each: 1 litre (Active), 500 ml (Steady), 500 ml or empty (Gentle)",
+    "A song with a steady beat"
+  ],
+  "contest": {
+    "teams": 2,
+    "play": "Two teams lift in time to the same song: up for two beats, down for two. The team that stays together on the beat wins the round. Best of three songs. Every level lifts to the same beat, so everyone counts.",
+    "fair": "Each team’s umpire watches the rival team and calls anyone who races ahead of the beat or swings the bottles."
+  },
+  "levels": {
+    "active": {
+      "title": "Standing curl and press",
+      "art": "bottleStand",
+      "steps": [
+        "Stand with feet hip-width apart, knees soft, a 1-litre bottle in each hand, palms forward.",
+        "Curl both bottles to your shoulders, elbows tucked at your sides, then lower slowly.",
+        "After ten curls, press both bottles overhead ten times, arms finishing beside your ears.",
+        "Breathe out as you lift, in as you lower."
+      ],
+      "dose": "Two sets of ten curls and ten presses, one song each.",
+      "harder": "Lower over four beats instead of two."
+    },
+    "steady": {
+      "title": "Standing curl, seated press",
+      "art": "bottleSeat",
+      "steps": [
+        "Stand in front of your chair with a 500 ml bottle in each hand.",
+        "Curl both bottles to your shoulders and lower slowly, ten times.",
+        "Sit down for the presses: lift both bottles from your shoulders to overhead, or as high as your shoulders allow.",
+        "Breathe out as you lift, in as you lower."
+      ],
+      "dose": "Two sets of ten curls and eight presses.",
+      "harder": "Do the presses standing, back near a wall."
+    },
+    "gentle": {
+      "title": "Seated curl and raise",
+      "art": "bottleSeat",
+      "steps": [
+        "Sit tall, away from the chair back, one 500 ml bottle in each hand (or none).",
+        "Curl one arm at a time to your shoulder and lower slowly.",
+        "Then raise both arms forward to shoulder height, thumbs up, and lower.",
+        "Rest your hands on your lap between sets."
+      ],
+      "dose": "Two sets of eight curls on each arm and eight raises.",
+      "harder": "Curl both arms together."
+    }
+  },
+  "cues": [
+    "Elbows stay glued to your sides on the curl.",
+    "Slow on the way down: count two.",
+    "No swinging. If you have to swing, the bottle is too heavy."
+  ],
+  "safety": "Shoulder pain means stay below shoulder height. Never hold your breath while lifting; people with high BP should breathe out on every lift."
+}

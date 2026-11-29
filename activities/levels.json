@@ -1,0 +1,44 @@
+{
+  "$comment": "The three fitness levels. Every activity has one version for each level, so one batch can mix all three. Order matters: easiest last.",
+  "levels": [
+    {
+      "id": "active",
+      "name": "Active",
+      "plain": "Fully fit",
+      "who": "Walks briskly without support, climbs stairs without needing the rail, and stands for ten minutes or more without discomfort.",
+      "how": "Mostly standing, with light weights and a chair within reach.",
+      "effort": "Effort 5 to 6 out of 10: breathing harder, still able to speak in short sentences."
+    },
+    {
+      "id": "steady",
+      "name": "Steady",
+      "plain": "Partly fit",
+      "who": "Walks without a stick but more slowly, uses hands or a rail on stairs and when getting up, tires after a few minutes of standing, or has some balance or joint worries.",
+      "how": "Standing with a hand on a chair or rail, with a seat behind you to rest whenever you like.",
+      "effort": "Effort 4 to 5 out of 10: warm and breathing a little faster, talking comfortably."
+    },
+    {
+      "id": "gentle",
+      "name": "Gentle",
+      "plain": "Needs support",
+      "who": "Uses a stick or walker, has had a fall or an operation in the last six months, cannot stand for long, or has been told by a doctor to go slow.",
+      "how": "Seated, or standing with both hands on a chair and an assistant beside you.",
+      "effort": "Effort 3 to 4 out of 10: comfortable, able to talk and even sing."
+    }
+  ],
+  "check": {
+    "intro": "A quick self-check. Our physiotherapist confirms your level in trial week.",
+    "questions": [
+      { "id": "stick", "q": "Do you use a stick or walker, or have you had a fall or an operation in the last six months?", "ifYes": "gentle" },
+      { "id": "rise", "q": "Can you stand up from a dining chair five times in a row without using your hands?", "ifNo": "steady" },
+      { "id": "tandem", "q": "Can you stand with one foot directly in front of the other for ten seconds without holding on?", "ifNo": "steady" }
+    ],
+    "otherwise": "active"
+  },
+  "rules": [
+    "Your level is per activity, not per person. Many members are Active for arm games and Steady for balance games.",
+    "Move up a level in a game when you finish its full dose with good form, at effort 5 or less, two sessions running. Tell the leader first.",
+    "Move down a level any day you feel tired, sore or unwell. No permission needed, and it never costs your team a point.",
+    "Ribbons are drawn level by level, so every team gets a fair share of Active, Steady and Gentle players."
+  ]
+}

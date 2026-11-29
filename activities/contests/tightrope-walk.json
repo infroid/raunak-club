@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema.json",
+  "name": "Tightrope walk",
+  "summary": "Walking balance for narrow spaces, crowds and uneven paths.",
+  "focus": [
+    "balance"
+  ],
+  "sources": [
+    "otago",
+    "steadi"
+  ],
+  "kit": [
+    "A taped line beside a row of chairs or a wall rail",
+    "Bean bags"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "Steadiness beats speed. Each player takes their level’s turn and scores up to three points.",
+    "fair": "A rival umpire watches from the far end and calls step-offs, chair touches and dropped bags."
+  },
+  "levels": {
+    "active": {
+      "title": "Heel-to-toe walk with a bean bag",
+      "art": "tandemWalk",
+      "steps": [
+        "Stand at the start of the line with the row of chairs at your side and a bean bag on one open palm.",
+        "Place one foot directly in front of the other, heel touching toe.",
+        "Walk ten steps looking ahead, free hand hovering over the chairs.",
+        "Turn slowly in small steps and walk back."
+      ],
+      "dose": "Three lengths, with a rest between.",
+      "score": "A clean length scores three, one touch of the chairs scores two, a dropped bag scores one.",
+      "harder": "Pause for two counts on every third step."
+    },
+    "steady": {
+      "title": "Heel-to-toe walk at the rail",
+      "art": "tandemWalk",
+      "steps": [
+        "Stand beside the row of chairs or a rail, one hand resting on it.",
+        "Place one foot in front of the other, as close to heel-to-toe as you can.",
+        "Walk ten steps, sliding your hand along the chairs. Look ahead.",
+        "Turn slowly in small steps and walk back."
+      ],
+      "dose": "Three lengths, with a seated rest between.",
+      "score": "A length without a grab scores three, one grab scores two, two or more score one.",
+      "harder": "Carry the bean bag on your free hand."
+    },
+    "gentle": {
+      "title": "Heel-to-toe stand and sway",
+      "art": "tandemHold",
+      "steps": [
+        "Stand facing the chair back with both hands on it. An assistant stands beside you.",
+        "Place one foot in front of the other, heel near toe, and hold.",
+        "Change the front foot.",
+        "Then stand feet apart and rock your weight slowly from side to side, ten times."
+      ],
+      "dose": "Three holds each side, and two sets of rocking.",
+      "score": "Each 10-second hold scores three; a hold that needs a re-grip scores two.",
+      "harder": "Hold with one hand."
+    }
+  },
+  "cues": [
+    "Look ahead at the far wall, not at your feet.",
+    "Slow is smooth. Place each foot before you move the next."
+  ],
+  "safety": "An assistant walks beside anyone who wobbles. Never practise heel-to-toe walking at home without a kitchen counter to hold."
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema.json",
+  "name": "Pass the parcel",
+  "summary": "Laughter, a little surprise, and every joint warmed by a different leader.",
+  "focus": [
+    "mobility",
+    "mind"
+  ],
+  "sources": [],
+  "kit": [
+    "A wrapped parcel",
+    "Speaker"
+  ],
+  "levels": {
+    "active": {
+      "title": "Lead five arm circles, standing",
+      "steps": [
+        "Sit in the circle and pass the parcel to the music.",
+        "When the music stops, the holder stands and leads five big arm circles.",
+        "Everyone copies standing."
+      ],
+      "dose": "Ten minutes."
+    },
+    "steady": {
+      "title": "Lead from your chair",
+      "steps": [
+        "Pass the parcel to the music.",
+        "When you hold it at the stop, lead five arm circles standing at your chair or seated.",
+        "Copy the leader standing at your chair or seated."
+      ],
+      "dose": "Ten minutes."
+    },
+    "gentle": {
+      "title": "Seated shoulder rolls",
+      "steps": [
+        "Pass the parcel seated.",
+        "When you hold it at the stop, lead five slow shoulder rolls or wrist circles.",
+        "Everyone copies seated."
+      ],
+      "dose": "Ten minutes."
+    }
+  },
+  "cues": [
+    "Leaders: go slowly enough for everyone to follow."
+  ],
+  "safety": "Pass at chest height; no reaching far to the side."
+}

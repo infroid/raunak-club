@@ -1,0 +1,18 @@
+{
+  "$comment": "Allowed values for an activity's \"focus\" list, and the three kinds of activity (one folder each).",
+  "focus": {
+    "strength": "Strength",
+    "balance": "Balance",
+    "mobility": "Mobility",
+    "stamina": "Stamina",
+    "coordination": "Coordination",
+    "mind": "Mind",
+    "breathing": "Breathing",
+    "relaxation": "Relaxation"
+  },
+  "types": {
+    "contests": { "name": "Contest", "plural": "Contests", "slot": "Today’s contest", "minutes": 20 },
+    "warmups": { "name": "Warm-up", "plural": "Warm-ups", "slot": "Warm-up", "minutes": 15 },
+    "cooldowns": { "name": "Cool-down", "plural": "Cool-downs", "slot": "Breathe and stretch", "minutes": 15 }
+  }
+}

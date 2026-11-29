@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema.json",
+  "name": "Republic Day parade",
+  "summary": "Walking, stopping and turning on command: the everyday skill of changing direction safely, dressed as a march-past.",
+  "focus": [
+    "balance",
+    "coordination"
+  ],
+  "sources": [
+    "otago"
+  ],
+  "kit": [
+    "Marching music",
+    "A small flag for each team",
+    "Chairs along the route"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "Each team rehearses, then performs a march-past for the others, every player at their own level within the same formation. Marks out of ten for staying in step.",
+    "fair": "The three watching teams are the judges and hold up their marks together. No team marks itself."
+  },
+  "levels": {
+    "active": {
+      "title": "March-past",
+      "art": "marchStand",
+      "steps": [
+        "Line up in your team, an arm’s length apart.",
+        "March forward eight steps on the leader’s count, arms swinging.",
+        "On ‘halt’, stop in two steps. On ‘about turn’, turn on the spot in four small steps.",
+        "March back, salute the flag and stand at ease."
+      ],
+      "dose": "Three rehearsals, then one judged march-past for each team."
+    },
+    "steady": {
+      "title": "March-past beside the chairs",
+      "art": "marchStand",
+      "steps": [
+        "March on the outside of the line, beside the row of chairs.",
+        "March forward four steps on the count, a hand ready to touch the chairs.",
+        "On ‘halt’, stop in three steps. On ‘about turn’, turn in six small steps.",
+        "March back and salute the flag."
+      ],
+      "dose": "Three rehearsals, then one judged march-past."
+    },
+    "gentle": {
+      "title": "Seated march-past",
+      "art": "seatedMarch",
+      "steps": [
+        "Sit tall in your team’s row.",
+        "March your feet on the leader’s count, arms swinging.",
+        "On ‘halt’, bring both feet together. On ‘eyes right’, turn your head and chest slowly to the right.",
+        "Salute the flag."
+      ],
+      "dose": "Three rehearsals, then one judged march-past."
+    }
+  },
+  "cues": [
+    "Turn in small steps, like the hands of a clock."
+  ],
+  "safety": "Never pivot on one foot."
+}

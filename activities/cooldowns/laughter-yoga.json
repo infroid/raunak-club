@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema.json",
+  "name": "Laughter yoga",
+  "summary": "Guided laughter that turns into real laughter, then slow breathing.",
+  "focus": [
+    "relaxation",
+    "breathing",
+    "mind"
+  ],
+  "sources": [],
+  "kit": [],
+  "levels": {
+    "active": {
+      "title": "Laughing walk-about",
+      "steps": [
+        "Walk slowly round the room greeting people with a laugh instead of a namaste.",
+        "Try the ‘milkshake’ and the ‘lion’ laughs.",
+        "Finish standing with deep belly breaths and a chest stretch, hands clasped behind you."
+      ],
+      "dose": "Three minutes of laughter, two of breathing."
+    },
+    "steady": {
+      "title": "Laughing at the chairs",
+      "steps": [
+        "Stand at your chair and laugh with the people either side.",
+        "Gentle laughs only: ‘ho ho, ha ha ha’ with claps.",
+        "Sit for deep belly breaths and a shoulder stretch."
+      ],
+      "dose": "Three minutes of laughter, two of breathing."
+    },
+    "gentle": {
+      "title": "Seated laughter",
+      "steps": [
+        "Seated, clap and chant ‘ho ho, ha ha ha’.",
+        "Smile and laugh with your neighbour.",
+        "Rest your hands on your belly and breathe slowly."
+      ],
+      "dose": "Two minutes of laughter, two of breathing."
+    }
+  },
+  "cues": [
+    "Fake it until it is real; it usually takes a minute."
+  ],
+  "safety": "Keep it gentle if you have a hernia, recent abdominal surgery, a leaky bladder or uncontrolled BP."
+}

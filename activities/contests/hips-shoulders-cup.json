@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema.json",
+  "name": "Hips-and-shoulders cup",
+  "summary": "Hip strength for a steady walk and upper-back strength for good posture.",
+  "focus": [
+    "strength"
+  ],
+  "sources": [
+    "otago"
+  ],
+  "kit": [
+    "Chairs",
+    "Resistance bands"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "Four teams rotate round three stations, counting reps aloud as one total. Highest grand total lifts the cup.",
+    "fair": "At each station an umpire from the team behind you counts, and ignores rushed or half reps."
+  },
+  "levels": {
+    "active": {
+      "title": "Standing stations",
+      "art": "miniSquat",
+      "steps": [
+        "Station one: small knee bends holding the chair, as if about to sit, hips back.",
+        "Station two: lift one leg out to the side and lower, holding the chair, body upright.",
+        "Station three: pull a medium band apart at chest height.",
+        "One minute at each, moving on the whistle."
+      ],
+      "dose": "Two rounds."
+    },
+    "steady": {
+      "title": "Supported stations",
+      "art": "miniSquat",
+      "steps": [
+        "Station one: very small knee bends with both hands on the chair.",
+        "Station two: side leg lifts with both hands on the chair, a small lift only.",
+        "Station three: seated band pull-apart with a light band.",
+        "One minute at each, sitting to rest as you need."
+      ],
+      "dose": "Two rounds."
+    },
+    "gentle": {
+      "title": "Seated stations",
+      "art": "kneeExt",
+      "steps": [
+        "Station one: straighten one knee and hold for five counts. Alternate.",
+        "Station two: band round your knees, press them apart and hold for three counts.",
+        "Station three: pull a light band apart at chest height.",
+        "One minute at each, staying in your chair."
+      ],
+      "dose": "Two rounds."
+    }
+  },
+  "cues": [
+    "Knee bends: hips back as if sitting, knees over toes, not past them.",
+    "Side lifts: toes point forward, body stays upright."
+  ],
+  "safety": "Nothing should hurt. Hip or knee replacement? Keep leg lifts small and ask the physiotherapist which moves suit you."
+}

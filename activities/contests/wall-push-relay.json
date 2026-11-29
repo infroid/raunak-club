@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema.json",
+  "name": "Wall push-up relay",
+  "summary": "Chest, arm and upper-back strength for pushing doors and getting up from bed.",
+  "focus": [
+    "strength"
+  ],
+  "sources": [
+    "who"
+  ],
+  "kit": [
+    "A clear wall",
+    "Light resistance bands"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "A relay: finish your set, walk (or signal) back and tag the next player. The umpires score form, not speed. Each clean set earns the team a point.",
+    "fair": "The rival umpire stands side-on and awards the point only for slow, full movements."
+  },
+  "levels": {
+    "active": {
+      "title": "Wall push-ups at arm’s length",
+      "art": "wallPush",
+      "steps": [
+        "Stand at arm’s length from the wall, hands flat at shoulder height and shoulder-width apart.",
+        "Bend your elbows and bring your nose towards the wall, body straight from head to heels.",
+        "Push back until your arms are straight.",
+        "Ten push-ups, then tag the next player."
+      ],
+      "dose": "Two sets of ten.",
+      "score": "A clean set is ten push-ups with a straight body.",
+      "harder": "Step your feet back another half step."
+    },
+    "steady": {
+      "title": "Close-in wall push-ups",
+      "art": "wallPush",
+      "steps": [
+        "Stand a forearm’s length from the wall, feet hip-width apart.",
+        "Hands flat on the wall at shoulder height.",
+        "Bend your elbows slowly and push back.",
+        "Eight push-ups, then sit and tag the next player."
+      ],
+      "dose": "Two sets of eight.",
+      "score": "A clean set is eight push-ups without sagging at the hips.",
+      "harder": "Step back to arm’s length."
+    },
+    "gentle": {
+      "title": "Row the boat",
+      "art": "bandRowSeat",
+      "steps": [
+        "Sit tall with legs stretched a little forward and a light band looped round your feet.",
+        "Hold an end in each hand, arms straight.",
+        "Pull your elbows back and squeeze your shoulder blades together.",
+        "Return slowly. With no band, do the same movement with fists closed."
+      ],
+      "dose": "Two sets of ten.",
+      "score": "A clean set is ten rows with elbows back and shoulder blades squeezed.",
+      "harder": "Hold the squeeze for two counts."
+    }
+  },
+  "cues": [
+    "Body like a plank: no sagging hips.",
+    "Down for two, push for two."
+  ],
+  "safety": "Wrists hurt on the wall? Make fists or switch to the band row."
+}

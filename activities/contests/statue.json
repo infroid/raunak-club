@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema.json",
+  "name": "Statue",
+  "summary": "Standing balance, the skill that stops a stumble becoming a fall. This is your second starting number.",
+  "focus": [
+    "balance"
+  ],
+  "sources": [
+    "steadi",
+    "otago"
+  ],
+  "kit": [
+    "A sturdy chair for each player",
+    "Stopwatch"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "One player from each team, all on the same level, holds a statue at the same moment. Each hold is scored out of ten, and team totals decide it.",
+    "fair": "A rival umpire holds the stopwatch and stops it the moment a foot moves or a hand grips the chair."
+  },
+  "levels": {
+    "active": {
+      "title": "One-leg stand",
+      "art": "oneLeg",
+      "steps": [
+        "Stand beside your chair with fingertips resting on its back.",
+        "Lift one foot a few inches off the floor, knee bent, and hold still like a statue.",
+        "When steady, lift your fingertips so they hover just above the chair.",
+        "Aim for 30 seconds. Change legs."
+      ],
+      "dose": "Three holds on each leg. We record your best time.",
+      "score": "A point for every three seconds, up to ten points (30 seconds).",
+      "harder": "Turn your head slowly left and right while you hold."
+    },
+    "steady": {
+      "title": "Heel-to-toe stand",
+      "art": "tandemHold",
+      "steps": [
+        "Stand facing the chair back with fingertips of one hand on it.",
+        "Place one foot directly in front of the other, heel touching toe.",
+        "Stand tall, eyes on a spot on the wall, and hold.",
+        "Change the front foot."
+      ],
+      "dose": "Three holds with each foot in front.",
+      "score": "A point for every two seconds, up to ten points (20 seconds).",
+      "harder": "Lift the fingertips to hover above the chair."
+    },
+    "gentle": {
+      "title": "Feet together, then half a step",
+      "art": "twoHandHold",
+      "steps": [
+        "Stand facing the chair back with both hands on it. An assistant stands beside you.",
+        "Bring your feet together and stand tall.",
+        "Next, slide one foot half a step forward, so its heel is beside the other foot’s big toe, and hold.",
+        "Change the front foot."
+      ],
+      "dose": "Three holds in each position.",
+      "score": "A point for every second, up to ten points (10 seconds).",
+      "harder": "Hold with one hand, then with fingertips only."
+    }
+  },
+  "cues": [
+    "Eyes on one spot at eye level, not on your feet.",
+    "Stand tall: imagine a string lifting the top of your head.",
+    "Soft knee on the standing leg; never lock it."
+  ],
+  "safety": "Always have the chair within reach. Never practise this alone at home without a kitchen counter or rail in front of you."
+}

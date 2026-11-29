@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema.json",
+  "name": "Smell the rose, blow the candle",
+  "summary": "Pursed-lip breathing that slows the breath and eases breathlessness.",
+  "focus": [
+    "breathing",
+    "relaxation",
+    "mobility"
+  ],
+  "sources": [],
+  "kit": [],
+  "levels": {
+    "active": {
+      "title": "Breath, then standing stretches",
+      "steps": [
+        "Breathe in through the nose for two counts, as if smelling a rose.",
+        "Breathe out through pursed lips for four counts, as if blowing a candle so it flickers but doesn’t go out.",
+        "Then standing at the chair: ankle circles and a calf stretch."
+      ],
+      "dose": "Ten breaths, then each stretch held for 20 seconds."
+    },
+    "steady": {
+      "title": "Breath, then supported stretches",
+      "steps": [
+        "Ten rose-and-candle breaths, seated.",
+        "Standing holding the chair: a calf stretch for each leg.",
+        "Seated: wrist and finger stretches."
+      ],
+      "dose": "Ten breaths, each stretch held for 20 seconds."
+    },
+    "gentle": {
+      "title": "Breath, then seated stretches",
+      "steps": [
+        "Ten rose-and-candle breaths.",
+        "Seated: ankle circles and point-and-flex.",
+        "Seated: wrist circles and finger spreads."
+      ],
+      "dose": "Ten breaths, then stretches."
+    }
+  },
+  "cues": [
+    "Out-breath twice as long as the in-breath."
+  ],
+  "safety": "Members with COPD or asthma: this is your breath; use it whenever you feel short of breath."
+}

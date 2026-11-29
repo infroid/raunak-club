@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema.json",
+  "name": "Anulom vilom",
+  "summary": "Alternate-nostril breathing to slow the breath and calm the body after the contest.",
+  "focus": [
+    "breathing",
+    "relaxation",
+    "mobility"
+  ],
+  "sources": [],
+  "kit": [],
+  "levels": {
+    "active": {
+      "title": "Breath, then standing stretches",
+      "steps": [
+        "Seated: close the right nostril with the thumb, breathe in through the left; close the left, breathe out through the right. Then the other way.",
+        "Breathe slowly, about four counts in and six out. Never hold the breath.",
+        "Standing: calf stretch at the wall, then a hamstring stretch with the heel on a low step."
+      ],
+      "dose": "Three minutes of breathing, then each stretch held for 20 seconds, twice."
+    },
+    "steady": {
+      "title": "Breath, then chair stretches",
+      "steps": [
+        "Seated alternate-nostril breathing as for Active, four in and six out.",
+        "Standing holding the chair: calf stretch, one foot back, heel down.",
+        "Seated: neck and shoulder stretches."
+      ],
+      "dose": "Three minutes of breathing, each stretch held for 20 seconds."
+    },
+    "gentle": {
+      "title": "Breath, then seated stretches",
+      "steps": [
+        "Alternate-nostril breathing, or simply breathe in and out through the nose slowly if the hand position is tiring.",
+        "Seated: neck turns, shoulder stretch across the chest.",
+        "Seated: point and flex each foot."
+      ],
+      "dose": "Two to three minutes of breathing, each stretch held for 20 seconds."
+    }
+  },
+  "cues": [
+    "Breathe out for longer than you breathe in."
+  ],
+  "safety": "No breath holds. Stop if you feel light-headed and breathe normally."
+}

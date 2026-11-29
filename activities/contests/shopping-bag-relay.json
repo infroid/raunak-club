@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "name": "Shopping-bag relay",
+  "summary": "Grip and carrying strength for the market and the lift lobby.",
+  "focus": [
+    "strength",
+    "balance"
+  ],
+  "sources": [
+    "who"
+  ],
+  "kit": [
+    "Cloth bags with 1-litre bottles inside",
+    "A stool at each end"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "A relay to the ‘market’ and back. The bag is handed over on a stool, never the floor. Each trip at any level scores a point.",
+    "fair": "The rival umpire awards the point for posture: tall, unhurried, shoulders back."
+  },
+  "levels": {
+    "active": {
+      "title": "Carry and turn",
+      "art": "carryStand",
+      "steps": [
+        "Pick up a bag in each hand from the stool, two bottles in each.",
+        "Walk ten metres, standing tall with shoulders back.",
+        "Turn slowly in small steps, walk back, and place the bags on the stool.",
+        "Shake out your hands."
+      ],
+      "dose": "Four trips.",
+      "score": "Each trip walked tall scores a point."
+    },
+    "steady": {
+      "title": "Short carry, lighter bags",
+      "art": "carryStand",
+      "steps": [
+        "Pick up a bag in each hand from the stool, one bottle in each.",
+        "Walk five metres beside the row of chairs.",
+        "Turn slowly in small steps and walk back.",
+        "Place the bags on the stool and sit for a moment."
+      ],
+      "dose": "Four trips.",
+      "score": "Each trip walked tall scores a point."
+    },
+    "gentle": {
+      "title": "Stool to lap",
+      "art": "liftSeat",
+      "steps": [
+        "Sit with a stool in front of you and a bag with one bottle on it.",
+        "Lift the bag with both hands onto your lap.",
+        "Lift it to chest height, then return it to the stool.",
+        "Keep your back tall."
+      ],
+      "dose": "Two sets of eight.",
+      "score": "Each clean lift from stool to lap to chest scores a point."
+    }
+  },
+  "cues": [
+    "Shoulders back, eyes ahead, as if walking past the neighbours."
+  ],
+  "safety": "Lift from stool height only, never from the floor. Walking with a stick? Choose the Gentle version."
+}

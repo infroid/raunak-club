@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "name": "Waiter’s walk",
+  "summary": "Walking while thinking or carrying, the way real life works.",
+  "focus": [
+    "balance",
+    "mind"
+  ],
+  "sources": [],
+  "kit": [
+    "Two cones",
+    "A tray and a soft ball",
+    "Today’s list: fruits, cities or film stars"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "A relay. Each player must name something new from today’s list while they move. Each level scores up to two points a turn.",
+    "fair": "A rival umpire judges the names: no repeats, and no prompting from team-mates."
+  },
+  "levels": {
+    "active": {
+      "title": "Figure of eight with a tray",
+      "art": "trayWalk",
+      "steps": [
+        "Carry a tray with a ball on it in both hands.",
+        "Walk a figure of eight round the two cones, at your normal pace.",
+        "On the second lap, name a fruit with every step.",
+        "Hand the tray to the next player."
+      ],
+      "dose": "Four laps each.",
+      "score": "A clean lap scores two. A lap where the ball rolls off scores one.",
+      "harder": "Count backwards in threes from 100 instead of naming."
+    },
+    "steady": {
+      "title": "Straight walk, naming",
+      "art": "trayWalk",
+      "steps": [
+        "Walk five metres alongside a row of chairs, one hand free to touch them.",
+        "Name something from the list with every second step.",
+        "Turn slowly at the cone in small steps.",
+        "Walk back and tag the next player."
+      ],
+      "dose": "Four lengths each.",
+      "score": "A length without stopping or repeating scores two; one stop scores one.",
+      "harder": "Carry the tray with no ball."
+    },
+    "gentle": {
+      "title": "Foot alphabet",
+      "art": "footCircle",
+      "steps": [
+        "Sit tall and straighten one knee a little.",
+        "Write the letters A to J in the air with your foot.",
+        "Say a name from the list beginning with each letter as you draw it.",
+        "Change legs."
+      ],
+      "dose": "Two rounds on each leg.",
+      "score": "Every five letters drawn and named scores two."
+    }
+  },
+  "cues": [
+    "Keep your eyes up, not on the tray.",
+    "If your thinking stops your feet, slow your feet down, not your thinking."
+  ],
+  "safety": "If the ball rolls off, leave it. An assistant picks it up."
+}

@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema.json",
+  "name": "Year-end mela",
+  "summary": "A relaxed round of stalls, a group photograph, and your level card for January.",
+  "focus": [
+    "coordination",
+    "balance",
+    "mind"
+  ],
+  "sources": [],
+  "kit": [
+    "Balloons",
+    "Bean bags",
+    "Level cards",
+    "A camera"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "Teams collect a stamp at each stall. Every full card goes into the draw for today’s prize.",
+    "fair": "The stalls are run by umpires from other teams."
+  },
+  "levels": {
+    "active": {
+      "title": "Three stalls, standing",
+      "art": "danceStand",
+      "steps": [
+        "Stall one: balloon keep-up in pairs, standing.",
+        "Stall two: target toss from the standing line.",
+        "Stall three: statue challenge, one-leg stand against your own best time.",
+        "Visit every stall, then collect your level card for January."
+      ],
+      "dose": "Six minutes at each stall."
+    },
+    "steady": {
+      "title": "Three stalls, supported",
+      "art": "tossStand",
+      "steps": [
+        "Stall one: balloon keep-up in pairs, standing in front of a chair.",
+        "Stall two: target toss from the closer line.",
+        "Stall three: heel-to-toe stand at the chair, against your own best time.",
+        "Visit every stall, then collect your level card."
+      ],
+      "dose": "Six minutes at each stall."
+    },
+    "gentle": {
+      "title": "Three stalls, seated",
+      "art": "danceSeat",
+      "steps": [
+        "Stall one: seated balloon keep-up in pairs.",
+        "Stall two: seated target toss.",
+        "Stall three: feet-together stand at the chair, against your own best time.",
+        "Visit every stall, then collect your level card."
+      ],
+      "dose": "Six minutes at each stall."
+    }
+  },
+  "cues": [
+    "It is a celebration. Sit out anything you like."
+  ],
+  "safety": "Assistants stay at the statue stall throughout."
+}

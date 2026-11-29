@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema.json",
+  "name": "Chair-rise count",
+  "summary": "Thigh strength for stairs, low sofas and getting out of a car. This is also your first starting number.",
+  "focus": [
+    "strength"
+  ],
+  "sources": [
+    "steadi",
+    "otago"
+  ],
+  "kit": [
+    "A sturdy chair without wheels or arms, seat about 43 cm high, back against a wall",
+    "Stopwatch"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "Each player does the test for their own level. Reaching your level’s target scores three points for your team, and beating your own best scores two more. Team totals go on the board.",
+    "fair": "The rival team’s umpire counts for you, and counts only a full stand followed by a controlled sit."
+  },
+  "levels": {
+    "active": {
+      "title": "Arms crossed, 30 seconds",
+      "art": "sitToStand",
+      "steps": [
+        "Sit in the middle of the chair, feet flat and hip-width apart, arms crossed on your chest.",
+        "Lean forward until your nose is over your toes, then stand up fully, hips and knees straight.",
+        "Sit back down with control. Your bottom touches the seat; don’t drop.",
+        "Repeat for 30 seconds. Your partner counts each full stand."
+      ],
+      "dose": "Two rounds of 30 seconds, with two minutes’ rest between. Your best round is your number.",
+      "score": "Target: 12 full stands in 30 seconds.",
+      "harder": "Hold a 1-litre bottle against your chest, or take three counts to sit down."
+    },
+    "steady": {
+      "title": "Hands on thighs, 30 seconds",
+      "art": "sitToStandHands",
+      "steps": [
+        "Shuffle forward on the seat. Feet flat, slightly behind your knees.",
+        "Place your hands on your thighs. Lean forward, nose over toes.",
+        "Push through your heels and stand up fully, sliding your hands up your thighs.",
+        "Sit down slowly, reaching back with your hands for the seat if you need to."
+      ],
+      "dose": "Two rounds of 30 seconds, with two minutes’ rest between.",
+      "score": "Target: 8 full stands in 30 seconds.",
+      "harder": "Try the last five stands with arms crossed."
+    },
+    "gentle": {
+      "title": "Assisted stands",
+      "art": "sitToStandHands",
+      "steps": [
+        "Sit on a chair with armrests, an assistant beside you. Shuffle forward and place your feet flat, slightly behind your knees.",
+        "Hands on the armrests or the seat. Lean forward, nose over toes.",
+        "Push up to standing, or lift your bottom two inches and hold for two counts.",
+        "Sit back slowly. Rest whenever you like."
+      ],
+      "dose": "Two sets of five, with a minute’s rest between.",
+      "score": "Target: five assisted stands or half-rises in a set.",
+      "harder": "Push from your thighs instead of the armrests."
+    }
+  },
+  "cues": [
+    "Nose over toes before you rise.",
+    "Stand tall at the top: hips forward, eyes ahead.",
+    "Lower with control; the slow sit is half the exercise."
+  ],
+  "safety": "Stop if you feel dizzy on standing. Sit, breathe and tell an assistant. People on BP tablets should stand up slowly and wait a moment at the top."
+}

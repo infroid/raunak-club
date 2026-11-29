@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema.json",
+  "name": "Balloon volleyball",
+  "summary": "Reaching, reaction time and a great deal of laughter.",
+  "focus": [
+    "coordination",
+    "mobility",
+    "stamina"
+  ],
+  "sources": [],
+  "kit": [
+    "Balloons (have spares)",
+    "A ribbon tied between two chairs as the net",
+    "Chairs for the front row"
+  ],
+  "contest": {
+    "teams": 2,
+    "play": "First team to eleven wins a game; best of three. On each side, Gentle players sit in the front row at the net and Steady and Active players stand in the back row. The balloon must touch two different players before it goes back over.",
+    "fair": "One umpire from each team sits at the net. A point goes on the board only when both agree."
+  },
+  "levels": {
+    "active": {
+      "title": "Back row, standing",
+      "art": "balloonStand",
+      "steps": [
+        "Stand in the back half of your court, feet wide, an arm’s length from your neighbours.",
+        "Tap the balloon up and over with an open hand.",
+        "Take one step to reach, then come back to centre.",
+        "Leave anything in front of the seated row to the seated players."
+      ],
+      "dose": "Three games of four minutes."
+    },
+    "steady": {
+      "title": "Back row, standing at a chair",
+      "art": "balloonStand",
+      "steps": [
+        "Stand in front of a chair in the back row, feet wide.",
+        "Reach only as far as you can without stepping.",
+        "Sit down any time and keep playing from the chair.",
+        "Call ‘mine’ before you reach, so neighbours don’t collide."
+      ],
+      "dose": "Three games of four minutes."
+    },
+    "gentle": {
+      "title": "Front row, seated",
+      "art": "balloonSeat",
+      "steps": [
+        "Sit at the front of your chair, feet flat and apart, in the row nearest the net.",
+        "Tap the balloon over with either hand.",
+        "Feet may be used too: a foot tap earns a bonus point.",
+        "Assistants return any balloon that drifts away."
+      ],
+      "dose": "Three games of four minutes."
+    }
+  },
+  "cues": [
+    "Watch the balloon, not the people.",
+    "Open palm, soft tap.",
+    "Call ‘mine’ before you reach."
+  ],
+  "safety": "Don’t lunge or step backwards for the balloon. Let it go. Back-row players never reach over a seated player."
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema.json",
+  "name": "Crab-walk delivery",
+  "summary": "Sideways and backward steps, the directions in which most falls happen.",
+  "focus": [
+    "balance",
+    "strength"
+  ],
+  "sources": [
+    "otago"
+  ],
+  "kit": [
+    "A row of chairs as a rail",
+    "Soft balls and a bucket"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "Teams deliver soft balls to a bucket at the far end, moving only sideways. Each player’s level sets how they move. Each ball delivered is a point.",
+    "fair": "A rival umpire calls crossed feet; that ball goes back to the start."
+  },
+  "levels": {
+    "active": {
+      "title": "Sideways and backwards",
+      "art": "sideStep",
+      "steps": [
+        "Stand facing the row of chairs, knees soft, a ball in one hand.",
+        "Take ten side steps to the right without crossing your feet, then ten to the left.",
+        "Then walk backwards ten small steps with an assistant behind you.",
+        "Keep your toes pointing forward throughout."
+      ],
+      "dose": "Three rounds.",
+      "score": "A point for each ball carried the length of the chair row.",
+      "harder": "Bend your knees a little lower as you step."
+    },
+    "steady": {
+      "title": "Side steps along the chairs",
+      "art": "sideStepChair",
+      "steps": [
+        "Stand facing the row of chairs with both hands resting on their backs.",
+        "Step sideways along the row, without crossing your feet, sliding your hands as you go.",
+        "At the end, an assistant takes the ball to the bucket for you.",
+        "Walk backwards four small steps holding the chairs."
+      ],
+      "dose": "Three rounds.",
+      "score": "A point for each length of the chair row.",
+      "harder": "Use one hand on the chairs."
+    },
+    "gentle": {
+      "title": "Side taps at the chair",
+      "art": "sideStepChair",
+      "steps": [
+        "Stand holding the chair back with both hands.",
+        "Step one foot out to the side, then bring it back.",
+        "Ten times each side.",
+        "If standing is tiring, do the same side taps seated."
+      ],
+      "dose": "Two sets of ten each side.",
+      "score": "A point for each set of ten clean side taps; your rival counts."
+    }
+  },
+  "cues": [
+    "Small steps, toes forward.",
+    "Step, then bring the feet together. Never cross them."
+  ],
+  "safety": "Never walk backwards without someone behind you."
+}

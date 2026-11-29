@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema.json",
+  "name": "Dance-off",
+  "summary": "Twenty minutes of dancing is the best-disguised exercise there is.",
+  "focus": [
+    "stamina",
+    "coordination",
+    "mind"
+  ],
+  "sources": [],
+  "kit": [
+    "Speaker",
+    "Festive songs",
+    "Chairs"
+  ],
+  "contest": {
+    "teams": 2,
+    "play": "Two teams learn the same four-move routine, each player at their own level, then perform for each other. Marks are for staying in step and for smiles.",
+    "fair": "Each team marks the other out of ten and holds up the number together."
+  },
+  "levels": {
+    "active": {
+      "title": "Four-move routine",
+      "art": "danceStand",
+      "steps": [
+        "Step-touch: step to the side, bring the other foot to meet it. Eight counts.",
+        "Side-together-side to the right, clap, then to the left.",
+        "Reach each arm up in turn for eight counts.",
+        "Quarter turn and repeat, facing a new wall."
+      ],
+      "dose": "Three songs, with water between each."
+    },
+    "steady": {
+      "title": "Routine without turns",
+      "art": "danceStand",
+      "steps": [
+        "Step-touch in front of your chair for eight counts.",
+        "Small side-together-side, clap, and back.",
+        "Reach each arm up in turn for eight counts.",
+        "Instead of the quarter turn, march on the spot for four counts."
+      ],
+      "dose": "Three songs, sitting out any verse you like."
+    },
+    "gentle": {
+      "title": "Chair dance",
+      "art": "danceSeat",
+      "steps": [
+        "Toe taps to the beat for eight counts.",
+        "Knee lifts in turn for eight counts.",
+        "Reach each arm up in turn for eight counts.",
+        "Clap, shoulder shimmy, and start again."
+      ],
+      "dose": "Three songs, with water between each."
+    }
+  },
+  "cues": [
+    "Smaller steps when the song gets faster."
+  ],
+  "safety": "Quarter turns only. No spinning, and no dancing backwards."
+}

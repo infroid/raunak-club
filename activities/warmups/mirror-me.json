@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema.json",
+  "name": "Mirror me",
+  "summary": "Slow, controlled movement and paying close attention to a partner.",
+  "focus": [
+    "mobility",
+    "coordination",
+    "mind"
+  ],
+  "sources": [],
+  "kit": [
+    "Quiet music"
+  ],
+  "levels": {
+    "active": {
+      "title": "Standing pairs",
+      "steps": [
+        "In pairs, standing face to face.",
+        "One leads slow reaches, side bends and knee bends; the other mirrors.",
+        "Swap leader after two minutes."
+      ],
+      "dose": "Ten minutes."
+    },
+    "steady": {
+      "title": "Standing at chairs",
+      "steps": [
+        "Stand facing your partner, each with a hand on a chair.",
+        "Lead slow one-arm reaches and gentle side bends.",
+        "Swap after two minutes."
+      ],
+      "dose": "Ten minutes."
+    },
+    "gentle": {
+      "title": "Seated pairs",
+      "steps": [
+        "Sit facing your partner.",
+        "Lead slow arm and shoulder moves; your partner mirrors.",
+        "Swap after two minutes."
+      ],
+      "dose": "Ten minutes."
+    }
+  },
+  "cues": [
+    "Go slow enough that you move as one."
+  ],
+  "safety": "No twisting with the feet planted; turn the whole body."
+}

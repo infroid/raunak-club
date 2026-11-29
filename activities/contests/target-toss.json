@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema.json",
+  "name": "Target toss",
+  "summary": "Aim, trunk control and shifting weight without losing balance.",
+  "focus": [
+    "coordination",
+    "balance"
+  ],
+  "sources": [],
+  "kit": [
+    "Bean bags",
+    "Three buckets at 2, 3 and 4 metres from the line"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "The near bucket scores one, the middle two, the far three. Six throws each, from your level’s line, and team totals go on the board.",
+    "fair": "A rival umpire stands by the buckets, calls each score aloud and watches the throwing line."
+  },
+  "levels": {
+    "active": {
+      "title": "Standing throw, step through",
+      "art": "tossStand",
+      "steps": [
+        "Stand behind the line with one foot a step ahead of the other.",
+        "Throw underarm, letting your weight move onto the front foot.",
+        "Return your weight to the back foot before the next throw.",
+        "Swap your front foot after every three throws."
+      ],
+      "dose": "Three turns of six throws each."
+    },
+    "steady": {
+      "title": "Standing throw beside a chair",
+      "art": "tossStand",
+      "steps": [
+        "Stand behind a line half a metre closer, a chair at your side to touch.",
+        "Feet hip-width apart, a small step forward with the opposite foot to your throwing hand.",
+        "Throw underarm without leaning past your front foot.",
+        "Use each hand in turn."
+      ],
+      "dose": "Three turns of six throws each."
+    },
+    "gentle": {
+      "title": "Seated throw",
+      "art": "tossSeat",
+      "steps": [
+        "Sit at the front of your chair, feet flat and apart, a metre closer than the standing line.",
+        "Lean forward a little and throw underarm.",
+        "Use each hand in turn.",
+        "Sit back tall between throws."
+      ],
+      "dose": "Three turns of six throws each."
+    }
+  },
+  "cues": [
+    "Eyes on the bucket, then throw.",
+    "Weight moves forward with the throw and comes back after."
+  ],
+  "safety": "Assistants collect the bean bags. Nobody bends to the floor."
+}

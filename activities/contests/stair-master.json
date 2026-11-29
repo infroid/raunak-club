@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema.json",
+  "name": "Stair master",
+  "summary": "Climbing stairs with confidence.",
+  "focus": [
+    "strength",
+    "balance",
+    "stamina"
+  ],
+  "sources": [
+    "otago"
+  ],
+  "kit": [
+    "Two or more low steps beside a rail (the bottom stair works)",
+    "A wall chart"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "Teams climb a mountain together. Every completed set at any level adds ten metres on the wall chart, and the first team to 300 metres plants its flag.",
+    "fair": "The rival umpire counts steps and pauses the count if a hand leaves the rail."
+  },
+  "levels": {
+    "active": {
+      "title": "Step-ups",
+      "art": "stepUp",
+      "steps": [
+        "Hold the rail with one hand and face the step.",
+        "Step up with the right foot, then bring the left up beside it.",
+        "Step down with the right, then the left.",
+        "After ten, lead with the left foot."
+      ],
+      "dose": "Two sets of ten on each leg.",
+      "score": "Ten step-ups add ten metres.",
+      "harder": "Hold a 500 ml bottle in your free hand."
+    },
+    "steady": {
+      "title": "Step-ups, both hands",
+      "art": "stepUp",
+      "steps": [
+        "Hold the rail with both hands if you can, or one hand and an assistant beside you.",
+        "Step up with the stronger leg first: ‘up with the good’.",
+        "Step down with the weaker leg first: ‘down with the bad’.",
+        "Rest seated after each set."
+      ],
+      "dose": "Two sets of six on each leg.",
+      "score": "Six step-ups add ten metres.",
+      "harder": "Lead with the weaker leg on the way up."
+    },
+    "gentle": {
+      "title": "High-knee march",
+      "art": "seatedMarch",
+      "steps": [
+        "Sit tall, holding the sides of the seat.",
+        "Lift one knee as high as is comfortable, lower, then the other.",
+        "March for thirty seconds, rest for thirty.",
+        "If you are steady standing, hold the rail and tap one foot onto the step instead."
+      ],
+      "dose": "Three rounds of thirty seconds.",
+      "score": "Thirty seconds of unbroken marching adds ten metres."
+    }
+  },
+  "cues": [
+    "Whole foot on the step, not just the toes.",
+    "Up with the good, down with the bad."
+  ],
+  "safety": "One person on the step at a time, with an assistant beside it."
+}
