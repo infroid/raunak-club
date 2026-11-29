@@ -8,7 +8,6 @@ const NAV = [
   { href: "calendar.html", label: "Daily plan", pages: ["calendar.html"] },
   { href: "activities.html", label: "Activities", pages: ["activities.html"] },
   { href: "assessment.html", label: "Fitness check", pages: ["assessment.html"] },
-  { href: "index.html#safety", label: "Safety" },
   { href: "index.html#price", label: "Price" },
   { href: "franchise.html", label: "For partners", pages: ["franchise.html", "business-model.html"] },
 ];
@@ -20,7 +19,7 @@ const FOOTER = [
     { href: "calendar.html", label: "Daily plan" },
     { href: "activities.html", label: "Activities at three levels" },
     { href: "assessment.html", label: "Fitness check" },
-    { href: "index.html#safety", label: "Safety" },
+    { href: "index.html#safety", label: "Built around you" },
     { href: "index.html#price", label: "Price" },
     { href: "index.html#questions", label: "Questions people ask" },
     CTA,
