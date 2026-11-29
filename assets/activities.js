@@ -26,33 +26,203 @@ const LIBRARY = {
    "effort": "Effort 3 to 4 out of 10: comfortable, able to talk and even sing."
   }
  ],
- "check": {
-  "intro": "A quick self-check. Our physiotherapist confirms your level in trial week.",
-  "questions": [
-   {
-    "id": "stick",
-    "q": "Do you use a stick or walker, or have you had a fall or an operation in the last six months?",
-    "ifYes": "gentle"
-   },
-   {
-    "id": "rise",
-    "q": "Can you stand up from a dining chair five times in a row without using your hands?",
-    "ifNo": "steady"
-   },
-   {
-    "id": "tandem",
-    "q": "Can you stand with one foot directly in front of the other for ten seconds without holding on?",
-    "ifNo": "steady"
-   }
-  ],
-  "otherwise": "active"
- },
  "rules": [
   "Your level is per activity, not per person. Many members are Active for arm games and Steady for balance games.",
   "Move up a level in a game when you finish its full dose with good form, at effort 5 or less, two sessions running. Tell the leader first.",
   "Move down a level any day you feel tired, sore or unwell. No permission needed, and it never costs your team a point.",
   "Ribbons are drawn level by level, so every team gets a fair share of Active, Steady and Gentle players."
  ],
+ "assessment": {
+  "screening": {
+   "title": "A few health questions",
+   "intro": "Please answer honestly. Your answers help us plan mornings that are safe and enjoyable for you.",
+   "questions": [
+    {
+     "id": "chest",
+     "q": "Do you get chest pain, pressure or tightness when you walk or climb stairs?",
+     "ifYes": "notEligible"
+    },
+    {
+     "id": "faint",
+     "q": "Have you fainted or blacked out in the last six months?",
+     "ifYes": "notEligible"
+    },
+    {
+     "id": "standUp",
+     "q": "Do you need another person to help you stand up from a chair?",
+     "ifYes": "notEligible"
+    },
+    {
+     "id": "surgery",
+     "q": "Have you had an operation, a fracture or a hospital stay in the last three months?",
+     "ifYes": "physioFirst"
+    },
+    {
+     "id": "bp",
+     "q": "Has a doctor told you your blood pressure or blood sugar is not under control right now?",
+     "ifYes": "physioFirst"
+    },
+    {
+     "id": "advice",
+     "q": "Has a doctor advised you not to exercise?",
+     "ifYes": "physioFirst"
+    }
+   ]
+  },
+  "tests": {
+   "title": "Two tests and three everyday questions",
+   "intro": "Ask a family member to stand beside you and count or keep time. Use a sturdy chair without wheels, with its back against a wall. Skip any test that feels unsafe and choose the lowest answer.",
+   "questions": [
+    {
+     "id": "chair",
+     "q": "Chair stand: with your arms crossed over your chest, how many times can you stand up fully and sit down again in 30 seconds?",
+     "help": "Sit in the middle of the chair with your feet flat on the floor. Count each full stand. If you need your hands, choose the last two answers.",
+     "options": [
+      {
+       "label": "14 or more",
+       "points": 3
+      },
+      {
+       "label": "10 to 13",
+       "points": 2
+      },
+      {
+       "label": "6 to 9",
+       "points": 1
+      },
+      {
+       "label": "Fewer than 6, or I need my hands to stand",
+       "points": 0
+      },
+      {
+       "label": "I can’t stand up even using my hands",
+       "points": 0,
+       "result": "notEligible"
+      }
+     ]
+    },
+    {
+     "id": "balance",
+     "q": "Balance: which is the hardest position you can hold for 10 seconds without holding on?",
+     "help": "Stand beside a kitchen counter in case you need it. Try each position in order, and stop at the first one you cannot hold.",
+     "options": [
+      {
+       "label": "Standing on one leg",
+       "points": 4
+      },
+      {
+       "label": "One foot directly in front of the other, heel touching toe",
+       "points": 3
+      },
+      {
+       "label": "One foot half a step ahead, heel beside the other big toe",
+       "points": 2
+      },
+      {
+       "label": "Feet side by side, touching",
+       "points": 1
+      },
+      {
+       "label": "None of these without holding on",
+       "points": 0
+      }
+     ]
+    },
+    {
+     "id": "walk",
+     "q": "Walking: which is most like you on a normal day?",
+     "options": [
+      {
+       "label": "I walk briskly for 20 minutes or more without stopping",
+       "points": 3
+      },
+      {
+       "label": "I walk about 10 minutes at my own pace without a stick",
+       "points": 2
+      },
+      {
+       "label": "I walk short distances, or I use a stick",
+       "points": 1
+      },
+      {
+       "label": "I use a walker, or I need someone beside me",
+       "points": 0
+      }
+     ]
+    },
+    {
+     "id": "stairs",
+     "q": "Stairs: how do you usually climb a flight of stairs?",
+     "options": [
+      {
+       "label": "Easily, without the rail",
+       "points": 3
+      },
+      {
+       "label": "With a hand on the rail",
+       "points": 2
+      },
+      {
+       "label": "One step at a time, holding the rail",
+       "points": 1
+      },
+      {
+       "label": "I avoid stairs or use the lift",
+       "points": 0
+      }
+     ]
+    },
+    {
+     "id": "falls",
+     "q": "Falls: how many times have you fallen in the last 12 months?",
+     "options": [
+      {
+       "label": "None",
+       "points": 2
+      },
+      {
+       "label": "Once",
+       "points": 1
+      },
+      {
+       "label": "Twice or more",
+       "points": 0
+      }
+     ]
+    }
+   ]
+  },
+  "levels": [
+   {
+    "level": "active",
+    "minScore": 12,
+    "require": {
+     "chair": 2,
+     "balance": 3,
+     "walk": 2
+    }
+   },
+   {
+    "level": "steady",
+    "minScore": 7,
+    "require": {
+     "walk": 1
+    }
+   },
+   {
+    "level": "gentle",
+    "minScore": 3
+   }
+  ],
+  "results": {
+   "active": "You’re ready for the Active version of every game: standing, with a little more weight and a harder option when you want it.",
+   "steady": "Steady suits you: standing games with a chair or rail at hand, and a seat behind you whenever you want it.",
+   "gentle": "Gentle suits you: seated and supported versions of every game, with a helper close by. You play in the same teams and earn the same points.",
+   "notEligible": "Not quite yet, and that’s fine. Our sessions need you to stand up from a chair on your own and walk comfortably. Start with your own doctor or a physiotherapist, and take this check again in a few weeks. We’d love to welcome you then.",
+   "physioFirst": "One of your answers means our physiotherapist will talk with you before your first morning, to make sure we start you in the right place."
+  },
+  "final": "This check suggests a level; it is not a medical test. Our physiotherapist makes the final assessment when you join. If the physiotherapist finds that you are not yet ready to take part safely, you are welcome to take the check again later and join then."
+ },
  "focus": {
   "strength": "Strength",
   "balance": "Balance",
@@ -613,7 +783,7 @@ const LIBRARY = {
    "id": "dance-off",
    "type": "contests",
    "name": "Dance-off",
-   "summary": "Twenty minutes of dancing is the best-disguised exercise there is.",
+   "summary": "Twenty minutes of dancing: good exercise that feels like fun.",
    "focus": [
     "stamina",
     "coordination",
@@ -1527,7 +1697,7 @@ const LIBRARY = {
    "id": "slow-motion",
    "type": "contests",
    "name": "Slow-motion contest",
-   "summary": "Lowering yourself with control, which protects knees and prevents ‘plopping’ into chairs.",
+   "summary": "Lowering yourself with control, which protects knees and avoids dropping heavily into a chair.",
    "focus": [
     "strength"
    ],
@@ -2216,7 +2386,7 @@ const LIBRARY = {
    "id": "waiters-walk",
    "type": "contests",
    "name": "Waiter’s walk",
-   "summary": "Walking while thinking or carrying, the way real life works.",
+   "summary": "Walking while thinking or carrying something, as we do in daily life.",
    "focus": [
     "balance",
     "mind"
@@ -2744,7 +2914,7 @@ const LIBRARY = {
    "id": "keep-it-up",
    "type": "warmups",
    "name": "Keep it up",
-   "summary": "Quick hands, quick eyes and a lot of laughing.",
+   "summary": "Quick hands, quick eyes and plenty of laughter.",
    "focus": [
     "coordination"
    ],

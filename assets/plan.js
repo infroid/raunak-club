@@ -25,12 +25,12 @@ const PLAN = {
   teams: ["Genda", "Mor", "Gulab", "Neem"],
 
   phases: {
-    trial: { name: "Free trial week", dates: "25 to 31 December", note: "Free for everyone, every day including Sunday. Seats go first to members who have enrolled; 20 at each session." },
-    jan: { name: "January", dates: "1 to 30 January", note: "The club proper. Monday to Saturday; Sundays are rest days." },
+    trial: { name: "Free trial week", dates: "25 to 31 December", note: "Free for everyone, every day including Sunday. Each session has 20 seats, and enrolled members get priority." },
+    jan: { name: "January", dates: "1 to 30 January", note: "The club begins. Monday to Saturday; Sundays are rest days." },
   },
 
   weeks: {
-    t: { name: "Free trial week", note: "Seven open mornings. The games are the easy-to-join ones, nobody is tested, and the physiotherapist helps you find your level." },
+    t: { name: "Free trial week", note: "Seven open mornings. The games are easy to join, nobody is tested, and the physiotherapist helps you find your level." },
     1: { name: "Starting line", note: "Teams, umpires and stars are explained, and everyone records two starting numbers." },
     2: { name: "Learn the moves", note: "One new game a day, taught slowly. Legs, balance and arms each get a day." },
     3: { name: "Build the habit", note: "Lohri and Sankranti fall this week, so two mornings are festive." },

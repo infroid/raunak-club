@@ -26,15 +26,6 @@
       "effort": "Effort 3 to 4 out of 10: comfortable, able to talk and even sing."
     }
   ],
-  "check": {
-    "intro": "A quick self-check. Our physiotherapist confirms your level in trial week.",
-    "questions": [
-      { "id": "stick", "q": "Do you use a stick or walker, or have you had a fall or an operation in the last six months?", "ifYes": "gentle" },
-      { "id": "rise", "q": "Can you stand up from a dining chair five times in a row without using your hands?", "ifNo": "steady" },
-      { "id": "tandem", "q": "Can you stand with one foot directly in front of the other for ten seconds without holding on?", "ifNo": "steady" }
-    ],
-    "otherwise": "active"
-  },
   "rules": [
     "Your level is per activity, not per person. Many members are Active for arm games and Steady for balance games.",
     "Move up a level in a game when you finish its full dose with good form, at effort 5 or less, two sessions running. Tell the leader first.",

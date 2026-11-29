@@ -77,9 +77,9 @@ function breakEven(opts) {
 const MORNING = [
   { t: "0:00", min: 10, name: "Namaste and the team draw", body: "A two-minute prayer or thought for the day. Then everyone draws a ribbon from the bag, and today’s teams pick a captain and an umpire." },
   { t: "0:10", min: 15, name: "A game to warm up", body: "Balloon keep-up, a march to old Hindi songs, or pass-the-parcel. Your joints loosen while you are busy laughing." },
-  { t: "0:25", min: 20, name: "Today’s contest", body: "Team against team: the chair-rise count, the tightrope walk, the slow-motion contest. Rivals keep the score, and steady beats fast. This is the part that keeps you strong on the stairs." },
-  { t: "0:45", min: 15, name: "Chai and gupshup", body: "Scores go up on the board. Water, tea or coffee, and time to talk. Most friendships here begin in this quarter of an hour." },
-  { t: "1:00", min: 15, name: "Breathe and stretch", body: "Anulom vilom, humming-bee breath, laughter yoga and slow seated stretches to finish the body’s work for the day." },
+  { t: "0:25", min: 20, name: "Today’s contest", body: "Team against team: the chair-rise count, the tightrope walk, the slow-motion contest. A rival team keeps the score, and control counts for more than speed. This part builds the strength you need for stairs." },
+  { t: "0:45", min: 15, name: "Chai and gupshup", body: "Scores go up on the board. Water, tea or coffee, and time to talk. This is where many friendships begin." },
+  { t: "1:00", min: 15, name: "Breathe and stretch", body: "Anulom vilom, humming-bee breath, laughter yoga and slow seated stretches to end the session gently." },
   { t: "1:15", min: 15, name: "Gyan of the day", body: "Ten minutes on your health or your phone: BP basics, spotting scam calls, UPI safety. Then antakshari, tambola or a quiz, and a fair-play star for a rival." },
 ];
 

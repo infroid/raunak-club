@@ -1,7 +1,7 @@
 {
   "$schema": "../schema.json",
   "name": "Waiter’s walk",
-  "summary": "Walking while thinking or carrying, the way real life works.",
+  "summary": "Walking while thinking or carrying something, as we do in daily life.",
   "focus": [
     "balance",
     "mind"

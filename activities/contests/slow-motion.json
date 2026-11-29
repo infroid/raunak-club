@@ -1,7 +1,7 @@
 {
   "$schema": "../schema.json",
   "name": "Slow-motion contest",
-  "summary": "Lowering yourself with control, which protects knees and prevents ‘plopping’ into chairs.",
+  "summary": "Lowering yourself with control, which protects knees and avoids dropping heavily into a chair.",
   "focus": [
     "strength"
   ],
