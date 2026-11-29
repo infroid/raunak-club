@@ -76,31 +76,28 @@
   .brand .deva { color: var(--rani); font-size: 16pt; }
   .where { font: 600 11pt/1 var(--body); border: 0.6mm solid var(--ink); border-radius: 99px; padding: 2.4mm 4.2mm; }
 
-  .hero-grid { display: grid; grid-template-columns: 1fr 74mm; gap: 6mm; align-items: center; margin-top: 7mm; }
+  .hero-grid { display: grid; grid-template-columns: 1fr 70mm; gap: 6mm; align-items: center; margin-top: 7mm; }
   .hero h1 { font-size: 37pt; font-weight: 800; letter-spacing: -0.035em; line-height: 0.98; }
   .hero h1 em { font-style: normal; color: var(--white); white-space: nowrap;
     background: linear-gradient(var(--rani), var(--rani)) no-repeat 0 92% / 100% 0.16em; padding-bottom: 0.04em; }
   .lede { font-size: 13pt; line-height: 1.4; margin-top: 5mm; max-width: 108mm; }
   .meaning { margin-top: 4.5mm; font-size: 11pt; border-left: 1.2mm solid var(--ink); padding-left: 3mm; max-width: 104mm; }
 
-  .dial { width: 74mm; height: 74mm; display: block; overflow: visible; }
-  .dial .seg { fill: var(--ink); }
-  .dial .seg.hi { fill: var(--white); }
-  .dial .t { font: 700 20px var(--display); fill: var(--marigold); }
-  .dial .n { font: 500 16.5px var(--body); fill: var(--chalk); }
-  .dial .hi-t, .dial .hi-n { fill: var(--ink); }
-  .dial .c1 { font: 800 62px var(--display); fill: var(--ink); letter-spacing: -2px; }
-  .dial .c2 { font: 500 17px var(--body); fill: var(--ink); }
 
+  .hero-qr { background: var(--white); border: 0.7mm solid var(--ink); border-radius: 5mm; padding: 4mm 4mm 4.2mm; text-align: center; }
+  .hero-qr img { display: block; width: 60mm; height: 60mm; margin: 3mm auto 2.6mm; }
+  .hq-title { font: 800 13pt/1.1 var(--display); letter-spacing: -0.01em; }
+  .hq-url { font: 700 11pt/1.2 var(--body); color: var(--peacock); }
+  .hq-sub { font-size: 9.5pt; line-height: 1.3; margin-top: 1.2mm; }
   .sticker {
-    position: absolute; right: calc(var(--bleed) + 9mm); bottom: -17mm; z-index: 3;
-    width: 40mm; height: 40mm; border-radius: 50%;
+    position: absolute; right: calc(var(--bleed) + 9mm); bottom: -33mm; z-index: 3;
+    width: 36mm; height: 36mm; border-radius: 50%;
     background: var(--rani); color: var(--white);
     display: grid; place-content: center; text-align: center;
     transform: rotate(-9deg);
     box-shadow: 0 0 0 1.5mm var(--chalk);
   }
-  .sticker b { display: block; font: 800 22pt/0.95 var(--display); letter-spacing: -0.02em; }
+  .sticker b { display: block; font: 800 20pt/0.95 var(--display); letter-spacing: -0.02em; }
   .sticker span { display: block; font: 600 10.5pt/1.2 var(--body); margin-top: 1.4mm; }
 
   .dates { background: var(--ink); color: var(--chalk); padding-block: 6mm 6.5mm; }
@@ -202,57 +199,57 @@
 
     <div class="hero-grid">
       <div>
-        <h1>Ninety minutes of <em>raunaq</em>, every morning, downstairs.</h1>
-        <p class="lede">A daily club for people over 50, held in your own society. Every morning is a friendly team contest that quietly makes your legs stronger and your balance steadier, among neighbours who become friends.</p>
-        <p class="meaning"><strong>Raunaq</strong> <span class="deva" lang="hi">(रौनक़)</span> is the glow and bustle of a happy house. Monday to Saturday, from 1 January 2027.</p>
+        <h1>Mornings full of <em>raunaq</em>, right in your society.</h1>
+        <p class="lede">Raunaq Club is a 90-minute morning club for residents over 50. Each session is a friendly team game, designed by a physiotherapist, that builds strength and balance while you make new friends.</p>
+        <p class="meaning"><strong>Raunaq</strong> <span class="deva" lang="hi">(रौनक़)</span> means the joy and liveliness of a happy home. Monday to Saturday, from 1 Jan 2027.</p>
       </div>
 
-      <!-- The morning dial: the same six parts as the website's dial -->
-      <svg class="dial" viewBox="0 0 400 400" role="img" aria-label="The 90-minute morning in six parts">
-        <g id="dial"></g>
-        <text class="c1" x="200" y="205" text-anchor="middle">90</text>
-        <text class="c2" x="200" y="234" text-anchor="middle">minutes a day</text>
-      </svg>
+      <div class="hero-qr">
+        <div class="hq-title">Scan to visit our website</div>
+        <img src="qr-website.svg" alt="QR code for raunaq-club.infroid.in">
+        <div class="hq-url">raunaq-club.infroid.in</div>
+        <div class="hq-sub">See the daily plan and fees, and book your free trial.</div>
+      </div>
     </div>
 
     <div class="sticker"><div><b>FREE<br>trial week</b><span>25 to 31 Dec</span></div></div>
   </header>
 
-  <section class="dates in" aria-label="Three dates to remember">
+  <section class="dates in" aria-label="Key dates">
     <ol>
-      <li><div class="d">15 Dec</div><div class="w">Enrolment opens</div><div class="x">Enrol on launch day and pay less every month.</div></li>
-      <li><div class="d">25 to 31 Dec</div><div class="w">Free trial week</div><div class="x">Seven open mornings, free for everyone.</div></li>
-      <li><div class="d">1 Jan</div><div class="w">The club starts</div><div class="x">Batches of up to 20 neighbours.</div></li>
+      <li><div class="d">15 Dec</div><div class="w">Enrolment opens</div><div class="x">Enrol on the first day for the lowest fees.</div></li>
+      <li><div class="d">25 to 31 Dec</div><div class="w">Free trial week</div><div class="x">Seven mornings, free for everyone.</div></li>
+      <li><div class="d">1 Jan</div><div class="w">Club begins</div><div class="x">Batches of up to 20 members.</div></li>
     </ol>
   </section>
 
   <section class="gains-wrap in">
-    <div class="kicker">Nobody here is asked to “exercise”</div>
-    <h2>What you should notice within a few weeks</h2>
+    <div class="kicker">What you can expect</div>
+    <h2>Benefits you will notice within weeks</h2>
     <div class="gains">
       <div class="gain">
         <div class="ico"><svg viewBox="0 0 24 24"><path d="M5 11V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v5"/><path d="M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3z"/><path d="M5 17v3M19 17v3"/></svg></div>
-        <div><h3>Up from the sofa, no hands</h3><p>Sit-to-stand games build the thigh strength that stairs, low seats and car doors depend on.</p></div>
+        <div><h3>Stronger legs</h3><p>Chair-based games build the strength you need for stairs and for getting up from low seats.</p></div>
       </div>
       <div class="gain">
         <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M12 7v7l-3 7M12 14l2.5 2.5h3.5"/><path d="M5 10l7-1 7 1"/></svg></div>
-        <div><h3>Steadier on your feet</h3><p>Balance games three times a week, with a chair always within reach. Bad knees are welcome.</p></div>
+        <div><h3>Better balance</h3><p>Balance games three times a week, with a chair always within reach.</p></div>
       </div>
       <div class="gain">
         <div class="ico"><svg viewBox="0 0 24 24"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="8" r="2.5"/><path d="M2 20a6 6 0 0 1 12 0M14 20a4.5 4.5 0 0 1 8-2.8"/></svg></div>
-        <div><h3>Missed when you’re away</h3><p>The same neighbours, six mornings a week. Birthdays are celebrated, and absences get a phone call.</p></div>
+        <div><h3>New friendships</h3><p>Meet the same neighbours six mornings a week, and celebrate birthdays together.</p></div>
       </div>
       <div class="gain">
         <div class="ico"><svg viewBox="0 0 24 24"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M10.5 18.5h3"/><path d="M9.5 9.5l2 2 3.5-4"/></svg></div>
-        <div><h3>Surer with your phone</h3><p>Short lessons on UPI, scam calls, video calls with the grandchildren and booking a cab.</p></div>
+        <div><h3>Confidence with your phone</h3><p>Short lessons on UPI payments, avoiding scam calls, video calls and booking a cab.</p></div>
       </div>
     </div>
-    <p class="evidence"><strong>Proof, in numbers.</strong> We measure your strength and balance when you join and at 12 weeks. A Cochrane review of 108 trials found that games like these cut falls in older people by about a quarter.</p>
+    <p class="evidence"><strong>Track your progress.</strong> We measure your strength and balance when you join and again after 12 weeks. A Cochrane review of 108 studies found that balance and functional exercise reduce falls in older adults by about 25%.</p>
   </section>
 
   <footer class="turn in">
     <div>
-      <div class="big">Contests, levels and price <span>are on the back.</span></div>
+      <div class="big">Games, levels and fees <span>are on the back.</span></div>
     </div>
     <div class="arrow">Please turn over <span style="font-family: var(--display)">→</span></div>
   </footer>
@@ -265,52 +262,52 @@
 <div class="sheet">
 
   <section class="back-top in">
-    <div class="kicker">A contest, not a class</div>
-    <h2>Teams are drawn from a bag each morning</h2>
+    <div class="kicker">Games, not workouts</div>
+    <h2>A different team game every day</h2>
     <div class="week">
-      <div class="day"><div class="dn">Monday</div><h3>Tip-toe wave</h3><p>Heel raises, passed down the line like a wave.</p></div>
-      <div class="day"><div class="dn">Tuesday</div><h3>Tightrope walk</h3><p>Heel to toe along a line, a bean bag on your palm.</p></div>
-      <div class="day"><div class="dn">Wednesday</div><h3>Bottle beat battle</h3><p>Lift water bottles in time to a song.</p></div>
-      <div class="day"><div class="dn">Thursday</div><h3>Slow-motion contest</h3><p>The last player to finish sitting down wins the point.</p></div>
-      <div class="day"><div class="dn">Friday</div><h3>Station championship</h3><p>Four teams, four stations, one grand total counted aloud.</p></div>
-      <div class="day"><div class="dn">Saturday</div><h3>Balloon volleyball</h3><p>First to eleven, best of three. Then tambola.</p></div>
+      <div class="day"><div class="dn">Monday</div><h3>Tip-toe wave</h3><p>Teams pass a wave of heel raises down the line.</p></div>
+      <div class="day"><div class="dn">Tuesday</div><h3>Tightrope walk</h3><p>Walk heel to toe along a line while balancing a bean bag.</p></div>
+      <div class="day"><div class="dn">Wednesday</div><h3>Bottle beat battle</h3><p>Lift water bottles in time with the music.</p></div>
+      <div class="day"><div class="dn">Thursday</div><h3>Slow-motion contest</h3><p>The last person to sit down wins the point.</p></div>
+      <div class="day"><div class="dn">Friday</div><h3>Station championship</h3><p>Four teams rotate through four activity stations.</p></div>
+      <div class="day"><div class="dn">Saturday</div><h3>Balloon volleyball</h3><p>The first team to 11 points wins, followed by tambola.</p></div>
     </div>
-    <p class="rest">Your rivals keep the score and steady always beats fast. Calling a rest never costs your team a point.</p>
+    <p class="rest">Teams are drawn fresh each morning. Steady play beats speed, and you can take a break at any time.</p>
   </section>
 
   <div class="back-main in">
-    <section class="levels" aria-label="Three levels">
-      <div><div class="lt">Every game has three levels</div><div class="ls">so everyone plays side by side.</div></div>
-      <div><b><i style="background:var(--rani)"></i>Active</b><p>Brisk walker, takes stairs without the rail.</p></div>
-      <div><b><i style="background:var(--marigold)"></i>Steady</b><p>Walks unaided, needs a rail at times.</p></div>
-      <div><b><i style="background:var(--peacock)"></i>Gentle</b><p>Likes a slower pace. Played seated or holding a chair.</p></div>
+    <section class="levels" aria-label="Three fitness levels">
+      <div><div class="lt">Three fitness levels</div><div class="ls">Every game has three versions, so everyone can take part.</div></div>
+      <div><b><i style="background:var(--rani)"></i>Active</b><p>Walks briskly and climbs stairs without support.</p></div>
+      <div><b><i style="background:var(--marigold)"></i>Steady</b><p>Walks without help but sometimes uses a railing.</p></div>
+      <div><b><i style="background:var(--peacock)"></i>Gentle</b><p>Prefers a slower pace. Plays seated or with chair support.</p></div>
     </section>
 
     <div class="pair">
       <section class="safety">
         <div class="kicker">Planned with care</div>
-        <h2>Play at the level that suits you</h2>
+        <h2>Exercise that suits you</h2>
         <ul>
-          <li><strong>A physiotherapist</strong> designs every game, so each one builds strength, balance or breath.</li>
-          <li><strong>A friendly fitness check</strong> when you join: a short form, then the physiotherapist places you at your level.</li>
-          <li><strong>See your progress.</strong> Strength and balance are measured again at 12 weeks.</li>
-          <li><strong>Go at your own pace.</strong> Rest when you like, and move up a level when ready.</li>
+          <li><strong>Designed by a physiotherapist.</strong> Every game builds strength, balance or breathing.</li>
+          <li><strong>Fitness assessment on joining.</strong> A short form and a review with the physiotherapist place you at the right level.</li>
+          <li><strong>Progress you can see.</strong> Strength and balance are re-tested after 12 weeks.</li>
+          <li><strong>Your own pace.</strong> Move up a level whenever you are ready.</li>
         </ul>
       </section>
 
-      <section class="price" aria-label="Price">
+      <section class="price" aria-label="Fees">
         <div class="head">
-          <div class="amt">₹3,000<small>a month</small></div>
-          <div class="per">Around 26 mornings, physiotherapist checks and all equipment.</div>
+          <div class="amt">₹3,000<small>per month</small></div>
+          <div class="per">Includes about 26 sessions, physiotherapist reviews and all equipment.</div>
         </div>
         <table>
-          <thead><tr><th>When you enrol</th><th class="n">Founding</th><th class="n">Member</th></tr></thead>
+          <thead><tr><th>Enrolment</th><th class="n">Founding</th><th class="n">Regular</th></tr></thead>
           <tbody>
-            <tr><td>On 15 Dec, 6+ months</td><td class="n">₹2,000</td><td class="n">₹2,500</td></tr>
-            <tr><td>Later, month by month</td><td class="n">₹2,500</td><td class="n">₹3,000</td></tr>
+            <tr><td>15 Dec, 6+ months</td><td class="n">₹2,000</td><td class="n">₹2,500</td></tr>
+            <tr><td>Any other day, monthly</td><td class="n">₹2,500</td><td class="n">₹3,000</td></tr>
           </tbody>
         </table>
-        <div class="note">Founding members are the first 10 to enrol in each batch. Couples save ₹500 a month.</div>
+        <div class="note">Founding members are the first 10 to enrol in each batch. Couples get ₹500 off per month.</div>
       </section>
     </div>
   </div>
@@ -318,8 +315,8 @@
   <footer class="cta in">
     <div class="cta-grid">
       <div>
-        <h2>Come and play. <span>Week one is free.</span></h2>
-        <p>Book the free trial week for yourself or your parents. Sons and daughters: come and watch on <strong>Family Sunday, 27&nbsp;December</strong>.</p>
+        <h2>Try it free <span>for a week.</span></h2>
+        <p>Book a free trial for yourself or your parents. Families are welcome to watch on <strong>Family Sunday, 27&nbsp;December</strong>.</p>
         <div class="phone">98184 40694<small>on WhatsApp</small></div>
       </div>
       <div class="qr">
@@ -329,46 +326,17 @@
       </div>
       <div class="qr">
         <div class="box"><img src="qr-website.svg" alt=""></div>
-        <div class="lbl">See the daily plan</div>
-        <div class="sub">Our website</div>
+        <div class="lbl">Visit our website</div>
+        <div class="sub">raunaq-club.infroid.in</div>
       </div>
     </div>
     <div class="foot">
-      <span>Bring walking shoes, a 500 ml water bottle and a small towel. We provide the rest.</span>
-      <span>raunaq-club.infroid.in</span>
+      <span>Please bring walking shoes, a 500 ml water bottle and a small towel. We provide everything else.</span>
     </div>
   </footer>
 
 </div>
 </div>
 
-<script>
-  // Draw the morning dial with the same parts and maths as assets/site.js, as static SVG.
-  const MORNING = [
-    { t: "0:00", min: 10, n: "Namaste" },
-    { t: "0:10", min: 15, n: "Warm-up" },
-    { t: "0:25", min: 20, n: "Contest" },
-    { t: "0:45", min: 15, n: "Chai" },
-    { t: "1:00", min: 15, n: "Breathe" },
-    { t: "1:15", min: 15, n: "Gyan" },
-  ];
-  const HI = 2; // the contest, the heart of the morning, is shown in white
-  const NS = "http://www.w3.org/2000/svg";
-  const g = document.getElementById("dial");
-  const cx = 200, cy = 200, R = 198, r = 104, gap = 2.4;
-  const pt = (rad, deg) => { const a = ((deg - 90) * Math.PI) / 180; return [cx + rad * Math.cos(a), cy + rad * Math.sin(a)]; };
-  const el = (name, attrs, text) => { const e = document.createElementNS(NS, name); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text) e.textContent = text; g.appendChild(e); };
-  let start = 0;
-  MORNING.forEach((m, i) => {
-    const a0 = (start / 90) * 360 + gap / 2, a1 = ((start + m.min) / 90) * 360 - gap / 2;
-    start += m.min;
-    const [x0, y0] = pt(R, a0), [x1, y1] = pt(R, a1), [x2, y2] = pt(r, a1), [x3, y3] = pt(r, a0);
-    const large = a1 - a0 > 180 ? 1 : 0;
-    el("path", { d: `M${x0} ${y0}A${R} ${R} 0 ${large} 1 ${x1} ${y1}L${x2} ${y2}A${r} ${r} 0 ${large} 0 ${x3} ${y3}Z`, class: "seg" + (i === HI ? " hi" : "") });
-    const [lx, ly] = pt((R + r) / 2, (a0 + a1) / 2);
-    el("text", { x: lx, y: ly - 1, "text-anchor": "middle", class: "t" + (i === HI ? " hi-t" : "") }, m.t);
-    el("text", { x: lx, y: ly + 18, "text-anchor": "middle", class: "n" + (i === HI ? " hi-n" : "") }, m.n);
-  });
-</script>
 </body>
 </html>
