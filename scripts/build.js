@@ -152,7 +152,7 @@ PLAN.batches.forEach((batch) => {
       `${at(1)}  Warm-up: ${w.name}`,
       `${at(2)}  Today's contest: ${g.name}`,
       `   How you win: ${g.contest.play}`,
-      ...LEVEL_IDS.map((lv) => `   ${levelNames[lv]}: ${g.levels[lv].title}. ${g.levels[lv].dose}`),
+      ...LEVEL_IDS.map((lv) => `   ${levelNames[lv]}: ${g.levels[lv].title}. ${g.levels[lv].dose}${g.levels[lv].score ? " " + g.levels[lv].score : ""}`),
       `${at(3)}  Chai and gupshup`,
       `${at(4)}  Breathe and stretch: ${c.name}`,
       `${at(5)}  ${day.gyan}. Then: ${day.brain}`,
