@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Raunaq Club pamphlet, A4</title>
+<!--
+  Raunaq Club, A4 pamphlet (two sides) for Santur Aspira.
+  This file is the source of the print PDFs. Build with:  node marketing/pamphlet/build.js
+  Open it in a browser to see both sides with 3 mm bleed; add ?trim for the trimmed 210 x 297 mm pages
+  (?trim sets the bleed to zero; everything inside the trim edge stays in the same place).
+  Sizes are in mm and pt, text stays text and shapes stay vector, so the PDF prints sharp at any resolution.
+-->
+<style>
+  @font-face { font-family: "Bricolage Grotesque"; font-weight: 500; src: url(fonts/Bricolage-500.ttf); }
+  @font-face { font-family: "Bricolage Grotesque"; font-weight: 700; src: url(fonts/Bricolage-700.ttf); }
+  @font-face { font-family: "Bricolage Grotesque"; font-weight: 800; src: url(fonts/Bricolage-800.ttf); }
+  @font-face { font-family: "Lexend"; font-weight: 300; src: url(fonts/Lexend-300.ttf); }
+  @font-face { font-family: "Lexend"; font-weight: 400; src: url(fonts/Lexend-400.ttf); }
+  @font-face { font-family: "Lexend"; font-weight: 500; src: url(fonts/Lexend-500.ttf); }
+  @font-face { font-family: "Lexend"; font-weight: 600; src: url(fonts/Lexend-600.ttf); }
+  @font-face { font-family: "Lexend"; font-weight: 700; src: url(fonts/Lexend-700.ttf); }
+  @font-face { font-family: "Anek Devanagari"; font-weight: 600; src: url(fonts/AnekDevanagari-600.ttf); }
+
+  :root {
+    /* Same palette as assets/site.css */
+    --marigold: #f5b301;
+    --peacock: #0b5c5e;
+    --ink: #102a2b;
+    --chalk: #f6f8f4;
+    --white: #ffffff;
+    --rani: #b8245e;
+    --leaf: #dcebdd;
+    --line: #c9d6cf;
+    --display: "Bricolage Grotesque", sans-serif;
+    --body: "Lexend", sans-serif;
+    --deva: "Anek Devanagari", sans-serif;
+
+    --bleed: 3mm;   /* printer bleed on every side */
+    --safe: 11mm;   /* text stays at least this far inside the trim edge */
+  }
+
+  @page { size: 216mm 303mm; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; background: #8a8f8c; }
+  @media print { body { background: none; } }
+  @media screen { .frame { margin: 0 auto 10mm; box-shadow: 0 2mm 8mm rgba(0,0,0,.25); width: max-content; } }
+
+  .frame { break-after: page; overflow: hidden; }
+  .frame:last-child { break-after: auto; }
+
+  /* One side = trim size plus bleed. Bands run to the bleed edge; text sits inside bleed + safe. */
+  .sheet {
+    position: relative;
+    width: calc(210mm + 2 * var(--bleed)); height: calc(297mm + 2 * var(--bleed));
+    overflow: hidden;
+    background: var(--chalk);
+    color: var(--ink);
+    font-family: var(--body);
+    font-weight: 400;
+    font-size: 12pt;
+    line-height: 1.4;
+    display: flex; flex-direction: column;
+  }
+  .in { padding-inline: calc(var(--bleed) + var(--safe)); }
+  h1, h2, h3 { font-family: var(--display); margin: 0; letter-spacing: -0.02em; line-height: 1.02; }
+  p { margin: 0; }
+  .deva { font-family: var(--deva); font-weight: 600; }
+  .kicker { font: 700 10pt/1 var(--body); text-transform: uppercase; letter-spacing: 0.12em; color: var(--rani); }
+  h2 { font-size: 22pt; font-weight: 800; margin-top: 2mm; }
+
+  /* ================= FRONT ================= */
+  .hero { background: var(--marigold); padding-top: calc(var(--bleed) + 8.5mm); padding-bottom: 7.5mm; position: relative; }
+  .top { display: flex; justify-content: space-between; align-items: center; }
+  .brand { font: 800 20pt/1 var(--display); letter-spacing: -0.02em; display: flex; align-items: baseline; gap: 2.2mm; }
+  .brand .deva { color: var(--rani); font-size: 16pt; }
+  .where { font: 600 11pt/1 var(--body); border: 0.6mm solid var(--ink); border-radius: 99px; padding: 2.4mm 4.2mm; }
+
+  .hero-grid { display: grid; grid-template-columns: 1fr 74mm; gap: 6mm; align-items: center; margin-top: 7mm; }
+  .hero h1 { font-size: 37pt; font-weight: 800; letter-spacing: -0.035em; line-height: 0.98; }
+  .hero h1 em { font-style: normal; color: var(--white); white-space: nowrap;
+    background: linear-gradient(var(--rani), var(--rani)) no-repeat 0 92% / 100% 0.16em; padding-bottom: 0.04em; }
+  .lede { font-size: 13pt; line-height: 1.4; margin-top: 5mm; max-width: 108mm; }
+  .meaning { margin-top: 4.5mm; font-size: 11pt; border-left: 1.2mm solid var(--ink); padding-left: 3mm; max-width: 104mm; }
+
+  .dial { width: 74mm; height: 74mm; display: block; overflow: visible; }
+  .dial .seg { fill: var(--ink); }
+  .dial .seg.hi { fill: var(--white); }
+  .dial .t { font: 700 20px var(--display); fill: var(--marigold); }
+  .dial .n { font: 500 16.5px var(--body); fill: var(--chalk); }
+  .dial .hi-t, .dial .hi-n { fill: var(--ink); }
+  .dial .c1 { font: 800 62px var(--display); fill: var(--ink); letter-spacing: -2px; }
+  .dial .c2 { font: 500 17px var(--body); fill: var(--ink); }
+
+  .sticker {
+    position: absolute; right: calc(var(--bleed) + 9mm); bottom: -17mm; z-index: 3;
+    width: 40mm; height: 40mm; border-radius: 50%;
+    background: var(--rani); color: var(--white);
+    display: grid; place-content: center; text-align: center;
+    transform: rotate(-9deg);
+    box-shadow: 0 0 0 1.5mm var(--chalk);
+  }
+  .sticker b { display: block; font: 800 22pt/0.95 var(--display); letter-spacing: -0.02em; }
+  .sticker span { display: block; font: 600 10.5pt/1.2 var(--body); margin-top: 1.4mm; }
+
+  .dates { background: var(--ink); color: var(--chalk); padding-block: 6mm 6.5mm; }
+  .dates ol { list-style: none; margin: 0; padding: 0 36mm 0 0; display: grid; grid-template-columns: 0.9fr 1.15fr 0.9fr; gap: 6mm; }
+  .dates li { border-top: 0.7mm solid var(--marigold); padding-top: 2.8mm; }
+  .dates .d { font: 800 18pt/1 var(--display); color: var(--marigold); letter-spacing: -0.02em; }
+  .dates .w { font: 600 12pt/1.25 var(--body); margin-top: 1.6mm; }
+  .dates .x { font-size: 10pt; line-height: 1.35; opacity: 0.88; margin-top: 1mm; }
+
+  .gains-wrap { flex: 1; padding-top: 6mm; }
+  .gains { display: grid; grid-template-columns: 1fr 1fr; gap: 5.5mm 9mm; margin-top: 5mm; }
+  .gain { display: grid; grid-template-columns: 14mm 1fr; gap: 4mm; align-items: start; }
+  .ico { width: 14mm; height: 14mm; border-radius: 50%; background: var(--leaf); display: grid; place-items: center; }
+  .ico svg { width: 9mm; height: 9mm; fill: none; stroke: var(--peacock); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+  .gain h3 { font-size: 13.5pt; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
+  .gain p { font-size: 11pt; line-height: 1.4; margin-top: 1.2mm; }
+  .evidence { margin-top: 5.5mm; font-size: 10pt; line-height: 1.4; padding: 3.2mm 4mm; background: var(--white); border: 0.3mm solid var(--line); border-radius: 3mm; }
+
+  .turn { background: var(--peacock); color: var(--chalk); padding-block: 5mm calc(var(--bleed) + 7mm); display: flex; justify-content: space-between; align-items: center; gap: 6mm; }
+  .turn .big { font: 800 17pt/1.1 var(--display); color: var(--white); letter-spacing: -0.015em; }
+  .turn .big span { color: var(--marigold); }
+  .turn .arrow { flex: none; font: 700 11pt/1 var(--body); background: var(--marigold); color: var(--ink); border-radius: 99px; padding: 3mm 5mm; }
+
+  /* ================= BACK ================= */
+  .back-top { background: var(--leaf); padding-top: calc(var(--bleed) + 8.5mm); padding-bottom: 5.5mm; }
+  .week { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin-top: 4.5mm; }
+  .day { background: var(--white); border: 0.6mm solid var(--ink); border-radius: 4mm; padding: 2.8mm 3.6mm 3.2mm; }
+  .day .dn { font: 700 9.5pt/1 var(--body); text-transform: uppercase; letter-spacing: 0.1em; color: var(--rani); }
+  .day h3 { font-size: 13.5pt; font-weight: 800; margin-top: 1.4mm; }
+  .day p { font-size: 10pt; line-height: 1.35; margin-top: 1.3mm; }
+  .day:nth-child(3) { background: var(--marigold); }
+  .rest { font-size: 10.5pt; margin-top: 3.5mm; }
+
+  .back-main { flex: 1; padding-top: 6mm; display: flex; flex-direction: column; gap: 6mm; }
+  .levels { display: grid; grid-template-columns: 42mm 1fr 1fr 1fr; border: 0.6mm solid var(--ink); border-radius: 4mm; overflow: hidden; background: var(--white); }
+  .levels > div { padding: 3.2mm 3.6mm; border-left: 0.6mm solid var(--ink); }
+  .levels > div:first-child { border-left: 0; background: var(--ink); color: var(--chalk); display: flex; flex-direction: column; justify-content: center; }
+  .levels .lt { font: 800 14pt/1.05 var(--display); color: var(--marigold); letter-spacing: -0.01em; }
+  .levels .ls { font-size: 10pt; line-height: 1.3; margin-top: 1.2mm; }
+  .levels b { font: 800 14pt/1 var(--display); display: flex; align-items: center; gap: 2mm; }
+  .levels b i { width: 3.4mm; height: 3.4mm; border-radius: 50%; display: inline-block; }
+  .levels p { font-size: 10pt; line-height: 1.32; margin-top: 1.4mm; }
+
+  .pair { display: grid; grid-template-columns: 1fr 90mm; gap: 8mm; align-items: start; }
+  .safety ul { list-style: none; margin: 3.5mm 0 0; padding: 0; }
+  .safety li { position: relative; padding-left: 6.5mm; font-size: 11pt; line-height: 1.36; margin-bottom: 2.2mm; }
+  .safety li::before { content: ""; position: absolute; left: 0; top: 1.4mm; width: 3.4mm; height: 3.4mm; border-radius: 50%; background: var(--marigold); box-shadow: inset 0 0 0 0.6mm var(--ink); }
+  .safety strong { font-weight: 600; }
+
+  .price { border: 0.6mm solid var(--ink); border-radius: 5mm; background: var(--white); overflow: hidden; margin-top: 1mm; }
+  .price .head { background: var(--marigold); padding: 4mm 4.5mm 3.5mm; border-bottom: 0.6mm solid var(--ink); }
+  .price .amt { font: 800 32pt/1 var(--display); letter-spacing: -0.035em; }
+  .price .amt small { font: 500 12pt var(--body); letter-spacing: 0; margin-left: 1.2mm; }
+  .price .per { font-size: 10pt; margin-top: 1.4mm; line-height: 1.35; }
+  .price table { width: 100%; border-collapse: collapse; font-size: 10pt; }
+  .price th, .price td { padding: 2.4mm 3.5mm 2.4mm 0; text-align: left; vertical-align: middle; border-bottom: 0.3mm solid var(--line); line-height: 1.25; }
+  .price th:first-child, .price td:first-child { padding-left: 4.5mm; }
+  .price th:last-child, .price td:last-child { padding-right: 4.5mm; }
+  .price thead th { font: 600 9.5pt var(--body); }
+  .price .n { text-align: right; white-space: nowrap; }
+  .price td.n { font: 800 13.5pt/1 var(--display); }
+  .price .note { font-size: 9.5pt; line-height: 1.35; padding: 2.6mm 4.5mm 3.2mm; background: var(--leaf); border-top: 0.3mm solid var(--line); }
+
+  .cta { background: var(--peacock); color: var(--chalk); padding-top: 6.5mm; padding-bottom: calc(var(--bleed) + 7mm); }
+  .cta-grid { display: grid; grid-template-columns: 1fr auto auto; gap: 5mm; align-items: center; }
+  .cta h2 { font-size: 20pt; color: var(--white); margin: 0; }
+  .cta h2 span { color: var(--marigold); }
+  .cta p { font-size: 11pt; line-height: 1.42; margin-top: 2.6mm; max-width: 92mm; }
+  .cta .phone { font: 800 19pt/1 var(--display); color: var(--marigold); margin-top: 3.5mm; letter-spacing: -0.01em; }
+  .cta .phone small { font: 500 10.5pt var(--body); color: var(--chalk); letter-spacing: 0; margin-left: 1mm; }
+  .qr { text-align: center; width: 34mm; align-self: start; }
+  .qr .box { background: var(--white); border-radius: 3mm; padding: 2.8mm; width: 31mm; margin-inline: auto; }
+  .qr img { display: block; width: 100%; height: auto; }
+  .qr .lbl { white-space: nowrap; font: 700 10pt/1.2 var(--body); margin-top: 2.2mm; }
+  .qr .sub { font-size: 8.5pt; line-height: 1.25; opacity: 0.88; margin-top: 0.5mm; }
+  .foot { margin-top: 3.5mm; padding-top: 3mm; border-top: 0.3mm solid rgba(246, 248, 244, 0.35); display: flex; justify-content: space-between; gap: 6mm; font-size: 9.5pt; }
+
+  /* Trimmed view (?trim): each side is 210 x 297 mm, bleed cropped away */
+  html.trim { --bleed: 0mm; }
+</style>
+<script>
+  if (location.search.includes("trim")) {
+    document.documentElement.classList.add("trim");
+    document.write("<style>@page { size: 210mm 297mm; margin: 0; }</style>");
+  }
+</script>
+</head>
+<body>
+
+<!-- ======================= FRONT ======================= -->
+<div class="frame">
+<div class="sheet">
+
+  <header class="hero in">
+    <div class="top">
+      <div class="brand">Raunaq Club <span class="deva" lang="hi">रौनक़</span></div>
+      <div class="where">Santur Aspira · Palam Vihar</div>
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <h1>Ninety minutes of <em>raunaq</em>, every morning, downstairs.</h1>
+        <p class="lede">A daily club for people over 50, held in your own society. Every morning is a friendly team contest that quietly makes your legs stronger and your balance steadier, among neighbours who become friends.</p>
+        <p class="meaning"><strong>Raunaq</strong> <span class="deva" lang="hi">(रौनक़)</span> is the glow and bustle of a happy house. Monday to Saturday, from 1 January 2027.</p>
+      </div>
+
+      <!-- The morning dial: the same six parts as the website's dial -->
+      <svg class="dial" viewBox="0 0 400 400" role="img" aria-label="The 90-minute morning in six parts">
+        <g id="dial"></g>
+        <text class="c1" x="200" y="205" text-anchor="middle">90</text>
+        <text class="c2" x="200" y="234" text-anchor="middle">minutes a day</text>
+      </svg>
+    </div>
+
+    <div class="sticker"><div><b>FREE<br>trial week</b><span>25 to 31 Dec</span></div></div>
+  </header>
+
+  <section class="dates in" aria-label="Three dates to remember">
+    <ol>
+      <li><div class="d">15 Dec</div><div class="w">Enrolment opens</div><div class="x">Enrol on launch day and pay less every month.</div></li>
+      <li><div class="d">25 to 31 Dec</div><div class="w">Free trial week</div><div class="x">Seven open mornings, free for everyone.</div></li>
+      <li><div class="d">1 Jan</div><div class="w">The club starts</div><div class="x">Batches of up to 20 neighbours.</div></li>
+    </ol>
+  </section>
+
+  <section class="gains-wrap in">
+    <div class="kicker">Nobody here is asked to “exercise”</div>
+    <h2>What you should notice within a few weeks</h2>
+    <div class="gains">
+      <div class="gain">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M5 11V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v5"/><path d="M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3z"/><path d="M5 17v3M19 17v3"/></svg></div>
+        <div><h3>Up from the sofa, no hands</h3><p>Sit-to-stand games build the thigh strength that stairs, low seats and car doors depend on.</p></div>
+      </div>
+      <div class="gain">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M12 7v7l-3 7M12 14l2.5 2.5h3.5"/><path d="M5 10l7-1 7 1"/></svg></div>
+        <div><h3>Steadier on your feet</h3><p>Balance games three times a week, with a chair always within reach. Bad knees are welcome.</p></div>
+      </div>
+      <div class="gain">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="8" r="2.5"/><path d="M2 20a6 6 0 0 1 12 0M14 20a4.5 4.5 0 0 1 8-2.8"/></svg></div>
+        <div><h3>Missed when you’re away</h3><p>The same neighbours, six mornings a week. Birthdays are celebrated, and absences get a phone call.</p></div>
+      </div>
+      <div class="gain">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M10.5 18.5h3"/><path d="M9.5 9.5l2 2 3.5-4"/></svg></div>
+        <div><h3>Surer with your phone</h3><p>Short lessons on UPI, scam calls, video calls with the grandchildren and booking a cab.</p></div>
+      </div>
+    </div>
+    <p class="evidence"><strong>Proof, in numbers.</strong> We measure your strength and balance when you join and at 12 weeks. A Cochrane review of 108 trials found that games like these cut falls in older people by about a quarter.</p>
+  </section>
+
+  <footer class="turn in">
+    <div>
+      <div class="big">Contests, safety and price <span>are on the back.</span></div>
+    </div>
+    <div class="arrow">Please turn over <span style="font-family: var(--display)">→</span></div>
+  </footer>
+
+</div>
+</div>
+
+<!-- ======================= BACK ======================= -->
+<div class="frame">
+<div class="sheet">
+
+  <section class="back-top in">
+    <div class="kicker">A contest, not a class</div>
+    <h2>Teams are drawn from a bag each morning</h2>
+    <div class="week">
+      <div class="day"><div class="dn">Monday</div><h3>Tip-toe wave</h3><p>Heel raises, passed down the line like a wave.</p></div>
+      <div class="day"><div class="dn">Tuesday</div><h3>Tightrope walk</h3><p>Heel to toe along a line, a bean bag on your palm.</p></div>
+      <div class="day"><div class="dn">Wednesday</div><h3>Bottle beat battle</h3><p>Lift water bottles in time to a song.</p></div>
+      <div class="day"><div class="dn">Thursday</div><h3>Slow-motion contest</h3><p>The last player to finish sitting down wins the point.</p></div>
+      <div class="day"><div class="dn">Friday</div><h3>Station championship</h3><p>Four teams, four stations, one grand total counted aloud.</p></div>
+      <div class="day"><div class="dn">Saturday</div><h3>Balloon volleyball</h3><p>First to eleven, best of three. Then tambola.</p></div>
+    </div>
+    <p class="rest">Your rivals keep the score and steady always beats fast. Calling a rest never costs your team a point.</p>
+  </section>
+
+  <div class="back-main in">
+    <section class="levels" aria-label="Three levels">
+      <div><div class="lt">Every game has three levels</div><div class="ls">so fit and frail play side by side.</div></div>
+      <div><b><i style="background:var(--rani)"></i>Active</b><p>Brisk walker, takes stairs without the rail.</p></div>
+      <div><b><i style="background:var(--marigold)"></i>Steady</b><p>Walks unaided, needs a rail at times.</p></div>
+      <div><b><i style="background:var(--peacock)"></i>Gentle</b><p>Stick or walker. Played seated or holding a chair.</p></div>
+    </section>
+
+    <div class="pair">
+      <section class="safety">
+        <div class="kicker">Safety comes before fun</div>
+        <h2>Built for BP, sugar and bad knees</h2>
+        <ul>
+          <li><strong>A physiotherapist</strong> designs the games, checks every new member and confirms your level.</li>
+          <li><strong>Three trained people</strong> in the room, all CPR and first-aid certified.</li>
+          <li><strong>BP monitor, oximeter, glucose</strong> and a first-aid kit at hand every morning.</li>
+          <li><strong>We stop when your body says stop.</strong> Manipal Hospital is a short walk away.</li>
+        </ul>
+      </section>
+
+      <section class="price" aria-label="Price">
+        <div class="head">
+          <div class="amt">₹3,000<small>a month</small></div>
+          <div class="per">Around 26 mornings, physiotherapist checks and all equipment.</div>
+        </div>
+        <table>
+          <thead><tr><th>When you enrol</th><th class="n">Founding</th><th class="n">Member</th></tr></thead>
+          <tbody>
+            <tr><td>On 15 Dec, 6+ months</td><td class="n">₹2,000</td><td class="n">₹2,500</td></tr>
+            <tr><td>Later, month by month</td><td class="n">₹2,500</td><td class="n">₹3,000</td></tr>
+          </tbody>
+        </table>
+        <div class="note">Founding members are the first 10 to enrol in each batch. Couples save ₹500 a month.</div>
+      </section>
+    </div>
+  </div>
+
+  <footer class="cta in">
+    <div class="cta-grid">
+      <div>
+        <h2>Come and play. <span>Week one is free.</span></h2>
+        <p>Book the free trial week for yourself or your parents. Sons and daughters: come and watch on <strong>Family Sunday, 27&nbsp;December</strong>.</p>
+        <div class="phone">98184 40694<small>on WhatsApp</small></div>
+      </div>
+      <div class="qr">
+        <div class="box"><img src="qr-whatsapp.svg" alt=""></div>
+        <div class="lbl">Book on WhatsApp</div>
+        <div class="sub">Scan with your camera</div>
+      </div>
+      <div class="qr">
+        <div class="box"><img src="qr-website.svg" alt=""></div>
+        <div class="lbl">See the daily plan</div>
+        <div class="sub">Our website</div>
+      </div>
+    </div>
+    <div class="foot">
+      <span>Bring walking shoes, a 500 ml water bottle and a small towel. We provide the rest.</span>
+      <span>raunaq-club.infroid.in</span>
+    </div>
+  </footer>
+
+</div>
+</div>
+
+<script>
+  // Draw the morning dial with the same parts and maths as assets/site.js, as static SVG.
+  const MORNING = [
+    { t: "0:00", min: 10, n: "Namaste" },
+    { t: "0:10", min: 15, n: "Warm-up" },
+    { t: "0:25", min: 20, n: "Contest" },
+    { t: "0:45", min: 15, n: "Chai" },
+    { t: "1:00", min: 15, n: "Breathe" },
+    { t: "1:15", min: 15, n: "Gyan" },
+  ];
+  const HI = 2; // the contest, the heart of the morning, is shown in white
+  const NS = "http://www.w3.org/2000/svg";
+  const g = document.getElementById("dial");
+  const cx = 200, cy = 200, R = 198, r = 104, gap = 2.4;
+  const pt = (rad, deg) => { const a = ((deg - 90) * Math.PI) / 180; return [cx + rad * Math.cos(a), cy + rad * Math.sin(a)]; };
+  const el = (name, attrs, text) => { const e = document.createElementNS(NS, name); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text) e.textContent = text; g.appendChild(e); };
+  let start = 0;
+  MORNING.forEach((m, i) => {
+    const a0 = (start / 90) * 360 + gap / 2, a1 = ((start + m.min) / 90) * 360 - gap / 2;
+    start += m.min;
+    const [x0, y0] = pt(R, a0), [x1, y1] = pt(R, a1), [x2, y2] = pt(r, a1), [x3, y3] = pt(r, a0);
+    const large = a1 - a0 > 180 ? 1 : 0;
+    el("path", { d: `M${x0} ${y0}A${R} ${R} 0 ${large} 1 ${x1} ${y1}L${x2} ${y2}A${r} ${r} 0 ${large} 0 ${x3} ${y3}Z`, class: "seg" + (i === HI ? " hi" : "") });
+    const [lx, ly] = pt((R + r) / 2, (a0 + a1) / 2);
+    el("text", { x: lx, y: ly - 1, "text-anchor": "middle", class: "t" + (i === HI ? " hi-t" : "") }, m.t);
+    el("text", { x: lx, y: ly + 18, "text-anchor": "middle", class: "n" + (i === HI ? " hi-n" : "") }, m.n);
+  });
+</script>
+</body>
+</html>
