@@ -4,9 +4,13 @@ Static site for Raunaq Club, a daily morning activity club for people over 50, r
 
 | Page | Audience |
 | --- | --- |
-| `index.html` | Members and their families (the main site) |
+| `index.html` | Members and their families (short home page) |
+| `safety.html` | How every fitness level is looked after, what to bring |
+| `pricing.html` | Fees, offers and the family section |
+| `join.html` | Book a free trial week (WhatsApp hand-over form) |
+| `assessment.html` | The fitness check: questions and tests that suggest a level |
 | `calendar.html` | The daily plan: free trial week and January, every part of the morning at your level |
-| `activities.html` | The activity library: every contest, warm-up and cool-down at three levels, with filters and a level self-check |
+| `activities.html` | The activity library: every contest, warm-up and cool-down at three levels, with filters |
 | `franchise.html` | People who want to run a club in their society |
 | `business-model.html` | Business model analysis with draft-vs-market costs (set to `noindex`) |
 

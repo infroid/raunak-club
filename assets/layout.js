@@ -8,27 +8,27 @@ const NAV = [
   { href: "calendar.html", label: "Daily plan", pages: ["calendar.html"] },
   { href: "activities.html", label: "Activities", pages: ["activities.html"] },
   { href: "assessment.html", label: "Fitness check", pages: ["assessment.html"] },
-  { href: "index.html#price", label: "Price" },
-  { href: "franchise.html", label: "For partners", pages: ["franchise.html", "business-model.html"] },
+  { href: "safety.html", label: "Safety", pages: ["safety.html"] },
+  { href: "pricing.html", label: "Price", pages: ["pricing.html"] },
+  { label: "Partners", menu: [
+    { href: "franchise.html", label: "Run a club in your society", pages: ["franchise.html"] },
+    { href: "franchise.html#earn", label: "What a club could earn" },
+    { href: "business-model.html", label: "Business model", pages: ["business-model.html"] },
+  ] },
 ];
-const CTA = { href: "index.html#join", label: "Book a free trial week" };
+const CTA = { href: "join.html", label: "Book a free trial", pages: ["join.html"] };
 
 const FOOTER = [
   { title: "The club", links: [
     { href: "index.html", label: "Home" },
     { href: "calendar.html", label: "Daily plan" },
-    { href: "activities.html", label: "Activities at three levels" },
+    { href: "activities.html", label: "Activities" },
     { href: "assessment.html", label: "Fitness check" },
-    { href: "index.html#safety", label: "Built around you" },
-    { href: "index.html#price", label: "Price" },
-    { href: "index.html#questions", label: "Questions people ask" },
-    CTA,
+    { href: "safety.html", label: "Safety" },
+    { href: "pricing.html", label: "Price" },
+    { href: "join.html", label: "Book a free trial week" },
   ] },
-  { title: "For partners", links: [
-    { href: "franchise.html", label: "Run a club in your society" },
-    { href: "franchise.html#earn", label: "What a club could earn" },
-    { href: "business-model.html", label: "Business model analysis" },
-  ] },
+  { title: "For partners", links: NAV.find((n) => n.menu).menu },
 ];
 
 const BRAND = `<a class="brand" href="index.html">Raunaq Club <span class="deva" lang="hi">रौनक़</span></a>`;
@@ -41,9 +41,14 @@ function currentPage() {
 class SiteHeader extends HTMLElement {
   connectedCallback() {
     const here = currentPage();
+    const link = (n) => `<a href="${n.href}"${n.pages && n.pages.includes(here) ? ' aria-current="page"' : ""}>${n.label}</a>`;
     const links = NAV.map((n) => {
-      const on = n.pages && n.pages.includes(here);
-      return `<a href="${n.href}"${on ? ' aria-current="page"' : ""}>${n.label}</a>`;
+      if (!n.menu) return link(n);
+      const on = n.menu.some((m) => m.pages && m.pages.includes(here));
+      return `<div class="nav-drop${on ? " is-here" : ""}">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="nav-${n.label.toLowerCase()}">${n.label}</button>
+        <div class="nav-drop-menu" id="nav-${n.label.toLowerCase()}">${n.menu.map(link).join("")}</div>
+      </div>`;
     }).join("");
     this.innerHTML = `
       <a class="skip" href="#main">Skip to the main content</a>
@@ -66,8 +71,20 @@ class SiteHeader extends HTMLElement {
       btn.textContent = open ? "Close" : "Menu";
     };
     btn.addEventListener("click", () => set(!nav.classList.contains("open")));
+
+    // Partners dropdown: click to open on desktop; always open inside the phone menu.
+    const drops = [...this.querySelectorAll(".nav-drop")];
+    const shut = (except) => drops.forEach((d) => { if (d !== except) { d.classList.remove("open"); d.querySelector("button").setAttribute("aria-expanded", "false"); } });
+    drops.forEach((d) => d.querySelector("button").addEventListener("click", (e) => {
+      e.stopPropagation();
+      const open = !d.classList.contains("open");
+      shut(d);
+      d.classList.toggle("open", open);
+      e.currentTarget.setAttribute("aria-expanded", open ? "true" : "false");
+    }));
+    document.addEventListener("click", (e) => { if (!e.target.closest(".nav-drop")) shut(); });
     nav.addEventListener("click", (e) => { if (e.target.closest("a")) set(false); });
-    this.addEventListener("keydown", (e) => { if (e.key === "Escape") { set(false); btn.focus(); } });
+    this.addEventListener("keydown", (e) => { if (e.key === "Escape") { shut(); set(false); btn.focus(); } });
 
     // Tell sticky elements further down the page how tall the sticky header is.
     const measure = () => {

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a free trial week: Raunaq Club</title>
+<meta name="description" content="Book a free trial week at Raunaq Club, 25 to 31 December, or enrol on 15 December. We reply on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Lexend:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/layout.js"></script>
+</head>
+<body>
+
+<site-header></site-header>
+
+<main id="main">
+
+<section class="band band--marigold" id="join">
+  <div class="wrap split">
+    <div>
+      <h1>Book a free trial week</h1>
+      <p class="lede">Fill this in and we will prepare a WhatsApp message for you. We reply with your session time and a short health form.</p>
+      <p class="small">Nothing is sent until you press send in WhatsApp.</p>
+      <p class="small">Not sure of your level? Take the <a href="assessment.html">fitness check</a> first.</p>
+    </div>
+    <div>
+      <form class="join" id="join-form" novalidate>
+        <div>
+          <label for="j-name">Your name</label>
+          <input type="text" id="j-name" name="name" autocomplete="name" required>
+          <p class="field-error" data-error-for="j-name" hidden>Enter your name so we know who to reply to.</p>
+        </div>
+        <fieldset>
+          <legend>What would you like to do?</legend>
+          <div class="choice">
+            <label><input type="radio" name="want" value="I would like to join the free trial week (25 to 31 December) at Raunaq Club." checked> Join the free trial week</label>
+            <label><input type="radio" name="want" value="I would like to enrol at Raunaq Club on launch day, 15 December, on a six-month plan."> Enrol on 15 December</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Who is it for?</legend>
+          <div class="choice">
+            <label><input type="radio" name="who" value="Myself" checked> Myself</label>
+            <label><input type="radio" name="who" value="My parent"> My parent</label>
+            <label><input type="radio" name="who" value="Both of us (couple)"> A couple</label>
+          </div>
+        </fieldset>
+        <div>
+          <label for="j-society">Society and tower</label>
+          <input type="text" id="j-society" name="society" placeholder="Santur Aspira, Tower B" required>
+          <p class="field-error" data-error-for="j-society" hidden>Enter your society so we can tell you where and when.</p>
+        </div>
+        <div>
+          <label for="j-note">Anything we should know? (optional)</label>
+          <input type="text" id="j-note" name="note" placeholder="Knee replacement last year">
+        </div>
+        <div><button class="btn" type="submit">Prepare my WhatsApp message</button></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<site-footer></site-footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
