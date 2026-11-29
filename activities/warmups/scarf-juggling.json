@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema.json",
+  "name": "Scarf juggling",
+  "summary": "Learn to juggle with light scarves that float down slowly. Learning a new skill like this is good for the brain at any age.",
+  "focus": [
+    "coordination",
+    "mind",
+    "mobility"
+  ],
+  "sources": [
+    "juggling"
+  ],
+  "kit": [
+    "Two or three light chiffon scarves or dupattas per player"
+  ],
+  "levels": {
+    "active": {
+      "title": "Two, then three scarves",
+      "art": "relayStand",
+      "steps": [
+        "Throw one scarf up across your body and catch it with the other hand.",
+        "Then two scarves: throw the first, and as it peaks, throw the second.",
+        "Try three when two feels easy."
+      ],
+      "dose": "Five minutes, building up."
+    },
+    "steady": {
+      "title": "One, then two scarves at the chair",
+      "art": "relayStand",
+      "steps": [
+        "Stand in front of your chair.",
+        "Throw one scarf across and catch it with the other hand.",
+        "Try two scarves when one feels easy.",
+        "Let a dropped scarf lie; an assistant picks it up."
+      ],
+      "dose": "Five minutes, sitting whenever you like."
+    },
+    "gentle": {
+      "title": "Seated, one or two scarves",
+      "art": "relaySeat",
+      "steps": [
+        "Sit tall, away from the chair back.",
+        "Throw a scarf up and catch it with the same hand, then the other hand.",
+        "Try two scarves when one feels easy."
+      ],
+      "dose": "Five minutes."
+    }
+  },
+  "cues": [
+    "Throw high, catch low.",
+    "Claw down on the scarf, like picking a mango."
+  ],
+  "safety": "Nobody bends to the floor for a scarf. Assistants collect them."
+}

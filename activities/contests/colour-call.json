@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema.json",
+  "name": "Colour call",
+  "summary": "Step to the colour the leader calls: fast, safe stepping is what saves you from a trip.",
+  "focus": [
+    "balance",
+    "coordination",
+    "mind"
+  ],
+  "sources": [
+    "stepping",
+    "dualtask"
+  ],
+  "kit": [
+    "Four coloured paper plates taped to the floor around each player: red front, green left, blue right, yellow back",
+    "Chairs"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "The leader calls a colour, and every player steps to it and back. A wrong step is a miss. After each round of ten calls, each player adds their score to the team board.",
+    "fair": "Each team has a rival umpire watching four players."
+  },
+  "levels": {
+    "active": {
+      "title": "Four colours, standing",
+      "art": "sideStep",
+      "steps": [
+        "Stand in the middle of your four plates, chair behind you.",
+        "When a colour is called, step onto it with the nearest foot and come back to the middle.",
+        "For yellow, step back carefully with a look over your shoulder first.",
+        "Later rounds: the leader calls the colour and shows a different one. Follow the voice."
+      ],
+      "dose": "Four rounds of ten calls.",
+      "score": "One point a correct step, up to ten a round.",
+      "harder": "Two colours in a row, such as ‘red, then blue’."
+    },
+    "steady": {
+      "title": "Three colours, at the chair",
+      "art": "sideStepChair",
+      "steps": [
+        "Stand beside your chair, one hand on its back.",
+        "Use only red, green and blue. Yellow means ‘clap twice’.",
+        "Step onto the colour and come back to the middle.",
+        "Sit for a round whenever you like."
+      ],
+      "dose": "Four rounds of ten calls.",
+      "score": "One point a correct step or clap, up to ten a round.",
+      "harder": "Let go of the chair for the side steps."
+    },
+    "gentle": {
+      "title": "Seated colour taps",
+      "art": "seatedHeel",
+      "steps": [
+        "Sit tall with your plates within easy reach of your feet.",
+        "Tap the called colour with your nearest foot, then bring the foot back.",
+        "Yellow means ‘tap both heels’.",
+        "Keep your hands on your thighs or the chair."
+      ],
+      "dose": "Four rounds of ten calls.",
+      "score": "One point a correct tap, up to ten a round."
+    }
+  },
+  "cues": [
+    "Back to the middle every time.",
+    "Listen first, then step."
+  ],
+  "safety": "Plates are taped flat at every edge. Call slowly at first, with three seconds between calls."
+}

@@ -5,6 +5,11 @@
     "steadi": { "label": "CDC STEADI: the 30-second chair stand and the 4-stage balance test", "url": "https://www.cdc.gov/steadi/" },
     "cochrane": { "label": "Sherrington C et al. Exercise for preventing falls in older people living in the community. Cochrane Review, 2019", "url": "https://pubmed.ncbi.nlm.nih.gov/30703272/" },
     "who": { "label": "WHO guidelines on physical activity and sedentary behaviour, 2020: strength on 2 or more days and balance on 3 or more days a week for older adults", "url": "https://www.who.int/publications/i/item/9789240015128" },
-    "taichi": { "label": "Li F et al. Tai chi and fall reductions in older adults: a randomised controlled trial. J Gerontol A, 2005", "url": "https://doi.org/10.1093/gerona/60.2.187" }
+    "taichi": { "label": "Li F et al. Tai chi and fall reductions in older adults: a randomised controlled trial. J Gerontol A, 2005", "url": "https://doi.org/10.1093/gerona/60.2.187" },
+    "stepping": { "label": "Okubo Y, Schoene D, Lord SR. Step training improves reaction time, gait and balance and reduces falls in older people: a systematic review and meta-analysis. Br J Sports Med, 2017", "url": "https://pubmed.ncbi.nlm.nih.gov/26746905/" },
+    "squarestep": { "label": "Square Stepping Exercise and physical and cognitive function in adults aged 60 and over: a systematic review, 2024", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641620/" },
+    "dualtask": { "label": "Dual-task training, balance and falls in older adults: a systematic review. Int J Environ Res Public Health, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9778940/" },
+    "dance": { "label": "Hwang PW, Braun KL. The effectiveness of dance interventions to improve older adults’ health: a systematic literature review. Altern Ther Health Med, 2015", "url": "https://pubmed.ncbi.nlm.nih.gov/26393993/" },
+    "juggling": { "label": "Boyke J et al. Training-induced brain structure changes in the elderly (learning to juggle at age 60 and over). J Neurosci, 2008", "url": "https://pubmed.ncbi.nlm.nih.gov/18614670/" }
   }
 }

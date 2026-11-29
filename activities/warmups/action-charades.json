@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema.json",
+  "name": "Action charades",
+  "summary": "Act out a film title or an everyday task without words: big movements and big laughs.",
+  "focus": [
+    "mobility",
+    "mind",
+    "coordination"
+  ],
+  "sources": [],
+  "kit": [
+    "Slips with film titles and daily tasks such as kneading dough, flying a kite or hanging washing"
+  ],
+  "levels": {
+    "active": {
+      "title": "Standing, whole body",
+      "art": "danceStand",
+      "steps": [
+        "Pick a slip and act it out for your team, standing, with big arm and leg movements.",
+        "Your team has one minute to guess.",
+        "Everyone copies the action ten times once it is guessed."
+      ],
+      "dose": "One turn each, about ten minutes."
+    },
+    "steady": {
+      "title": "Standing at the chair",
+      "art": "danceStand",
+      "steps": [
+        "Act standing by your chair, using one or both arms.",
+        "Sit to act whenever you like.",
+        "Copy the action ten times once it is guessed."
+      ],
+      "dose": "One turn each, about ten minutes."
+    },
+    "gentle": {
+      "title": "Seated acting",
+      "art": "danceSeat",
+      "steps": [
+        "Act seated, using arms, shoulders, face and feet.",
+        "Copy the action ten times once it is guessed."
+      ],
+      "dose": "One turn each, about ten minutes."
+    }
+  },
+  "cues": [
+    "Make it big: reach high, reach wide.",
+    "No words, but you may hum the song."
+  ],
+  "safety": "No crouching or kneeling in an act. Mime it from standing or seated."
+}

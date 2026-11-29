@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "name": "Cup-stack relay",
+  "summary": "Build and unbuild a cup pyramid against the clock: quick hands, sharp eyes and standing balance.",
+  "focus": [
+    "coordination",
+    "mind",
+    "balance"
+  ],
+  "sources": [],
+  "kit": [
+    "Six plastic cups per player station",
+    "A table for each team",
+    "A stopwatch"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "A relay at the team’s table. Each player stacks six cups into a pyramid of three, two and one, then takes it down into a single stack, and the next player goes. The fastest team over three rounds wins.",
+    "fair": "A rival umpire checks every pyramid stands before it is taken down."
+  },
+  "levels": {
+    "active": {
+      "title": "Standing, both hands, six cups",
+      "art": "relayStand",
+      "steps": [
+        "Stand at the table, feet hip-width apart.",
+        "Build a pyramid of three, two, one using both hands.",
+        "Take it down into one stack.",
+        "Step aside for the next player."
+      ],
+      "dose": "Three rounds.",
+      "harder": "Ten cups: four, three, two, one.",
+      "score": "Your turn counts when the pyramid stands. Each level’s task takes about the same time."
+    },
+    "steady": {
+      "title": "Standing, three cups",
+      "art": "relayStand",
+      "steps": [
+        "Stand at the table with your hip touching its edge.",
+        "Build a pyramid of two and one.",
+        "Take it down into one stack.",
+        "Do it twice, to match the time of a six-cup build."
+      ],
+      "dose": "Three rounds.",
+      "score": "Two three-cup pyramids match one six-cup pyramid."
+    },
+    "gentle": {
+      "title": "Seated, three cups",
+      "art": "relaySeat",
+      "steps": [
+        "Sit at the table, close in.",
+        "Build a pyramid of two and one.",
+        "Take it down into one stack.",
+        "Do it twice."
+      ],
+      "dose": "Three rounds.",
+      "score": "Two three-cup pyramids match one six-cup pyramid."
+    }
+  },
+  "cues": [
+    "Smooth is fast.",
+    "Eyes on the cups, feet still."
+  ],
+  "safety": "Cups that fall to the floor stay there until an assistant picks them up."
+}

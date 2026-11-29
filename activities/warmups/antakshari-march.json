@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema.json",
+  "name": "Antakshari march",
+  "summary": "March to a song, then sing the next one from its last letter: a warm-up for the legs and the memory.",
+  "focus": [
+    "stamina",
+    "mind"
+  ],
+  "sources": [
+    "dualtask"
+  ],
+  "kit": [
+    "A clear floor and a chair for each player"
+  ],
+  "levels": {
+    "active": {
+      "title": "Marching and singing",
+      "art": "marchStand",
+      "steps": [
+        "March on the spot while the group sings a song together.",
+        "When the leader claps, the song stops. The next team must start a song with its last letter.",
+        "Keep marching while you think."
+      ],
+      "dose": "Eight to ten songs, about ten minutes."
+    },
+    "steady": {
+      "title": "Marching at the chair",
+      "art": "marchStand",
+      "steps": [
+        "Stand behind your chair, one hand on it.",
+        "March to a comfortable height while singing.",
+        "Sit and keep marching whenever you like."
+      ],
+      "dose": "Eight to ten songs, about ten minutes."
+    },
+    "gentle": {
+      "title": "Seated march and sing",
+      "art": "seatedMarch",
+      "steps": [
+        "Sit tall, away from the chair back.",
+        "Lift knees in turn and swing your arms while you sing.",
+        "Clap on every line ending."
+      ],
+      "dose": "Eight to ten songs, about ten minutes."
+    }
+  },
+  "cues": [
+    "If you feel short of breath, slow down or sit and rest. You can keep singing from your chair.",
+    "Help each other with the words."
+  ],
+  "safety": "Breathing should stay easy enough to sing."
+}

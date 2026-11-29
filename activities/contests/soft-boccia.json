@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema.json",
+  "name": "Soft boccia",
+  "summary": "A target-ball game played the world over by seated and standing players alike: aim, a steady trunk and calm nerves.",
+  "focus": [
+    "coordination",
+    "balance",
+    "mind"
+  ],
+  "sources": [],
+  "kit": [
+    "Six soft fabric balls per team, in two colours",
+    "One white target ball (the jack)",
+    "Masking tape for the throwing lines"
+  ],
+  "contest": {
+    "teams": 2,
+    "play": "Each end, the jack is rolled out first. Teams take turns to roll or throw their balls. The team with the ball nearest the jack scores a point for every ball nearer than the other team’s best. First to seven points wins.",
+    "fair": "One umpire from each team measures with a tape when it is close. Both must agree."
+  },
+  "levels": {
+    "active": {
+      "title": "Standing roll",
+      "art": "tossStand",
+      "steps": [
+        "Stand behind the line, one foot a small step ahead.",
+        "Swing the ball underarm and let it go low, so it rolls.",
+        "Bend at the knees, not the back.",
+        "Stay behind the line until the ball stops."
+      ],
+      "dose": "Six ends, one or two balls each an end.",
+      "harder": "Throw from the back line, two metres further.",
+      "score": "Each ball counts the same, whatever the level. Lines are set so every level has the same chance."
+    },
+    "steady": {
+      "title": "Standing roll beside a chair",
+      "art": "tossStand",
+      "steps": [
+        "Stand behind the line with a chair at your side to touch.",
+        "Roll the ball underarm without leaning past your front foot.",
+        "Use either hand.",
+        "Sit between turns."
+      ],
+      "dose": "Six ends, one or two balls each an end.",
+      "harder": "Roll without touching the chair.",
+      "score": "Your line is one metre closer than Active, so each ball counts the same."
+    },
+    "gentle": {
+      "title": "Seated roll",
+      "art": "tossSeat",
+      "steps": [
+        "Sit at the front of your chair at the line, feet flat and apart.",
+        "Swing the ball beside the chair and let it go forward.",
+        "Sit back tall after each ball.",
+        "An assistant hands you each ball."
+      ],
+      "dose": "Six ends, one or two balls each an end.",
+      "score": "Your line is one and a half metres closer than Active, so each ball counts the same."
+    }
+  },
+  "cues": [
+    "Look at the jack, not your hand.",
+    "Soft and low beats hard and high."
+  ],
+  "safety": "Assistants fetch every ball. Nobody walks onto the court until the umpires call the end."
+}
