@@ -22,10 +22,10 @@ No build step and no backend. Open `index.html`, or serve the folder:
 
 Pages on a private repository needs a paid GitHub plan. On the free plan, make the repository public.
 
-### Custom domain (raunaq.infroid.in or raunaq.infroid.com)
+### Custom domain (raunaq-club.infroid.in)
 
-1. At the DNS provider for the chosen domain, add a record: type `CNAME`, name `raunaq`, value `infroid.github.io`.
-2. In **Settings > Pages > Custom domain**, enter `raunaq.infroid.in` (or `.com`) and save. GitHub adds a `CNAME` file to the repository.
+1. At the DNS provider for the chosen domain, add a record: type `CNAME`, name `raunaq-club`, value `infroid.github.io`.
+2. In **Settings > Pages > Custom domain**, enter `raunaq-club.infroid.in` and save. The `CNAME` file in the repository already holds this domain.
 3. When the DNS check passes, tick **Enforce HTTPS**.
 
 `.nojekyll` is included so GitHub serves the files as they are. `404.html` handles mistyped links.
