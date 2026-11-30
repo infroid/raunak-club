@@ -4,8 +4,8 @@
 //   node marketing/pamphlet-a5/build.js
 //
 // Writes, next to this file:
-//   raunaq-club-pamphlet-A5-print.pdf   2 pages, 154 x 216 mm: A5 plus 3 mm bleed on every side (for the press)
-//   raunaq-club-pamphlet-A5.pdf         2 pages, 148 x 210 mm: trimmed A5 (office printer, WhatsApp, email)
+//   raunak-club-pamphlet-A5-print.pdf   2 pages, 154 x 216 mm: A5 plus 3 mm bleed on every side (for the press)
+//   raunak-club-pamphlet-A5.pdf         2 pages, 148 x 210 mm: trimmed A5 (office printer, WhatsApp, email)
 //   preview-front.png, preview-back.png trimmed sides at 150 dpi, for a quick look
 const path = require("path");
 const { chromium } = require("playwright");
@@ -31,8 +31,8 @@ const src = "file://" + path.join(here, "pamphlet-a5.html");
     console.log("wrote", file);
   }
 
-  await pdf("", "raunaq-club-pamphlet-A5-print.pdf", "154mm", "216mm");
-  await pdf("?trim", "raunaq-club-pamphlet-A5.pdf", "148mm", "210mm");
+  await pdf("", "raunak-club-pamphlet-A5-print.pdf", "154mm", "216mm");
+  await pdf("?trim", "raunak-club-pamphlet-A5.pdf", "148mm", "210mm");
 
   // 150 dpi preview: CSS px are 96 per inch.
   const page = await open("?trim", 150 / 96);

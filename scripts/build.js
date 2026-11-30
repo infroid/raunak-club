@@ -1,4 +1,4 @@
-/* Raunaq Club — checks the activities and the plan, then writes the files the site reads.
+/* Raunak Club — checks the activities and the plan, then writes the files the site reads.
 
      node scripts/build.js          check, then write assets/activities.js and one .ics per batch
      node scripts/build.js --check  check only; fail if a written file is out of date (for CI)
@@ -165,8 +165,8 @@ const levelNames = Object.fromEntries(levelsFile.levels.map((l) => [l.id, l.name
 
 PLAN.batches.forEach((batch) => {
   const lines = [
-    "BEGIN:VCALENDAR", "VERSION:2.0", `PRODID:-//Raunaq Club//${batch.name}//EN`, "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
-    `X-WR-CALNAME:Raunaq Club, ${batch.name}`, "X-WR-TIMEZONE:Asia/Kolkata",
+    "BEGIN:VCALENDAR", "VERSION:2.0", `PRODID:-//Raunak Club//${batch.name}//EN`, "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+    `X-WR-CALNAME:Raunak Club, ${batch.name}`, "X-WR-TIMEZONE:Asia/Kolkata",
     "BEGIN:VTIMEZONE", "TZID:Asia/Kolkata", "BEGIN:STANDARD", "DTSTART:19700101T000000",
     "TZOFFSETFROM:+0530", "TZOFFSETTO:+0530", "TZNAME:IST", "END:STANDARD", "END:VTIMEZONE",
   ];
@@ -196,14 +196,14 @@ PLAN.batches.forEach((batch) => {
       "DTSTAMP:20261129T000000Z",
       `DTSTART;TZID=Asia/Kolkata:${date}T${hhmm(batch.start, 0)}00`,
       `DTEND;TZID=Asia/Kolkata:${date}T${hhmm(batch.start, PLAN.minutes)}00`,
-      `SUMMARY:${icsEsc(`Raunaq Club: ${g.name}${day.label ? ` (${day.label})` : ""}`)}`,
+      `SUMMARY:${icsEsc(`Raunak Club: ${g.name}${day.label ? ` (${day.label})` : ""}`)}`,
       `LOCATION:${icsEsc("Society clubhouse")}`,
       `DESCRIPTION:${icsEsc(text)}`,
       "END:VEVENT",
     );
   });
   lines.push("END:VCALENDAR");
-  outputs[`raunaq-club-${batch.id}-batch.ics`] = lines.map(fold).join("\r\n") + "\r\n";
+  outputs[`raunak-club-${batch.id}-batch.ics`] = lines.map(fold).join("\r\n") + "\r\n";
 });
 
 const counts = Object.keys(tags.types).map((t) => `${Object.values(activities).filter((a) => a.type === t).length} ${tags.types[t].plural.toLowerCase()}`).join(", ");

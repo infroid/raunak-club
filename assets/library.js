@@ -1,4 +1,4 @@
-/* Raunaq Club — the activity library page. Needs activities.js, figures.js and activity-view.js. */
+/* Raunak Club — the activity library page. Needs activities.js, figures.js and activity-view.js. */
 (() => {
   const $ = (s) => document.querySelector(s);
   const esc = AV.esc;
@@ -95,11 +95,11 @@
     const a = ACT[id];
     document.body.classList.toggle("lib-detail", !!a);
     if (a) {
-      document.title = `${a.name}: three levels at Raunaq Club`;
+      document.title = `${a.name}: three levels at Raunak Club`;
       renderDetail(a);
       $("#library-top").scrollIntoView();
     } else {
-      document.title = "Activities at three levels: Raunaq Club";
+      document.title = "Activities at three levels: Raunak Club";
       renderGrid();
       if (id === "all") $("#library-top").scrollIntoView();
     }

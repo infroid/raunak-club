@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "Raunaq Club activity",
+  "title": "Raunak Club activity",
   "description": "One activity, with a version for each fitness level. The file name is the activity's id. scripts/build.js checks every file against these rules.",
   "type": "object",
   "required": ["name", "summary", "focus", "kit", "levels", "cues", "safety"],

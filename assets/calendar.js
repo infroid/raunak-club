@@ -1,4 +1,4 @@
-/* Raunaq Club — the daily plan page. Needs plan.js, activities.js, figures.js and activity-view.js. */
+/* Raunak Club — the daily plan page. Needs plan.js, activities.js, figures.js and activity-view.js. */
 (() => {
   const WD = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
   const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -137,7 +137,7 @@
     const hhmm = (offset) => clock(offset).replace(":", "").padStart(4, "0");
     const q = new URLSearchParams({
       action: "TEMPLATE",
-      text: `Raunaq Club, ${batch.name}`,
+      text: `Raunak Club, ${batch.name}`,
       dates: `20270101T${hhmm(0)}00/20270101T${hhmm(PLAN.minutes)}00`,
       ctz: "Asia/Kolkata",
       recur: "RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270130T183000Z",
@@ -145,7 +145,7 @@
       location: "Society clubhouse",
     });
     $("#gcal").href = `https://calendar.google.com/calendar/render?${q}`;
-    $("#ics").href = `raunaq-club-${batch.id}-batch.ics`;
+    $("#ics").href = `raunak-club-${batch.id}-batch.ics`;
   }
 
   function setBatch(id) {

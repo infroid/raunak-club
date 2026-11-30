@@ -1,4 +1,4 @@
-/* Raunaq Club — exercise pictograms, drawn as SVG stick figures.
+/* Raunak Club — exercise pictograms, drawn as SVG stick figures.
    figure("oneLeg") returns an <svg> string. Canvas is 200 x 132, floor at y = 121. */
 
 const FIG = (() => {

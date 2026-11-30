@@ -4,8 +4,8 @@ Two-sided A4 pamphlet for circulating in Santur Aspira before enrolment opens on
 
 | File | Use |
 | --- | --- |
-| `raunaq-club-pamphlet-A4-print.pdf` | **Send this to the printer.** 2 pages, 216 x 303 mm = A4 + 3 mm bleed on every side. Print double-sided, trim to A4. |
-| `raunaq-club-pamphlet-A4.pdf` | Trimmed A4 (210 x 297 mm). For an office printer, WhatsApp or email. |
+| `raunak-club-pamphlet-A4-print.pdf` | **Send this to the printer.** 2 pages, 216 x 303 mm = A4 + 3 mm bleed on every side. Print double-sided, trim to A4. |
+| `raunak-club-pamphlet-A4.pdf` | Trimmed A4 (210 x 297 mm). For an office printer, WhatsApp or email. |
 | `preview-front.png`, `preview-back.png` | Quick look at each side, 150 dpi. |
 | `pamphlet.html` | The source. Edit text here, then rebuild. |
 | (front, inline) | The morning dial from the website: the six parts of the 90-minute session, drawn as vector in `pamphlet.html`. |
@@ -21,7 +21,7 @@ Two-sided A4 pamphlet for circulating in Santur Aspira before enrolment opens on
 
 ## What it links to
 
-- WhatsApp QR: opens a chat with 98184 40694 (the number in `assets/site.js`) with "Namaste! I want to join the Raunaq Club free trial week." filled in.
+- WhatsApp QR: opens a chat with 98184 40694 (the number in `assets/site.js`) with "Namaste! I want to join the Raunak Club free trial week." filled in.
 - Website QR (back): `https://raunaq-club.infroid.in`, error correction level Q.
 
 If the number or domain changes, regenerate the QR codes (Python, `pip install segno`):
