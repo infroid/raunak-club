@@ -112,7 +112,7 @@ class SiteFooter extends HTMLElement {
         <div class="wrap">
           <div>
             ${BRAND}
-            <p>A daily morning club for people over 50 years. The founding batch starts at Santur Aspira, Palam Vihar, Gurugram.</p>
+            <p>A daily morning club for people aged 50 and above. The founding batch starts at Santur Aspira, Palam Vihar, Gurugram.</p>
             <p class="small">Raunaq Club is a wellness activity, not medical treatment. Please follow your own doctor&rsquo;s advice.</p>
             <p class="small">Site by <a href="https://infroid.in">Infroid</a></p>
           </div>
