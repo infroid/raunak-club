@@ -154,7 +154,12 @@
   .foot b { font-weight: 600; white-space: nowrap; color: var(--marigold); }
   .foot { display: flex; justify-content: space-between; gap: 4mm; margin-top: 3mm; padding-top: 2.2mm; border-top: 0.25mm solid rgba(246,248,244,.35); font-size: 8pt; }
 </style>
-<script>if (location.search.includes("trim")) document.documentElement.classList.add("trim");</script>
+<script>
+  if (location.search.includes("trim")) {
+    document.documentElement.classList.add("trim");
+    document.write("<style>@page { size: 148mm 210mm; margin: 0; }</style>");
+  }
+</script>
 </head>
 <body>
 
