@@ -46,7 +46,6 @@ const COST_LINES = [
   { k: "cover", label: "Cover for staff leave", yours: 0, low: 0, likely: 800, high: 1500, perBatch: true,
     basis: "Not in the draft. About two substitute days a month." },
 ];
-const TEA = { yours: 2080, low: 3900, likely: 6500, high: 9100 }; // for 10 members, if bundled
 
 /* ---- One economic model, used by every calculator and table ---- */
 function batchModel({ members, fee, batches = 1, leader = "hire", scenario = "likely", royalty = 0, collection = SITE.collectionRate }) {
@@ -75,10 +74,10 @@ function breakEven(opts) {
 
 /* ---- The morning dial ---- */
 const MORNING = [
-  { t: "0:00", min: 10, name: "Namaste and the team draw", body: "A two-minute prayer or thought for the day. Then everyone draws a ribbon from the bag, and today’s teams pick a captain and an umpire." },
-  { t: "0:10", min: 15, name: "A game to warm up", body: "Balloon keep-up, a march to old Hindi songs, or pass-the-parcel. Your joints loosen while you are busy laughing." },
-  { t: "0:25", min: 20, name: "Today’s contest", body: "Team against team: the chair-rise count, the tightrope walk, the slow-motion contest. A rival team keeps the score, and control counts for more than speed. This part builds the strength you need for stairs." },
-  { t: "0:45", min: 15, name: "Chai and gupshup", body: "Scores go up on the board. Water, tea or coffee, and time to talk. This is where many friendships begin." },
+  { t: "0:00", min: 10, name: "Namaste and team draw", body: "A two-minute prayer or thought for the day. Then everyone draws a ribbon from the bag, and today’s teams pick a captain and an umpire." },
+  { t: "0:10", min: 15, name: "Warm-up game", body: "Balloon keep-up, a march to old Hindi songs, or pass-the-parcel. Your joints loosen while you are busy laughing." },
+  { t: "0:25", min: 20, name: "Team contest", body: "Team against team: the chair-rise count, the tightrope walk, the slow-motion contest. A rival team keeps the score, and control counts for more than speed. This part builds the strength you need for stairs." },
+  { t: "0:45", min: 15, name: "Gupshup and rest", body: "Scores go up on the board. A water break and time to talk. This is where many friendships begin." },
   { t: "1:00", min: 15, name: "Breathe and stretch", body: "Anulom vilom, humming-bee breath, laughter yoga and slow seated stretches to end the session gently." },
   { t: "1:15", min: 15, name: "Gyan of the day", body: "Ten minutes on your health or your phone: BP basics, spotting scam calls, UPI safety. Then antakshari, tambola or a quiz, and a fair-play star for a rival." },
 ];
@@ -269,8 +268,7 @@ function fillCostTable(table) {
   add("Contingency, 5%", cushion, "", "Not in the draft.");
   add("Total each month", {
     yours: totals.yours, low: totals.low * 1.05, likely: totals.likely * 1.05, high: totals.high * 1.05,
-  }, "total", "Tea and snacks excluded: sold separately.");
-  add("If tea and snacks are bundled in, add", TEA, "", "Draft: ₹80 a session for ten people, about ₹8 a head. Tea and a snack realistically cost ₹15–35 a head.");
+  }, "total", "");
 }
 
 function fillSensitivity(table) {

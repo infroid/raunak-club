@@ -237,13 +237,13 @@ const LIBRARY = {
   "contests": {
    "name": "Contest",
    "plural": "Contests",
-   "slot": "Today’s contest",
+   "slot": "Team contest",
    "minutes": 20
   },
   "warmups": {
    "name": "Warm-up",
    "plural": "Warm-ups",
-   "slot": "Warm-up",
+   "slot": "Warm-up game",
    "minutes": 15
   },
   "cooldowns": {
