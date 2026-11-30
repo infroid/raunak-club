@@ -34,7 +34,7 @@ const FOOTER = [
   { title: "For partners", links: NAV.find((n) => n.menu).menu },
 ];
 
-const BRAND = `<a class="brand" href="index.html">Raunak Club <span class="deva" lang="hi">रौनक</span></a>`;
+const BRAND = `<a class="brand" href="index.html">Raunak Club <span class="deva" lang="hi">रौनक़</span></a>`;
 
 function currentPage() {
   const file = location.pathname.split("/").pop();
