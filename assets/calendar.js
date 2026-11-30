@@ -83,14 +83,14 @@
       <div class="day-level"><p>Showing every part of the morning for</p>${AV.levelSwitch("Show the morning for")}</div>
 
       <ol class="slots">
-        ${slot(0, "Namaste and the team draw", `${esc(day.open)}. Then everyone draws a ribbon from the bag, level by level: today’s ${teams}. Each team picks a captain and an umpire.`)}
+        ${slot(0, "Namaste and team draw", `${esc(day.open)}. Then everyone draws a ribbon from the bag, level by level: today’s ${teams}. Each team picks a captain and an umpire.`)}
         <li class="slot"><span class="slot-time">${clock(PLAN.slots[1])}</span><div>${AV.brief(ACT[day.warm])}</div></li>
       </ol>
 
       ${AV.detail(g, { time: `${clock(PLAN.slots[2])} to ${clock(PLAN.slots[3])}, today’s contest`, link: true, compact: true })}
 
       <ol class="slots">
-        ${slot(3, "Chai and gupshup", "Scores go up on the board. Water for everyone; tea or coffee if you have a tea pack.")}
+        ${slot(3, "Gupshup and rest", "Scores go up on the board. A water break and time to talk.")}
         <li class="slot"><span class="slot-time">${clock(PLAN.slots[4])}</span><div>${AV.brief(ACT[day.cool])}</div></li>
         ${slot(5, "Gyan of the day", `${esc(day.gyan)}. Then: ${esc(day.brain.charAt(0).toLowerCase() + day.brain.slice(1))}. Each umpire awards one fair-play star to a rival.`)}
       </ol>
