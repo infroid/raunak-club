@@ -1,4 +1,4 @@
-/* Raunaq Club — shared behaviour. No dependencies. */
+/* Raunak Club — shared behaviour. No dependencies. */
 
 /* ---- Settings: change these in one place ---- */
 const SITE = {
@@ -354,7 +354,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const partner = document.getElementById("partner-form");
   if (partner) wireWhatsAppForm(partner, (d) =>
-    `Hello. I would like to run a Raunaq Club.\n` +
+    `Hello. I would like to run a Raunak Club.\n` +
     `Name: ${d.get("name")}\n` +
     `City and society: ${d.get("place")}\n` +
     `Background: ${d.get("background")}\n` +

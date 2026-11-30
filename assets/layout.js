@@ -1,4 +1,4 @@
-/* Raunaq Club — the shared header and footer.
+/* Raunak Club — the shared header and footer.
    Every page uses <site-header></site-header> and <site-footer></site-footer>.
    Edit the navigation here once and it changes everywhere.
    Load this file in <head> (not deferred) so the header is in place before first paint. */
@@ -18,7 +18,7 @@ const NAV = [
 ];
 const CTA = { href: "join.html", label: "Book a free trial", pages: ["join.html"] };
 // The latest approved A4 pamphlet (source and print files in marketing/pamphlet/).
-const PAMPHLET = { href: "marketing/pamphlet/raunaq-club-pamphlet-A4.pdf", label: "Download our pamphlet (PDF)", download: "raunaq-club-pamphlet.pdf" };
+const PAMPHLET = { href: "marketing/pamphlet/raunak-club-pamphlet-A4.pdf", label: "Download our pamphlet (PDF)", download: "raunak-club-pamphlet.pdf" };
 
 const FOOTER = [
   { title: "The club", links: [
@@ -34,7 +34,7 @@ const FOOTER = [
   { title: "For partners", links: NAV.find((n) => n.menu).menu },
 ];
 
-const BRAND = `<a class="brand" href="index.html">Raunaq Club <span class="deva" lang="hi">रौनक़</span></a>`;
+const BRAND = `<a class="brand" href="index.html">Raunak Club <span class="deva" lang="hi">रौनक़</span></a>`;
 
 function currentPage() {
   const file = location.pathname.split("/").pop();
@@ -113,7 +113,7 @@ class SiteFooter extends HTMLElement {
           <div>
             ${BRAND}
             <p>A daily morning club for people aged 50 and above. The founding batch starts at Santur Aspira, Palam Vihar, Gurugram.</p>
-            <p class="small">Raunaq Club is a wellness activity, not medical treatment. Please follow your own doctor&rsquo;s advice.</p>
+            <p class="small">Raunak Club is a wellness activity, not medical treatment. Please follow your own doctor&rsquo;s advice.</p>
             <p class="small">Site by <a href="https://infroid.in">Infroid</a></p>
           </div>
           ${cols}

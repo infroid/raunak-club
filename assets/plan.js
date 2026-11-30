@@ -1,4 +1,4 @@
-/* Raunaq Club — the daily plan: free trial week (25 to 31 December 2026) and January 2027.
+/* Raunak Club — the daily plan: free trial week (25 to 31 December 2026) and January 2027.
 
    This file holds the calendar only: batches, weeks and which activity runs on which day.
    The activities themselves live one per file in activities/ (contests, warm-ups, cool-downs),

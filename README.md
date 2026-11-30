@@ -1,6 +1,6 @@
-# Raunaq Club website
+# Raunak Club website
 
-Static site for Raunaq Club, a daily morning activity club for people over 50, run inside housing societies. Pilot: Santur Aspira, Palam Vihar, Gurugram.
+Static site for Raunak Club, a daily morning activity club for people over 50, run inside housing societies. Pilot: Santur Aspira, Palam Vihar, Gurugram.
 
 | Page | Audience |
 | --- | --- |
@@ -79,7 +79,7 @@ Every cost, the list price, the batch size, the royalty rate and the collection 
 
 ## Before going live
 
-1. "Raunaq Club" is a working name. Check trademark and domain availability.
+1. "Raunak Club" is a working name. Check trademark and domain availability.
 2. Batch start times in `assets/plan.js` (8:30 and 10:30) are provisional.
 3. Franchise terms and the royalty rate are proposals.
 4. The site promises a physiotherapist who confirms each member's level, and a leader with two helpers. Have them in place before the trial week. By decision, the site makes no claims about medical staff, CPR or first-aid certification, or nearby hospitals.

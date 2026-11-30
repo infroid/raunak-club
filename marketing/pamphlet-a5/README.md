@@ -4,8 +4,8 @@ A two-sided A5 handout with a lighter front than the A4 pamphlet (`../pamphlet/`
 
 | File | Use |
 | --- | --- |
-| `raunaq-club-pamphlet-A5-print.pdf` | **Send this to the printer.** 2 pages, 154 x 216 mm (A5 plus 3 mm bleed on every side). Print double-sided, then trim to A5. |
-| `raunaq-club-pamphlet-A5.pdf` | Trimmed A5 (148 x 210 mm), for an office printer, WhatsApp or email. |
+| `raunak-club-pamphlet-A5-print.pdf` | **Send this to the printer.** 2 pages, 154 x 216 mm (A5 plus 3 mm bleed on every side). Print double-sided, then trim to A5. |
+| `raunak-club-pamphlet-A5.pdf` | Trimmed A5 (148 x 210 mm), for an office printer, WhatsApp or email. |
 | `preview-front.png`, `preview-back.png` | Quick look at each side, at 150 dpi. |
 | `pamphlet-a5.html` | The source. Edit text here, then rebuild. |
 | `hero-photo.jpg` | Front photo (AI-generated image supplied by Aman), cropped to the hero strip at about 420 dpi, with the generator watermark cropped out. |

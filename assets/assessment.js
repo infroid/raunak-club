@@ -1,4 +1,4 @@
-/* Raunaq Club — the fitness check. Questions, points and thresholds come from activities/assessment.json
+/* Raunak Club — the fitness check. Questions, points and thresholds come from activities/assessment.json
    (built into activities.js as LIBRARY.assessment). Nothing is sent anywhere unless the visitor chooses WhatsApp. */
 (() => {
   const A = LIBRARY.assessment;
@@ -93,7 +93,7 @@
       const name = $("#a-name").value.trim();
       const summary = A.tests.questions.map((q) => `${q.q.split(":")[0]}: ${q.options[ans[q.id]].label}`).join("\n");
       const flagged = A.screening.questions.filter((q) => ans[q.id] === "yes").map((q) => `- ${q.q}`).join("\n");
-      const text = [`Raunaq Club fitness check${name ? ` for ${name}` : ""}`,
+      const text = [`Raunak Club fitness check${name ? ` for ${name}` : ""}`,
         `Suggested: ${isLevel ? l.name : "Not yet"}${isLevel ? ` (score ${r.total}/${r.max})` : ""}`,
         "", summary, flagged ? `\nAnswered yes to:\n${flagged}` : ""].join("\n");
       $("#a-wa").href = `https://wa.me/${SITE.whatsappNumber}?text=${encodeURIComponent(text)}`;

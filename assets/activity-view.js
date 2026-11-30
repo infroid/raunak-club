@@ -1,4 +1,4 @@
-/* Raunaq Club — how an activity is drawn on the page. Shared by the activity library and the daily plan.
+/* Raunak Club — how an activity is drawn on the page. Shared by the activity library and the daily plan.
    Needs activities.js (LIBRARY) and figures.js (FIG). */
 const AV = (() => {
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
