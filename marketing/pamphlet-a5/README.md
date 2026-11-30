@@ -19,7 +19,7 @@ To use a photo instead of the illustration, save a 300 dpi photo next to `pamphl
 
 ## Print notes
 
-- Text sits at least 8 mm inside the trim edge. The smallest text is 7.5 pt; body text is 8.5 to 10.5 pt.
+- Text sits at least 8 mm inside the trim edge at the sides, and at least 5 mm at the top and bottom. The smallest text is 7.5 pt; body text is 8.5 to 10.5 pt.
 - The PDF is RGB. Ask the printer to convert it to CMYK and send a proof.
 - Suggested paper: 130 to 170 gsm matt art paper.
 
