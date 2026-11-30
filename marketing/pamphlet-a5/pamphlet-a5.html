@@ -110,13 +110,23 @@
   .day:nth-child(6) { background: var(--marigold); }
 
   .b-main { flex: 1; padding-top: 4mm; display: flex; flex-direction: column; gap: 3.6mm; }
-  .levels { display: grid; grid-template-columns: repeat(3, 1fr); border: 0.45mm solid var(--ink); border-radius: 3mm; overflow: hidden; background: var(--white); }
-  .levels > div { padding: 2.2mm 2.6mm; border-left: 0.45mm solid var(--ink); }
-  .levels > div:first-child { border-left: 0; }
-  .levels b { font: 800 10.5pt/1 var(--display); display: flex; align-items: center; gap: 1.4mm; }
-  .levels b i { width: 2.6mm; height: 2.6mm; border-radius: 50%; display: inline-block; }
-  .levels p { font-size: 8.5pt; line-height: 1.28; margin-top: 0.9mm; }
-  .lvl-note { font-size: 8.5pt; margin-top: 1.4mm; }
+  /* The 90-minute morning, as the website's dial */
+  .agenda h2 { margin-top: 0; }
+  .agenda-grid { display: grid; grid-template-columns: 36mm 1fr; gap: 5mm; align-items: center; margin-top: 2.6mm; }
+  .agenda svg { display: block; width: 36mm; height: 36mm; }
+  .agenda .seg { fill: var(--ink); }
+  .agenda .seg.on { fill: var(--marigold); }
+  .agenda .sl { font: 700 24px var(--display); fill: var(--marigold); }
+  .agenda .sl.on { fill: var(--ink); }
+  .agenda .ct { font: 800 96px var(--display); fill: var(--ink); letter-spacing: -3px; }
+  .agenda .cs { font: 600 24px var(--body); fill: var(--ink); }
+  .parts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: auto auto; justify-content: space-between; gap: 2.8mm 3mm; }
+  .parts span { white-space: nowrap; }
+  .parts li { display: grid; grid-template-columns: 10mm 1fr; gap: 2mm; align-items: center; font-size: 9pt; line-height: 1.2; }
+  .parts b { font: 800 8.5pt/1 var(--display); background: var(--ink); color: var(--marigold); border-radius: 99px; padding: 1mm 0; text-align: center; }
+  .parts li.on b { background: var(--marigold); color: var(--ink); }
+  .parts strong { font-weight: 600; }
+  .lvl-note { font-size: 8.5pt; margin-top: 2.4mm; }
 
   .pair { display: grid; grid-template-columns: 1fr 66mm; gap: 4.5mm; align-items: start; }
   .steps { list-style: none; margin: 2.4mm 0 0; padding: 0; counter-reset: s; }
@@ -223,23 +233,48 @@
     <div class="kicker">Games, not workouts</div>
     <h2>A different team game every day</h2>
     <div class="week">
-      <div class="day"><div class="dn">Monday</div><h3>Tip-toe wave</h3><p>Pass a wave of heel raises down the line.</p></div>
-      <div class="day"><div class="dn">Tuesday</div><h3>Tightrope walk</h3><p>Walk heel to toe, balancing a bean bag.</p></div>
-      <div class="day"><div class="dn">Wednesday</div><h3>Bottle beat</h3><p>Lift water bottles in time with music.</p></div>
-      <div class="day"><div class="dn">Thursday</div><h3>Slow-motion contest</h3><p>The last to sit down wins the point.</p></div>
-      <div class="day"><div class="dn">Friday</div><h3>Station race</h3><p>Teams rotate through four stations.</p></div>
-      <div class="day"><div class="dn">Saturday</div><h3>Balloon volleyball</h3><p>First to 11 wins, then tambola.</p></div>
+      <div class="day"><div class="dn">Monday</div><h3>Tip-toe wave</h3></div>
+      <div class="day"><div class="dn">Tuesday</div><h3>Tightrope walk</h3></div>
+      <div class="day"><div class="dn">Wednesday</div><h3>Bottle beat</h3></div>
+      <div class="day"><div class="dn">Thursday</div><h3>Slow-motion contest</h3></div>
+      <div class="day"><div class="dn">Friday</div><h3>Station race</h3></div>
+      <div class="day"><div class="dn">Saturday</div><h3>Balloon volleyball</h3></div>
     </div>
   </section>
 
   <div class="b-main in">
     <section>
-      <div class="levels" aria-label="Three fitness levels">
-        <div><b><i style="background:var(--rani)"></i>Active</b><p>Walks briskly and climbs stairs easily.</p></div>
-        <div><b><i style="background:var(--marigold)"></i>Steady</b><p>Walks well, sometimes uses a railing.</p></div>
-        <div><b><i style="background:var(--peacock)"></i>Gentle</b><p>Prefers a slower pace, often seated.</p></div>
+      <div class="agenda">
+        <h2>Your 90 minutes, step by step</h2>
+        <div class="agenda-grid">
+          <svg viewBox="0 0 400 400" role="img" aria-label="Dial showing the six parts of the 90-minute morning">
+<path class="seg" d="M203.65 10.04A190 190 0 0 1 319.31 52.13L270.33 112.84A112 112 0 0 0 202.15 88.02Z"/>
+<text class="sl" x="251.65" y="66.11" text-anchor="middle">0:00</text>
+<path class="seg" d="M324.90 56.82A190 190 0 0 1 387.71 229.39L310.65 217.33A112 112 0 0 0 273.63 115.60Z"/>
+<text class="sl" x="341.89" y="156.35" text-anchor="middle">0:10</text>
+<path class="seg on" d="M386.45 236.58A190 190 0 0 1 203.65 389.96L202.15 311.98A112 112 0 0 0 309.90 221.56Z"/>
+<text class="sl on" x="297.06" y="323.67" text-anchor="middle">0:25</text>
+<path class="seg" d="M196.35 389.96A190 190 0 0 1 37.31 298.14L104.10 257.85A112 112 0 0 0 197.85 311.98Z"/>
+<text class="sl" x="124.50" y="338.77" text-anchor="middle">0:45</text>
+<path class="seg" d="M33.66 291.82A190 190 0 0 1 33.66 108.18L101.95 145.87A112 112 0 0 0 101.95 254.13Z"/>
+<text class="sl" x="49.00" y="208.00" text-anchor="middle">1:00</text>
+<path class="seg" d="M37.31 101.86A190 190 0 0 1 196.35 10.04L197.85 88.02A112 112 0 0 0 104.10 142.15Z"/>
+<text class="sl" x="124.50" y="77.23" text-anchor="middle">1:15</text>
+
+            <text class="ct" x="200" y="214" text-anchor="middle">90</text>
+            <text class="cs" x="200" y="250" text-anchor="middle">minutes</text>
+          </svg>
+          <ol class="parts">
+            <li><b>0:00</b><span><strong>Namaste and team draw</strong></span></li>
+            <li><b>0:10</b><span><strong>Warm-up game</strong></span></li>
+            <li class="on"><b>0:25</b><span><strong>Team contest</strong></span></li>
+            <li><b>0:45</b><span><strong>Chai and gupshup</strong></span></li>
+            <li><b>1:00</b><span><strong>Breathe and stretch</strong></span></li>
+            <li><b>1:15</b><span><strong>Gyan of the day</strong></span></li>
+          </ol>
+        </div>
       </div>
-      <p class="lvl-note">Every game has three versions, so everyone plays together.</p>
+      <p class="lvl-note">Every game has an Active, a Steady and a Gentle version, so everyone plays together.</p>
     </section>
 
     <div class="pair">
