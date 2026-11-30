@@ -84,7 +84,19 @@
   .meaning { margin-top: 4.5mm; font-size: 11pt; border-left: 1.2mm solid var(--ink); padding-left: 3mm; max-width: 104mm; }
 
 
-  .art { display: block; width: 76mm; height: auto; border: 0.7mm solid var(--ink); border-radius: 6mm; }
+  /* The morning dial: the website's signature element, drawn static */
+  .dial { margin: 0; width: 76mm; }
+  .dial svg { display: block; width: 62mm; height: 62mm; margin-inline: auto; }
+  .dial .seg { fill: var(--ink); }
+  .dial .seg.on { fill: var(--white); }
+  .dial .sl { font: 700 22px var(--display); fill: var(--marigold); }
+  .dial .sl.on { fill: var(--ink); }
+  .dial .ct { font: 800 92px var(--display); fill: var(--ink); letter-spacing: -3px; }
+  .dial .cs { font: 600 22px var(--body); fill: var(--ink); }
+  .parts { list-style: none; margin: 4.5mm 0 0; padding: 0; display: grid; grid-template-columns: auto auto; justify-content: space-between; gap: 2mm 3mm; }
+  .parts li { font: 600 9.5pt/1.15 var(--body); display: flex; gap: 1.8mm; align-items: center; white-space: nowrap; }
+  .parts b { font: 800 9.5pt/1 var(--display); background: var(--ink); color: var(--marigold); border-radius: 99px; padding: 1mm 1.7mm; flex: none; min-width: 7.5mm; text-align: center; }
+  .parts li.on b { background: var(--white); color: var(--ink); }
   .sticker {
     position: absolute; right: calc(var(--bleed) + 9mm); bottom: -33mm; z-index: 3;
     width: 36mm; height: 36mm; border-radius: 50%;
@@ -200,7 +212,33 @@
         <p class="meaning"><strong>Raunaq</strong> <span class="deva" lang="hi">(रौनक़)</span> means the joy and liveliness of a happy home. Monday to Saturday, from 1 Jan 2027.</p>
       </div>
 
-      <img class="art" src="hero-art.svg" alt="Three neighbours playing balloon volleyball at sunrise">
+      <figure class="dial" aria-label="The 90-minute morning, in six parts">
+        <svg viewBox="0 0 400 400" role="img" aria-label="A dial showing the six parts of the 90-minute morning">
+<path class="seg" d="M203.65 10.04A190 190 0 0 1 319.31 52.13L270.33 112.84A112 112 0 0 0 202.15 88.02Z"/>
+<text class="sl" x="251.65" y="66.11" text-anchor="middle">0:00</text>
+<path class="seg" d="M324.90 56.82A190 190 0 0 1 387.71 229.39L310.65 217.33A112 112 0 0 0 273.63 115.60Z"/>
+<text class="sl" x="341.89" y="156.35" text-anchor="middle">0:10</text>
+<path class="seg on" d="M386.45 236.58A190 190 0 0 1 203.65 389.96L202.15 311.98A112 112 0 0 0 309.90 221.56Z"/>
+<text class="sl on" x="297.06" y="323.67" text-anchor="middle">0:25</text>
+<path class="seg" d="M196.35 389.96A190 190 0 0 1 37.31 298.14L104.10 257.85A112 112 0 0 0 197.85 311.98Z"/>
+<text class="sl" x="124.50" y="338.77" text-anchor="middle">0:45</text>
+<path class="seg" d="M33.66 291.82A190 190 0 0 1 33.66 108.18L101.95 145.87A112 112 0 0 0 101.95 254.13Z"/>
+<text class="sl" x="49.00" y="208.00" text-anchor="middle">1:00</text>
+<path class="seg" d="M37.31 101.86A190 190 0 0 1 196.35 10.04L197.85 88.02A112 112 0 0 0 104.10 142.15Z"/>
+<text class="sl" x="124.50" y="77.23" text-anchor="middle">1:15</text>
+
+          <text class="ct" x="200" y="212" text-anchor="middle">90</text>
+          <text class="cs" x="200" y="246" text-anchor="middle">minutes</text>
+        </svg>
+        <ol class="parts">
+          <li><b>0:00</b>Namaste</li>
+          <li><b>0:10</b>Warm-up game</li>
+          <li class="on"><b>0:25</b>Team contest</li>
+          <li><b>0:45</b>Chai and chat</li>
+          <li><b>1:00</b>Stretch</li>
+          <li><b>1:15</b>Tip of the day</li>
+        </ol>
+      </figure>
     </div>
 
     <div class="sticker"><div><b>FREE<br>trial week</b><span>25 to 31 Dec</span></div></div>
