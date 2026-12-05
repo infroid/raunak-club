@@ -2674,7 +2674,7 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Republic Day parade
 
-**Say it with energy:** “March, halt and salute: a parade fit for Rajpath!”
+**Say it with energy:** “March, halt and salute: a parade fit for Kartavya Path!”
 
 Walking, stopping and turning on command: the everyday skill of changing direction safely, dressed as a march-past. 4 teams.
 

@@ -1721,7 +1721,7 @@ const LIBRARY = {
    "id": "republic-day-parade",
    "type": "contests",
    "name": "Republic Day parade",
-   "hook": "March, halt and salute: a parade fit for Rajpath!",
+   "hook": "March, halt and salute: a parade fit for Kartavya Path!",
    "summary": "Walking, stopping and turning on command: the everyday skill of changing direction safely, dressed as a march-past.",
    "setup": "A marching route marked with chairs, a small flag at the front.",
    "energy": {
