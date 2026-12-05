@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Shopping-bag relay",
+  "hook": "Carry the shopping to the market and back. Every trip scores!",
   "summary": "Grip and carrying strength for the market and the lift lobby.",
+  "setup": "A stool at each end, ten metres apart. Cloth bags with water bottles inside.",
+  "energy": {
+    "music": "Bazaar sounds or cheerful music",
+    "call": "“To the market!”",
+    "twist": "Final trip: name a vegetable for every step you take."
+  },
   "focus": [
     "strength",
     "balance"

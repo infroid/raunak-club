@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Soft boccia",
+  "hook": "Roll your ball closest to the white ball. Calm nerves win!",
   "summary": "A target-ball game played the world over by seated and standing players alike: aim, a steady trunk and calm nerves.",
+  "setup": "A court on the floor with a throwing line. One white target ball and six soft balls per team.",
+  "energy": {
+    "music": "Gentle background music",
+    "call": "“Jack is out! Team Genda, roll!”",
+    "twist": "Last end: everyone rolls with their other hand."
+  },
   "focus": [
     "coordination",
     "balance",
@@ -21,7 +28,7 @@
   "levels": {
     "active": {
       "title": "Standing roll",
-      "art": "tossStand",
+      "art": "boccia",
       "steps": [
         "Stand behind the line, one foot a small step ahead.",
         "Swing the ball underarm and let it go low, so it rolls.",
@@ -34,7 +41,7 @@
     },
     "steady": {
       "title": "Standing roll beside a chair",
-      "art": "tossStand",
+      "art": "boccia",
       "steps": [
         "Stand behind the line with a chair at your side to touch.",
         "Roll the ball underarm without leaning past your front foot.",

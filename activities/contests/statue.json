@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Statue",
+  "hook": "Freeze like a statue! The steadiest player scores ten.",
   "summary": "Standing balance, the skill that stops a stumble becoming a fall.",
+  "setup": "A sturdy chair for each player. A rival holds the stopwatch.",
+  "energy": {
+    "music": "Music plays… then stops!",
+    "call": "“Freeze!”",
+    "twist": "Last round: who can hold the statue for 40 seconds?"
+  },
   "focus": [
     "balance"
   ],
@@ -21,7 +28,7 @@
   "levels": {
     "active": {
       "title": "One-leg stand",
-      "art": "oneLeg",
+      "art": "statue",
       "steps": [
         "Stand beside your chair with fingertips resting on its back.",
         "Lift one foot a few inches off the floor, knee bent, and hold still like a statue.",

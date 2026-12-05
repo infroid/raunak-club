@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Stapu steps",
+  "hook": "Remember the pattern, then step it out. Stapu for grown-ups!",
   "summary": "Step patterns on a floor grid, like a slow game of stapu: better balance, quicker feet and a sharper memory.",
+  "setup": "A taped grid on the floor, four squares across and ten long.",
+  "energy": {
+    "music": "Light background music",
+    "call": "“Look… cover… step!”",
+    "twist": "Final pattern: eight steps long."
+  },
   "focus": [
     "balance",
     "coordination",
@@ -24,7 +31,7 @@
   "levels": {
     "active": {
       "title": "Walk the grid from memory",
-      "art": "sideStep",
+      "art": "stapu",
       "steps": [
         "Look at the pattern card, then step the pattern forward along the grid.",
         "Forward, sideways and diagonal steps, one square at a time.",
@@ -37,7 +44,7 @@
     },
     "steady": {
       "title": "Short grid beside the chairs",
-      "art": "sideStepChair",
+      "art": "stapu",
       "steps": [
         "Use the first five rows only, with the row of chairs on your side.",
         "Step the pattern with one hand free to touch a chair back.",
@@ -50,7 +57,7 @@
     },
     "gentle": {
       "title": "Seated foot pattern",
-      "art": "footCircle",
+      "art": "clockSeat",
       "steps": [
         "Sit with a small grid of four squares taped in front of your chair.",
         "Move one foot to each square in the pattern, then back to the start.",

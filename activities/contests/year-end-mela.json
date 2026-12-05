@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Year-end mela",
+  "hook": "A mela of three stalls, a group photo and your January card!",
   "summary": "A relaxed round of stalls, a group photograph, and your level card for January.",
+  "setup": "Three stalls round the room: balloons, buckets and a statue spot.",
+  "energy": {
+    "music": "Festive songs",
+    "call": "“Welcome to the mela!”",
+    "twist": "A lucky draw from all the full stamp cards."
+  },
   "focus": [
     "coordination",
     "balance",

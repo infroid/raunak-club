@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Clock reach",
+  "hook": "Be the clock! Tap your foot to the time the caller shouts.",
   "summary": "Balance while reaching, for stepping round obstacles and reaching a shelf.",
+  "setup": "A chalk or tape clock face on the floor round each player, chair close by.",
+  "energy": {
+    "music": "Soft music in the background",
+    "call": "“Three o’clock!” “Six o’clock!”",
+    "twist": "Last round: two times at once, “twelve and six!”"
+  },
   "focus": [
     "balance",
     "mobility"

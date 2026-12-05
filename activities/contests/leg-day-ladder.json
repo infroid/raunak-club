@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Leg-day ladder",
+  "hook": "Climb the ladder! Every rung your team finishes goes on the chart.",
   "summary": "The month’s three leg moves, back to back.",
+  "setup": "One sturdy chair per player. A ladder drawn on chart paper for each team.",
+  "energy": {
+    "music": "A steady upbeat song",
+    "call": "“Rung one… done!”",
+    "twist": "Last two minutes: every rung counts double."
+  },
   "focus": [
     "strength",
     "stamina"

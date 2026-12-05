@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Fun Olympics final",
+  "hook": "Medals, families and three favourite games: the big finale!",
   "summary": "Three favourite games, team scores and medals. Families are invited.",
+  "setup": "Three event areas: balloon net, buckets for the toss, a line of chairs for the relay.",
+  "energy": {
+    "music": "Opening march music and a medal fanfare",
+    "call": "“Let the games begin!”",
+    "twist": "Families join the last event."
+  },
   "focus": [
     "coordination",
     "mobility",

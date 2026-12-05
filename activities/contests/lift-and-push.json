@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Lift and push",
+  "hook": "Lift, press and push in a chain. The next player waits for you!",
   "summary": "Arm strength in combination, for lifting something onto a shelf.",
+  "setup": "Bottles on chairs, a clear wall. Teams in a line.",
+  "energy": {
+    "music": "Upbeat music",
+    "call": "“Go! … Tag!”",
+    "twist": "Final round: the whole team does the last set together."
+  },
   "focus": [
     "strength"
   ],

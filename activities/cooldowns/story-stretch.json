@@ -1,7 +1,13 @@
 {
   "$schema": "../schema.json",
   "name": "Story stretch",
+  "hook": "Hold a stretch while a friend tells a one-minute story.",
   "summary": "Slow seated stretches, each held while one person shares a short memory: stretching and good company.",
+  "setup": "Chairs in a circle, a bowl of story slips.",
+  "energy": {
+    "music": "No music: stories instead",
+    "call": "“Hold the stretch… who tells today’s story?”"
+  },
   "focus": [
     "mobility",
     "relaxation"
@@ -14,6 +20,7 @@
   "levels": {
     "active": {
       "title": "Seated and standing stretches",
+      "art": "storyStretch",
       "steps": [
         "The leader names a stretch and picks a slip.",
         "Hold the stretch while one person answers the prompt in about 30 seconds.",
@@ -23,6 +30,7 @@
     },
     "steady": {
       "title": "Mostly seated",
+      "art": "storyStretch",
       "steps": [
         "Same stories, with all stretches seated except the calf stretch at the chair.",
         "Breathe slowly while you listen."
@@ -31,6 +39,7 @@
     },
     "gentle": {
       "title": "All seated",
+      "art": "storyStretch",
       "steps": [
         "All stretches seated: shoulders, chest, gentle twist, hamstrings with the heel on the floor, ankles.",
         "Listen, breathe and ease into each stretch."

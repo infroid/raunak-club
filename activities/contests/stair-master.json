@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Stair master",
+  "hook": "Climb a mountain together, ten metres at a time!",
   "summary": "Climbing stairs with confidence.",
+  "setup": "Two or more low steps beside a rail. A mountain chart on the wall.",
+  "energy": {
+    "music": "Rousing music",
+    "call": "“Up, up, down, down!”",
+    "twist": "Last five minutes: every set counts double."
+  },
   "focus": [
     "strength",
     "balance",
@@ -35,7 +42,7 @@
     },
     "steady": {
       "title": "Step-ups, both hands",
-      "art": "stepUp",
+      "art": "stairs",
       "steps": [
         "Hold the rail with both hands if you can, or one hand and an assistant beside you.",
         "Step up with the stronger leg first: ‘up with the good’.",

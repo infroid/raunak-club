@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Dandiya rounds",
+  "hook": "Grab your sticks! Tap, step and swap partners to garba songs.",
   "summary": "Partner dandiya to old garba songs: rhythm, memory, footwork and a great deal of joy.",
+  "setup": "Two lines facing each other, partners an arm’s length apart. Foam sticks for all.",
+  "energy": {
+    "music": "Slow garba songs, then one faster one",
+    "call": "“Tap, tap, step, step!”",
+    "twist": "Bonus points for a team’s own new move."
+  },
   "focus": [
     "coordination",
     "stamina",
@@ -23,7 +30,7 @@
   "levels": {
     "active": {
       "title": "Standing, stepping with a partner",
-      "art": "danceStand",
+      "art": "dandiya",
       "steps": [
         "Face your partner, an arm’s length apart.",
         "Tap your own sticks, then tap your partner’s right stick, then your own, then their left.",
@@ -35,7 +42,7 @@
     },
     "steady": {
       "title": "Standing on the spot",
-      "art": "danceStand",
+      "art": "dandiya",
       "steps": [
         "Stand in front of your chair, facing your partner.",
         "Same stick pattern, with no stepping: just bend your knees to the beat.",

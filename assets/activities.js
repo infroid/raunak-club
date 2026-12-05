@@ -312,7 +312,14 @@ const LIBRARY = {
    "id": "balloon-volleyball",
    "type": "contests",
    "name": "Balloon volleyball",
+   "hook": "Volleyball with a balloon: slow enough for everyone, fast enough for big laughs!",
    "summary": "Reaching, reaction time and a great deal of laughter.",
+   "setup": "A ribbon net between two chairs. Seated players in front, standing players behind.",
+   "energy": {
+    "music": "Upbeat old film songs between points",
+    "call": "Leader: “Serve!” Teams: “Ready!”",
+    "twist": "Last game: two balloons at once!"
+   },
    "focus": [
     "coordination",
     "mobility",
@@ -378,7 +385,14 @@ const LIBRARY = {
    "id": "bottle-beat",
    "type": "contests",
    "name": "Bottle beat battle",
+   "hook": "Lift your bottles to the beat. The team that moves as one wins!",
    "summary": "Arm and shoulder strength for lifting a pressure cooker, a shopping bag or a grandchild.",
+   "setup": "Two teams in two lines, facing each other. Bottles on the chair seat.",
+   "energy": {
+    "music": "A steady song with a clear beat, like ‘Ek Do Teen’",
+    "call": "“Up, two! Down, two!”",
+    "twist": "Final song: the leader speeds up for one verse."
+   },
    "focus": [
     "strength",
     "coordination"
@@ -447,7 +461,14 @@ const LIBRARY = {
    "id": "chair-rise",
    "type": "contests",
    "name": "Chair-rise count",
+   "hook": "How many times can you stand up in 30 seconds? Beat your own best!",
    "summary": "Thigh strength for stairs, low sofas and getting out of a car.",
+   "setup": "One sturdy chair per player, back against the wall. A partner from a rival team counts.",
+   "energy": {
+    "music": "A countdown drum roll before each round",
+    "call": "“Three, two, one… Go!” and “Stop!” at 30 seconds",
+    "twist": "Second round: can the whole team beat its first total?"
+   },
    "focus": [
     "strength"
    ],
@@ -519,7 +540,14 @@ const LIBRARY = {
    "id": "clock-reach",
    "type": "contests",
    "name": "Clock reach",
+   "hook": "Be the clock! Tap your foot to the time the caller shouts.",
    "summary": "Balance while reaching, for stepping round obstacles and reaching a shelf.",
+   "setup": "A chalk or tape clock face on the floor round each player, chair close by.",
+   "energy": {
+    "music": "Soft music in the background",
+    "call": "“Three o’clock!” “Six o’clock!”",
+    "twist": "Last round: two times at once, “twelve and six!”"
+   },
    "focus": [
     "balance",
     "mobility"
@@ -584,7 +612,14 @@ const LIBRARY = {
    "id": "colour-call",
    "type": "contests",
    "name": "Colour call",
+   "hook": "Red! Blue! Yellow! Step to the colour before anyone else.",
    "summary": "Step to the colour the leader calls: fast, safe stepping is what saves you from a trip.",
+   "setup": "Four coloured paper plates taped flat round each player: red in front, green right, blue left, yellow behind.",
+   "energy": {
+    "music": "Quiz-show music for each round",
+    "call": "Leader calls a colour, then claps",
+    "twist": "Trick round: the leader says one colour but points to another. Follow the voice!"
+   },
    "focus": [
     "balance",
     "coordination",
@@ -606,7 +641,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Four colours, standing",
-     "art": "sideStep",
+     "art": "colourStep",
      "steps": [
       "Stand in the middle of your four plates, chair behind you.",
       "When a colour is called, step onto it with the nearest foot and come back to the middle.",
@@ -619,7 +654,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Three colours, at the chair",
-     "art": "sideStepChair",
+     "art": "colourStep",
      "steps": [
       "Stand beside your chair, one hand on its back.",
       "Use only red, green and blue. Yellow means ‘clap twice’.",
@@ -632,7 +667,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Seated colour taps",
-     "art": "seatedHeel",
+     "art": "clockSeat",
      "steps": [
       "Sit tall with your plates within easy reach of your feet.",
       "Tap the called colour with your nearest foot, then bring the foot back.",
@@ -657,7 +692,14 @@ const LIBRARY = {
    "id": "crab-walk",
    "type": "contests",
    "name": "Crab-walk delivery",
+   "hook": "Walk like a crab! Carry the balls sideways to your team’s bucket.",
    "summary": "Sideways and backward steps, the directions in which most falls happen.",
+   "setup": "A row of chairs as a rail, a bucket at the far end, soft balls at the start.",
+   "energy": {
+    "music": "Fun music while teams walk",
+    "call": "“Sideways, sideways!”",
+    "twist": "Final round: carry two balls at once."
+   },
    "focus": [
     "balance",
     "strength"
@@ -677,7 +719,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Sideways and backwards",
-     "art": "sideStep",
+     "art": "backStep",
      "steps": [
       "Stand facing the row of chairs, knees soft, a ball in one hand.",
       "Take ten side steps to the right without crossing your feet, then ten to the left.",
@@ -727,7 +769,14 @@ const LIBRARY = {
    "id": "cup-stack-relay",
    "type": "contests",
    "name": "Cup-stack relay",
+   "hook": "Build the pyramid, take it down, pass it on. Fastest team wins!",
    "summary": "Build and unbuild a cup pyramid against the clock: quick hands, sharp eyes and standing balance.",
+   "setup": "One table per team with six plastic cups. Team lines up behind the table.",
+   "energy": {
+    "music": "Fast, cheerful music",
+    "call": "“Ready, steady, stack!”",
+    "twist": "Last round: build it with your other hand only."
+   },
    "focus": [
     "coordination",
     "mind",
@@ -747,7 +796,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Standing, both hands, six cups",
-     "art": "relayStand",
+     "art": "cupStack",
      "steps": [
       "Stand at the table, feet hip-width apart.",
       "Build a pyramid of three, two, one using both hands.",
@@ -760,7 +809,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Standing, three cups",
-     "art": "relayStand",
+     "art": "cupStack",
      "steps": [
       "Stand at the table with your hip touching its edge.",
       "Build a pyramid of two and one.",
@@ -772,7 +821,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Seated, three cups",
-     "art": "relaySeat",
+     "art": "cupStack",
      "steps": [
       "Sit at the table, close in.",
       "Build a pyramid of two and one.",
@@ -796,7 +845,14 @@ const LIBRARY = {
    "id": "dance-off",
    "type": "contests",
    "name": "Dance-off",
+   "hook": "Learn four moves, then dance them better than the other team!",
    "summary": "Twenty minutes of dancing: good exercise that feels like fun.",
+   "setup": "Two teams face each other with space to step. Chairs behind for seated dancers.",
+   "energy": {
+    "music": "Festive Bollywood hits from the 70s and 80s",
+    "call": "“Five, six, seven, eight!”",
+    "twist": "Each team adds one move of its own for the final."
+   },
    "focus": [
     "stamina",
     "coordination",
@@ -861,7 +917,14 @@ const LIBRARY = {
    "id": "dandiya-rounds",
    "type": "contests",
    "name": "Dandiya rounds",
+   "hook": "Grab your sticks! Tap, step and swap partners to garba songs.",
    "summary": "Partner dandiya to old garba songs: rhythm, memory, footwork and a great deal of joy.",
+   "setup": "Two lines facing each other, partners an arm’s length apart. Foam sticks for all.",
+   "energy": {
+    "music": "Slow garba songs, then one faster one",
+    "call": "“Tap, tap, step, step!”",
+    "twist": "Bonus points for a team’s own new move."
+   },
    "focus": [
     "coordination",
     "stamina",
@@ -883,7 +946,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Standing, stepping with a partner",
-     "art": "danceStand",
+     "art": "dandiya",
      "steps": [
       "Face your partner, an arm’s length apart.",
       "Tap your own sticks, then tap your partner’s right stick, then your own, then their left.",
@@ -895,7 +958,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Standing on the spot",
-     "art": "danceStand",
+     "art": "dandiya",
      "steps": [
       "Stand in front of your chair, facing your partner.",
       "Same stick pattern, with no stepping: just bend your knees to the beat.",
@@ -931,7 +994,14 @@ const LIBRARY = {
    "id": "four-station-final",
    "type": "contests",
    "name": "Four-station final",
+   "hook": "Four stations, one minute each. Every rep counts for your team!",
    "summary": "Everything from three weeks, put together.",
+   "setup": "Four stations: chairs, a balance line, a clear wall, a chair row. One team per station.",
+   "energy": {
+    "music": "Energetic music during each minute",
+    "call": "Whistle to start, whistle to move on",
+    "twist": "Round two: beat your team’s round-one total."
+   },
    "focus": [
     "strength",
     "balance",
@@ -954,7 +1024,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Standing stations",
-     "art": "sideStep",
+     "art": "sitToStand",
      "steps": [
       "Station one: sit-to-stand, arms crossed.",
       "Station two: heel-to-toe stand, hand hovering over the chair.",
@@ -998,7 +1068,14 @@ const LIBRARY = {
    "id": "fun-olympics",
    "type": "contests",
    "name": "Fun Olympics final",
+   "hook": "Medals, families and three favourite games: the big finale!",
    "summary": "Three favourite games, team scores and medals. Families are invited.",
+   "setup": "Three event areas: balloon net, buckets for the toss, a line of chairs for the relay.",
+   "energy": {
+    "music": "Opening march music and a medal fanfare",
+    "call": "“Let the games begin!”",
+    "twist": "Families join the last event."
+   },
    "focus": [
     "coordination",
     "mobility",
@@ -1063,7 +1140,14 @@ const LIBRARY = {
    "id": "hips-shoulders-cup",
    "type": "contests",
    "name": "Hips-and-shoulders cup",
+   "hook": "Three stations, one golden cup. Count every rep out loud!",
    "summary": "Hip strength for a steady walk and upper-back strength for good posture.",
+   "setup": "Three stations with chairs and bands. One team per station.",
+   "energy": {
+    "music": "Bright music during each minute",
+    "call": "Whistle to move on",
+    "twist": "Last minute: everyone counts together for the grand total."
+   },
    "focus": [
     "strength"
    ],
@@ -1125,7 +1209,14 @@ const LIBRARY = {
    "id": "housie-moves",
    "type": "contests",
    "name": "Housie moves",
+   "hook": "Tambola with a twist: every number has a move!",
    "summary": "Tambola, with a move for every number called: listening, memory and gentle movement in one.",
+   "setup": "Players in rows with chairs behind them. One ticket per team. A number board at the front.",
+   "energy": {
+    "music": "A drum roll before each number",
+    "call": "“Number 22, two little ducks: march!”",
+    "twist": "Full house wins a prize for the whole team."
+   },
    "focus": [
     "mind",
     "stamina",
@@ -1147,7 +1238,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Standing moves",
-     "art": "marchStand",
+     "art": "clapStand",
      "steps": [
       "Stand with your chair behind you.",
       "Arm moves: overhead reach, punches or arm circles.",
@@ -1195,7 +1286,14 @@ const LIBRARY = {
    "id": "know-your-numbers",
    "type": "contests",
    "name": "Know your numbers",
+   "hook": "Your four numbers today. Beat them in four weeks!",
    "summary": "Four quick checks of leg strength, balance, walking and grip, the same way every time, so you can see your own progress at 4 and 12 weeks.",
+   "setup": "Four stations round the room: chair stand, balance, get up and go, grip.",
+   "energy": {
+    "music": "Calm music while teams move round",
+    "call": "“Your only rival is your last number!”",
+    "twist": "Every member gets their card the same morning."
+   },
    "focus": [
     "strength",
     "balance"
@@ -1232,7 +1330,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "All four checks, a hand on the chair between tries",
-     "art": "sitToStandHands",
+     "art": "getUpGo",
      "steps": [
       "Chair stand: arms crossed if you can, otherwise hands on thighs. The card notes which you used, so next time is a fair comparison.",
       "Balance: the assistant stands beside you and helps you into each position, then lets go. Stop at the first one you can’t hold for 10 seconds.",
@@ -1243,7 +1341,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Seated grip, supported checks",
-     "art": "sitToStandHands",
+     "art": "gripMeter",
      "steps": [
       "Chair stand: using the armrests, count stands or half-rises in 30 seconds, an assistant beside you.",
       "Balance: feet together, holding the chair, then let go if you feel ready. The assistant keeps a hand close.",
@@ -1269,7 +1367,14 @@ const LIBRARY = {
    "id": "leg-day-ladder",
    "type": "contests",
    "name": "Leg-day ladder",
+   "hook": "Climb the ladder! Every rung your team finishes goes on the chart.",
    "summary": "The month’s three leg moves, back to back.",
+   "setup": "One sturdy chair per player. A ladder drawn on chart paper for each team.",
+   "energy": {
+    "music": "A steady upbeat song",
+    "call": "“Rung one… done!”",
+    "twist": "Last two minutes: every rung counts double."
+   },
    "focus": [
     "strength",
     "stamina"
@@ -1332,7 +1437,14 @@ const LIBRARY = {
    "id": "lift-and-push",
    "type": "contests",
    "name": "Lift and push",
+   "hook": "Lift, press and push in a chain. The next player waits for you!",
    "summary": "Arm strength in combination, for lifting something onto a shelf.",
+   "setup": "Bottles on chairs, a clear wall. Teams in a line.",
+   "energy": {
+    "music": "Upbeat music",
+    "call": "“Go! … Tag!”",
+    "twist": "Final round: the whole team does the last set together."
+   },
    "focus": [
     "strength"
    ],
@@ -1393,7 +1505,14 @@ const LIBRARY = {
    "id": "pass-it-on",
    "type": "contests",
    "name": "Pass-it-on relay",
+   "hook": "Over your head, down the line and back. Don’t drop the ball!",
    "summary": "Shoulder reach and trunk rotation, with team spirit.",
+   "setup": "Each team in a line, a chair behind every player.",
+   "energy": {
+    "music": "Fast, fun music",
+    "call": "“Over!” then “Twist!”",
+    "twist": "Last race: overhead, then twist, then overhead."
+   },
    "focus": [
     "mobility",
     "coordination"
@@ -1456,7 +1575,14 @@ const LIBRARY = {
    "id": "patang-pull",
    "type": "contests",
    "name": "Patang pull",
+   "hook": "Pull the band like a kite string. Who brings their kite home first?",
    "summary": "Pull the band as if hauling in a kite string: upper-back and arm strength for posture, reaching and carrying.",
+   "setup": "Teams in a line, one band per team, a partner to hold the middle.",
+   "energy": {
+    "music": "Sankranti or kite-flying songs",
+    "call": "“Pull! … And slow back!”",
+    "twist": "Final: the whole team pulls together for ten."
+   },
    "focus": [
     "strength"
    ],
@@ -1474,7 +1600,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Standing band set",
-     "art": "bandPullStand",
+     "art": "kite",
      "steps": [
       "Pull-apart: hold a medium band at chest height and pull your hands wide, squeezing your shoulder blades. Ten times.",
       "Row: a partner holds the middle, you pull both ends to your ribs. Ten times.",
@@ -1496,7 +1622,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Seated band set",
-     "art": "bandPullSeat",
+     "art": "bandRowSeat",
      "steps": [
       "Pull-apart: hold a light band at chest height and pull your hands wide. Eight times.",
       "Row: loop the band round your feet and pull back to your ribs. Eight times.",
@@ -1519,7 +1645,14 @@ const LIBRARY = {
    "id": "pithu-tower",
    "type": "contests",
    "name": "Pithu tower",
+   "hook": "Knock the cup tower down, then race to build it again!",
    "summary": "The old street game of pithu, rebuilt for a clubhouse: knock the tower down, then rebuild it as a team.",
+   "setup": "A table with a tower of ten cups for each team. A throwing line three metres away.",
+   "energy": {
+    "music": "Lively music",
+    "call": "“Aim… throw!”",
+    "twist": "Last two minutes: build the tower one cup taller."
+   },
    "focus": [
     "coordination",
     "balance",
@@ -1539,7 +1672,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Throw from three metres, then rebuild",
-     "art": "tossStand",
+     "art": "pithu",
      "steps": [
       "Throw underarm from the far line, three metres from the table.",
       "After the tower falls, walk to the table and rebuild your share of cups.",
@@ -1552,7 +1685,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Throw from two metres, rebuild standing",
-     "art": "tossStand",
+     "art": "pithu",
      "steps": [
       "Throw underarm from the middle line, with a chair beside you.",
       "Rebuild at the table with one hand on the table edge if you like.",
@@ -1588,7 +1721,14 @@ const LIBRARY = {
    "id": "republic-day-parade",
    "type": "contests",
    "name": "Republic Day parade",
+   "hook": "March, halt and salute: a parade fit for Rajpath!",
    "summary": "Walking, stopping and turning on command: the everyday skill of changing direction safely, dressed as a march-past.",
+   "setup": "A marching route marked with chairs, a small flag at the front.",
+   "energy": {
+    "music": "Patriotic marching songs",
+    "call": "“Left, right, left! … Halt!”",
+    "twist": "Each team picks a parade leader for its final march-past."
+   },
    "focus": [
     "balance",
     "coordination"
@@ -1609,7 +1749,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "March-past",
-     "art": "marchStand",
+     "art": "parade",
      "steps": [
       "Line up in your team, an arm’s length apart.",
       "March forward eight steps on the leader’s count, arms swinging.",
@@ -1620,7 +1760,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "March-past beside the chairs",
-     "art": "marchStand",
+     "art": "parade",
      "steps": [
       "March on the outside of the line, beside the row of chairs.",
       "March forward four steps on the count, a hand ready to touch the chairs.",
@@ -1653,7 +1793,14 @@ const LIBRARY = {
    "id": "shopping-bag-relay",
    "type": "contests",
    "name": "Shopping-bag relay",
+   "hook": "Carry the shopping to the market and back. Every trip scores!",
    "summary": "Grip and carrying strength for the market and the lift lobby.",
+   "setup": "A stool at each end, ten metres apart. Cloth bags with water bottles inside.",
+   "energy": {
+    "music": "Bazaar sounds or cheerful music",
+    "call": "“To the market!”",
+    "twist": "Final trip: name a vegetable for every step you take."
+   },
    "focus": [
     "strength",
     "balance"
@@ -1720,7 +1867,14 @@ const LIBRARY = {
    "id": "slow-motion",
    "type": "contests",
    "name": "Slow-motion contest",
+   "hook": "The slowest wins! Sit down like a feather.",
    "summary": "Lowering yourself with control, which protects knees and avoids dropping heavily into a chair.",
+   "setup": "One sturdy chair per player. One player from each team goes at a time.",
+   "energy": {
+    "music": "Slow, calm music",
+    "call": "“One… two… three… four…”",
+    "twist": "Last round: sit down over six counts."
+   },
    "focus": [
     "strength"
    ],
@@ -1739,7 +1893,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Four-count lowering",
-     "art": "sitToStand",
+     "art": "slowSit",
      "steps": [
       "Hold one bottle against your chest with both hands.",
       "Stand up at normal speed.",
@@ -1789,7 +1943,14 @@ const LIBRARY = {
    "id": "soft-boccia",
    "type": "contests",
    "name": "Soft boccia",
+   "hook": "Roll your ball closest to the white ball. Calm nerves win!",
    "summary": "A target-ball game played the world over by seated and standing players alike: aim, a steady trunk and calm nerves.",
+   "setup": "A court on the floor with a throwing line. One white target ball and six soft balls per team.",
+   "energy": {
+    "music": "Gentle background music",
+    "call": "“Jack is out! Team Genda, roll!”",
+    "twist": "Last end: everyone rolls with their other hand."
+   },
    "focus": [
     "coordination",
     "balance",
@@ -1809,7 +1970,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Standing roll",
-     "art": "tossStand",
+     "art": "boccia",
      "steps": [
       "Stand behind the line, one foot a small step ahead.",
       "Swing the ball underarm and let it go low, so it rolls.",
@@ -1822,7 +1983,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Standing roll beside a chair",
-     "art": "tossStand",
+     "art": "boccia",
      "steps": [
       "Stand behind the line with a chair at your side to touch.",
       "Roll the ball underarm without leaning past your front foot.",
@@ -1859,7 +2020,14 @@ const LIBRARY = {
    "id": "stair-master",
    "type": "contests",
    "name": "Stair master",
+   "hook": "Climb a mountain together, ten metres at a time!",
    "summary": "Climbing stairs with confidence.",
+   "setup": "Two or more low steps beside a rail. A mountain chart on the wall.",
+   "energy": {
+    "music": "Rousing music",
+    "call": "“Up, up, down, down!”",
+    "twist": "Last five minutes: every set counts double."
+   },
    "focus": [
     "strength",
     "balance",
@@ -1893,7 +2061,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Step-ups, both hands",
-     "art": "stepUp",
+     "art": "stairs",
      "steps": [
       "Hold the rail with both hands if you can, or one hand and an assistant beside you.",
       "Step up with the stronger leg first: ‘up with the good’.",
@@ -1930,7 +2098,14 @@ const LIBRARY = {
    "id": "stapu-steps",
    "type": "contests",
    "name": "Stapu steps",
+   "hook": "Remember the pattern, then step it out. Stapu for grown-ups!",
    "summary": "Step patterns on a floor grid, like a slow game of stapu: better balance, quicker feet and a sharper memory.",
+   "setup": "A taped grid on the floor, four squares across and ten long.",
+   "energy": {
+    "music": "Light background music",
+    "call": "“Look… cover… step!”",
+    "twist": "Final pattern: eight steps long."
+   },
    "focus": [
     "balance",
     "coordination",
@@ -1953,7 +2128,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Walk the grid from memory",
-     "art": "sideStep",
+     "art": "stapu",
      "steps": [
       "Look at the pattern card, then step the pattern forward along the grid.",
       "Forward, sideways and diagonal steps, one square at a time.",
@@ -1966,7 +2141,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Short grid beside the chairs",
-     "art": "sideStepChair",
+     "art": "stapu",
      "steps": [
       "Use the first five rows only, with the row of chairs on your side.",
       "Step the pattern with one hand free to touch a chair back.",
@@ -1979,7 +2154,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Seated foot pattern",
-     "art": "footCircle",
+     "art": "clockSeat",
      "steps": [
       "Sit with a small grid of four squares taped in front of your chair.",
       "Move one foot to each square in the pattern, then back to the start.",
@@ -2003,7 +2178,14 @@ const LIBRARY = {
    "id": "station-championship",
    "type": "contests",
    "name": "Station championship",
+   "hook": "Three stations, one champion team. Count every rep aloud!",
    "summary": "A first taste of everything: legs, calves and arms in one circuit.",
+   "setup": "Three stations: chairs, chair backs for heel raises, a clear wall.",
+   "energy": {
+    "music": "Upbeat music for each minute",
+    "call": "Whistle to move on",
+    "twist": "Round two: beat your round-one total."
+   },
    "focus": [
     "strength",
     "stamina"
@@ -2068,7 +2250,14 @@ const LIBRARY = {
    "id": "statue",
    "type": "contests",
    "name": "Statue",
+   "hook": "Freeze like a statue! The steadiest player scores ten.",
    "summary": "Standing balance, the skill that stops a stumble becoming a fall.",
+   "setup": "A sturdy chair for each player. A rival holds the stopwatch.",
+   "energy": {
+    "music": "Music plays… then stops!",
+    "call": "“Freeze!”",
+    "twist": "Last round: who can hold the statue for 40 seconds?"
+   },
    "focus": [
     "balance"
    ],
@@ -2088,7 +2277,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "One-leg stand",
-     "art": "oneLeg",
+     "art": "statue",
      "steps": [
       "Stand beside your chair with fingertips resting on its back.",
       "Lift one foot a few inches off the floor, knee bent, and hold still like a statue.",
@@ -2140,7 +2329,14 @@ const LIBRARY = {
    "id": "tai-chi-mirror",
    "type": "contests",
    "name": "Tai chi mirror",
+   "hook": "Move like clouds, together. The team that moves as one wins.",
    "summary": "Slow weight-shifting, shown in trials to reduce falls.",
+   "setup": "Two teams face each other in two lines, chairs behind.",
+   "energy": {
+    "music": "Soft flute music",
+    "call": "“Slowly… slowly…”",
+    "twist": "Final round: no leader, everyone follows the slowest player."
+   },
    "focus": [
     "balance",
     "mobility",
@@ -2208,7 +2404,14 @@ const LIBRARY = {
    "id": "target-toss",
    "type": "contests",
    "name": "Target toss",
+   "hook": "Aim for the far bucket: three points! Who has the best aim?",
    "summary": "Aim, trunk control and shifting weight without losing balance.",
+   "setup": "Three buckets at two, three and four metres from the throwing lines.",
+   "energy": {
+    "music": "Cheerful music",
+    "call": "“Aim… toss!”",
+    "twist": "Last throw: use your other hand."
+   },
    "focus": [
     "coordination",
     "balance"
@@ -2271,7 +2474,14 @@ const LIBRARY = {
    "id": "tightrope-walk",
    "type": "contests",
    "name": "Tightrope walk",
+   "hook": "Walk the tightrope with a bean bag on your hand. Steady wins!",
    "summary": "Walking balance for narrow spaces, crowds and uneven paths.",
+   "setup": "A taped line beside a row of chairs or a wall rail.",
+   "energy": {
+    "music": "Circus music, quietly",
+    "call": "“Heel… toe… heel… toe…”",
+    "twist": "Last turn: name a city with every step."
+   },
    "focus": [
     "balance"
    ],
@@ -2342,7 +2552,14 @@ const LIBRARY = {
    "id": "tip-toe-wave",
    "type": "contests",
    "name": "Tip-toe wave",
+   "hook": "Send a wave of heel raises down your line. Most waves wins!",
    "summary": "Strong calves and ankles for steadier walking and climbing kerbs.",
+   "setup": "Each team in a line behind its chairs.",
+   "energy": {
+    "music": "A Mexican-wave cheer at the end of each wave",
+    "call": "“Up… and down!”",
+    "twist": "Final wave: the whole team rises together."
+   },
    "focus": [
     "strength",
     "balance"
@@ -2407,7 +2624,14 @@ const LIBRARY = {
    "id": "waiters-walk",
    "type": "contests",
    "name": "Waiter’s walk",
+   "hook": "Carry the tray, don’t drop the ball, and name a fruit with every step!",
    "summary": "Walking while thinking or carrying something, as we do in daily life.",
+   "setup": "Two cones in a figure of eight. A tray and a soft ball for each team.",
+   "energy": {
+    "music": "Restaurant-style music",
+    "call": "“Order up!”",
+    "twist": "Second lap: name a city, then a film star."
+   },
    "focus": [
     "balance",
     "mind"
@@ -2476,7 +2700,14 @@ const LIBRARY = {
    "id": "wall-push-relay",
    "type": "contests",
    "name": "Wall push-up relay",
+   "hook": "Push the wall, tag your team-mate, keep the relay going!",
    "summary": "Chest, arm and upper-back strength for pushing doors and getting up from bed.",
+   "setup": "A clear wall with one space per team.",
+   "energy": {
+    "music": "Upbeat music",
+    "call": "“Push! … Tag!”",
+    "twist": "Final set: the whole team pushes together."
+   },
    "focus": [
     "strength"
    ],
@@ -2546,7 +2777,14 @@ const LIBRARY = {
    "id": "year-end-mela",
    "type": "contests",
    "name": "Year-end mela",
+   "hook": "A mela of three stalls, a group photo and your January card!",
    "summary": "A relaxed round of stalls, a group photograph, and your level card for January.",
+   "setup": "Three stalls round the room: balloons, buckets and a statue spot.",
+   "energy": {
+    "music": "Festive songs",
+    "call": "“Welcome to the mela!”",
+    "twist": "A lucky draw from all the full stamp cards."
+   },
    "focus": [
     "coordination",
     "balance",
@@ -2611,7 +2849,14 @@ const LIBRARY = {
    "id": "action-charades",
    "type": "warmups",
    "name": "Action charades",
+   "hook": "Act it out without a word! Your team has one minute to guess.",
    "summary": "Act out a film title or an everyday task without words: big movements and big laughs.",
+   "setup": "Slips with film titles and daily tasks in a bowl.",
+   "energy": {
+    "music": "Quiz-show music for each turn",
+    "call": "“Lights, camera, action!”",
+    "twist": "Last round: act it out in pairs."
+   },
    "focus": [
     "mobility",
     "mind",
@@ -2624,7 +2869,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Standing, whole body",
-     "art": "danceStand",
+     "art": "charades",
      "steps": [
       "Pick a slip and act it out for your team, standing, with big arm and leg movements.",
       "Your team has one minute to guess.",
@@ -2634,7 +2879,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Standing at the chair",
-     "art": "danceStand",
+     "art": "charades",
      "steps": [
       "Act standing by your chair, using one or both arms.",
       "Sit to act whenever you like.",
@@ -2644,7 +2889,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Seated acting",
-     "art": "danceSeat",
+     "art": "charades",
      "steps": [
       "Act seated, using arms, shoulders, face and feet.",
       "Copy the action ten times once it is guessed."
@@ -2666,7 +2911,14 @@ const LIBRARY = {
    "id": "antakshari-march",
    "type": "warmups",
    "name": "Antakshari march",
+   "hook": "March and sing! When the song stops, the next team picks up the last letter.",
    "summary": "March to a song, then sing the next one from its last letter: a warm-up for the legs and the memory.",
+   "setup": "Everyone standing in a circle, chairs behind.",
+   "energy": {
+    "music": "The members’ own singing",
+    "call": "Leader claps to stop the song",
+    "twist": "Final round: only songs from before 1980."
+   },
    "focus": [
     "stamina",
     "mind"
@@ -2722,7 +2974,14 @@ const LIBRARY = {
    "id": "bucket-band",
    "type": "warmups",
    "name": "Bucket band",
+   "hook": "Be the band! Copy the leader’s rhythm on your bucket.",
    "summary": "Drum on upturned buckets in call and response: rhythm, shoulder movement and a team sound.",
+   "setup": "An upturned bucket on a chair for each player, two wooden spoons.",
+   "energy": {
+    "music": "The buckets!",
+    "call": "“Dhum, dhum, ta!” then everyone plays it back",
+    "twist": "Teams take turns to invent a rhythm for the others."
+   },
    "focus": [
     "coordination",
     "mobility",
@@ -2736,7 +2995,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Standing drummer",
-     "art": "pressStand",
+     "art": "drumSeat",
      "steps": [
       "Stand with the bucket on a chair in front of you.",
       "The leader plays a short rhythm; everyone plays it back.",
@@ -2746,7 +3005,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Standing at the bucket",
-     "art": "pressStand",
+     "art": "drumSeat",
      "steps": [
       "Stand with the bucket on a chair in front of you, feet still.",
       "Play back each rhythm, using both arms.",
@@ -2756,7 +3015,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Seated drummer",
-     "art": "pressSeat",
+     "art": "drumSeat",
      "steps": [
       "Sit with the bucket between your feet or on a stool in front of you.",
       "Play back each rhythm.",
@@ -2779,7 +3038,14 @@ const LIBRARY = {
    "id": "clap-on-threes",
    "type": "warmups",
    "name": "Clap on threes",
+   "hook": "Count round the circle, but clap on every three! Who slips first?",
    "summary": "Moving while counting: a warm-up for the brain and the legs at once.",
+   "setup": "Everyone in a circle, marching on the spot.",
+   "energy": {
+    "music": "No music: just counting and clapping",
+    "call": "“One, two, CLAP!”",
+    "twist": "Next round: clap on threes, stamp on fives."
+   },
    "focus": [
     "mind",
     "stamina"
@@ -2789,7 +3055,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Marching count",
-     "art": "marchStand",
+     "art": "clapStand",
      "steps": [
       "March on the spot in a circle.",
       "Count round the circle, one number each.",
@@ -2799,7 +3065,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Marching count at the chair",
-     "art": "marchStand",
+     "art": "clapStand",
      "steps": [
       "March on the spot holding your chair.",
       "Count round the circle.",
@@ -2833,7 +3099,14 @@ const LIBRARY = {
    "id": "dupatta-waves",
    "type": "warmups",
    "name": "Dupatta waves",
+   "hook": "Make big rainbows with your dupatta. Wake up those shoulders!",
    "summary": "Big flowing arm movements that open the chest and shoulders.",
+   "setup": "Everyone in rows with a scarf or dupatta.",
+   "energy": {
+    "music": "Flowing old film songs",
+    "call": "“Circle… figure of eight… rainbow!”",
+    "twist": "Last minute: waves with both hands."
+   },
    "focus": [
     "mobility",
     "coordination"
@@ -2845,7 +3118,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Standing waves",
-     "art": "danceStand",
+     "art": "scarfWave",
      "steps": [
       "Standing, feet wide: wave a scarf in big circles.",
       "Then figures of eight, then overhead rainbows.",
@@ -2855,7 +3128,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Standing, one hand free",
-     "art": "danceStand",
+     "art": "scarfWave",
      "steps": [
       "Stand at your chair, one hand on it.",
       "Wave the scarf in circles and figures of eight with the free hand.",
@@ -2889,7 +3162,14 @@ const LIBRARY = {
    "id": "joint-roll",
    "type": "warmups",
    "name": "Head-to-toe joint roll",
+   "hook": "Wake up every joint, from your neck to your toes!",
    "summary": "Every joint moved through a comfortable range, from neck to ankles.",
+   "setup": "A chair for each player.",
+   "energy": {
+    "music": "A gentle morning song",
+    "call": "“Neck… shoulders… wrists… hips… knees… ankles!”",
+    "twist": "Each member names a joint for the group."
+   },
    "focus": [
     "mobility"
    ],
@@ -2900,6 +3180,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Standing, one hand on the chair",
+     "art": "armCircles",
      "steps": [
       "Slow neck turns, left and right (no full head rolls).",
       "Shoulder rolls, wrist circles and hip circles.",
@@ -2909,6 +3190,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Standing for some, seated for some",
+     "art": "armCircles",
      "steps": [
       "Seated: neck turns, shoulder rolls, wrist circles.",
       "Standing, both hands on the chair: small hip circles and gentle knee bends.",
@@ -2918,6 +3200,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Seated",
+     "art": "footCircle",
      "steps": [
       "Neck turns, shoulder rolls, wrist circles.",
       "Knee lifts in turn.",
@@ -2940,7 +3223,14 @@ const LIBRARY = {
    "id": "keep-it-up",
    "type": "warmups",
    "name": "Keep it up",
+   "hook": "Keep the balloon in the air with your partner for thirty counts!",
    "summary": "Quick hands, quick eyes and plenty of laughter.",
+   "setup": "Pairs with one balloon each.",
+   "energy": {
+    "music": "Bouncy music",
+    "call": "Pairs count out loud together",
+    "twist": "Last round: three pairs share two balloons."
+   },
    "focus": [
     "coordination"
    ],
@@ -2994,7 +3284,14 @@ const LIBRARY = {
    "id": "mirror-me",
    "type": "warmups",
    "name": "Mirror me",
+   "hook": "Be your partner’s mirror! Copy every slow move.",
    "summary": "Slow, controlled movement and paying close attention to a partner.",
+   "setup": "Pairs face to face, a chair beside each.",
+   "energy": {
+    "music": "Slow instrumental music",
+    "call": "“Leader… mirror… swap!”",
+    "twist": "Final round: the whole room mirrors the leader."
+   },
    "focus": [
     "mobility",
     "coordination",
@@ -3007,6 +3304,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Standing pairs",
+     "art": "mirror",
      "steps": [
       "In pairs, standing face to face.",
       "One leads slow reaches, side bends and knee bends; the other mirrors.",
@@ -3016,6 +3314,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Standing at chairs",
+     "art": "mirror",
      "steps": [
       "Stand facing your partner, each with a hand on a chair.",
       "Lead slow one-arm reaches and gentle side bends.",
@@ -3025,6 +3324,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Seated pairs",
+     "art": "taiChiSeat",
      "steps": [
       "Sit facing your partner.",
       "Lead slow arm and shoulder moves; your partner mirrors.",
@@ -3047,7 +3347,14 @@ const LIBRARY = {
    "id": "musical-march",
    "type": "warmups",
    "name": "Musical march",
+   "hook": "March to the music, freeze when it stops!",
    "summary": "Raise the heart rate gently and practise stopping on a signal.",
+   "setup": "Everyone in rows with a chair behind.",
+   "energy": {
+    "music": "Old Hindi film songs",
+    "call": "Music stops: “Freeze!”",
+    "twist": "Last round: freeze on one leg (Active)."
+   },
    "focus": [
     "stamina",
     "balance"
@@ -3106,7 +3413,14 @@ const LIBRARY = {
    "id": "name-and-move",
    "type": "warmups",
    "name": "Name and a move",
+   "hook": "Say your name and add a move. Can everyone remember them all?",
    "summary": "Learn everyone’s name while every joint wakes up.",
+   "setup": "Everyone in a circle.",
+   "energy": {
+    "music": "No music, lots of laughter",
+    "call": "“I’m Kamla, and this is my move!”",
+    "twist": "Last round: say someone else’s name and move."
+   },
    "focus": [
     "mobility",
     "mind"
@@ -3118,7 +3432,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Standing circle",
-     "art": "danceStand",
+     "art": "wave",
      "steps": [
       "Stand in a circle, a chair behind you.",
       "Say your name and add a move: a reach, a march, a side step.",
@@ -3128,7 +3442,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Standing at your chair",
-     "art": "danceStand",
+     "art": "wave",
      "steps": [
       "Stand in front of your chair, one hand on its back.",
       "Say your name and add an arm or leg move that keeps both feet near the chair.",
@@ -3161,7 +3475,14 @@ const LIBRARY = {
    "id": "pass-the-parcel",
    "type": "warmups",
    "name": "Pass the parcel",
+   "hook": "Pass the parcel! When the music stops, you lead the move.",
    "summary": "Laughter, a little surprise, and every joint warmed by a different leader.",
+   "setup": "Everyone seated in a circle.",
+   "energy": {
+    "music": "Party music that stops at random",
+    "call": "Music stops: “Your turn to lead!”",
+    "twist": "A small surprise inside the last layer."
+   },
    "focus": [
     "mobility",
     "mind"
@@ -3174,6 +3495,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Lead five arm circles, standing",
+     "art": "parcel",
      "steps": [
       "Sit in the circle and pass the parcel to the music.",
       "When the music stops, the holder stands and leads five big arm circles.",
@@ -3183,6 +3505,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Lead from your chair",
+     "art": "parcel",
      "steps": [
       "Pass the parcel to the music.",
       "When you hold it at the stop, lead five arm circles standing at your chair or seated.",
@@ -3192,6 +3515,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Seated shoulder rolls",
+     "art": "parcel",
      "steps": [
       "Pass the parcel seated.",
       "When you hold it at the stop, lead five slow shoulder rolls or wrist circles.",
@@ -3213,7 +3537,14 @@ const LIBRARY = {
    "id": "scarf-juggling",
    "type": "warmups",
    "name": "Scarf juggling",
+   "hook": "Learn to juggle with floating scarves. Yes, you can!",
    "summary": "Learn to juggle with light scarves that float down slowly. Learning a new skill like this is good for the brain at any age.",
+   "setup": "Two or three light scarves per player.",
+   "energy": {
+    "music": "Light, cheerful music",
+    "call": "“Throw… catch… throw… catch!”",
+    "twist": "Try three scarves when two feel easy."
+   },
    "focus": [
     "coordination",
     "mind",
@@ -3228,7 +3559,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Two, then three scarves",
-     "art": "relayStand",
+     "art": "scarfJuggle",
      "steps": [
       "Throw one scarf up across your body and catch it with the other hand.",
       "Then two scarves: throw the first, and as it peaks, throw the second.",
@@ -3238,7 +3569,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "One, then two scarves at the chair",
-     "art": "relayStand",
+     "art": "scarfJuggle",
      "steps": [
       "Stand in front of your chair.",
       "Throw one scarf across and catch it with the other hand.",
@@ -3249,7 +3580,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Seated, one or two scarves",
-     "art": "relaySeat",
+     "art": "scarfJuggle",
      "steps": [
       "Sit tall, away from the chair back.",
       "Throw a scarf up and catch it with the same hand, then the other hand.",
@@ -3272,7 +3603,13 @@ const LIBRARY = {
    "id": "anulom-vilom",
    "type": "cooldowns",
    "name": "Anulom vilom",
+   "hook": "Calm the breath: in on one side, out on the other.",
    "summary": "Alternate-nostril breathing to slow the breath and calm the body after the contest.",
+   "setup": "Everyone seated, back tall.",
+   "energy": {
+    "music": "Soft flute music",
+    "call": "“In… two, three, four. Out… two, three, four, five, six.”"
+   },
    "focus": [
     "breathing",
     "relaxation",
@@ -3283,6 +3620,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Breath, then standing stretches",
+     "art": "noseBreath",
      "steps": [
       "Seated: close the right nostril with the thumb, breathe in through the left; close the left, breathe out through the right. Then the other way.",
       "Breathe slowly, about four counts in and six out. Never hold the breath.",
@@ -3292,6 +3630,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Breath, then chair stretches",
+     "art": "noseBreath",
      "steps": [
       "Seated alternate-nostril breathing as for Active, four in and six out.",
       "Standing holding the chair: calf stretch, one foot back, heel down.",
@@ -3301,6 +3640,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Breath, then seated stretches",
+     "art": "noseBreath",
      "steps": [
       "Alternate-nostril breathing, or simply breathe in and out through the nose slowly if the hand position is tiring.",
       "Seated: neck turns, shoulder stretch across the chest.",
@@ -3325,7 +3665,13 @@ const LIBRARY = {
    "id": "guided-relaxation",
    "type": "cooldowns",
    "name": "Guided relaxation",
+   "hook": "Five quiet minutes. Let every muscle go soft.",
    "summary": "Five quiet minutes, relaxing the body from toes to forehead.",
+   "setup": "Everyone seated, feet flat, eyes closed if comfortable.",
+   "energy": {
+    "music": "Very soft instrumental music",
+    "call": "The leader’s calm voice, toes to forehead"
+   },
    "focus": [
     "relaxation",
     "breathing"
@@ -3337,6 +3683,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Seated relaxation",
+     "art": "relax",
      "steps": [
       "Sit back, feet flat, hands on your thighs, eyes closed if comfortable.",
       "Follow the leader’s voice from toes to forehead, softening each part.",
@@ -3346,6 +3693,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Seated relaxation",
+     "art": "relax",
      "steps": [
       "Sit back with your feet flat.",
       "Follow the leader from toes to forehead.",
@@ -3355,6 +3703,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Seated relaxation",
+     "art": "relax",
      "steps": [
       "Sit back with a cushion behind you if you like.",
       "Follow the leader from toes to forehead.",
@@ -3378,7 +3727,13 @@ const LIBRARY = {
    "id": "humming-bee",
    "type": "cooldowns",
    "name": "Humming-bee breath",
+   "hook": "Hum like a bee and feel your whole head buzz.",
    "summary": "Bhramari: a long humming out-breath that slows the heart and settles the mind.",
+   "setup": "Everyone seated, eyes closed.",
+   "energy": {
+    "music": "No music: just the hum",
+    "call": "“Breathe in… and hummm…”"
+   },
    "focus": [
     "breathing",
     "relaxation",
@@ -3389,6 +3744,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Bhramari, then back stretches",
+     "art": "hum",
      "steps": [
       "Sit tall, eyes closed. Breathe in through the nose.",
       "Hum softly like a bee as you breathe out, as long as is comfortable.",
@@ -3398,6 +3754,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Bhramari, then chair stretches",
+     "art": "hum",
      "steps": [
       "Sit tall and hum on the out-breath, five rounds.",
       "Seated: lean forward gently over your knees to stretch the back.",
@@ -3407,6 +3764,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Bhramari, seated",
+     "art": "hum",
      "steps": [
       "Sit back in the chair, eyes closed if comfortable.",
       "Hum softly on the out-breath, five rounds.",
@@ -3431,7 +3789,14 @@ const LIBRARY = {
    "id": "laughter-yoga",
    "type": "cooldowns",
    "name": "Laughter yoga",
+   "hook": "Laugh for no reason. It turns into real laughter in seconds!",
    "summary": "Guided laughter that turns into real laughter, then slow breathing.",
+   "setup": "Space to walk round the room.",
+   "energy": {
+    "music": "Light music",
+    "call": "“Ha ha, ho ho!”",
+    "twist": "The lion laugh: tongue out, hands up!"
+   },
    "focus": [
     "relaxation",
     "breathing",
@@ -3442,6 +3807,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Laughing walk-about",
+     "art": "laugh",
      "steps": [
       "Walk slowly round the room greeting people with a laugh instead of a namaste.",
       "Try the ‘milkshake’ and the ‘lion’ laughs.",
@@ -3451,6 +3817,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Laughing at the chairs",
+     "art": "laugh",
      "steps": [
       "Stand at your chair and laugh with the people either side.",
       "Gentle laughs only: ‘ho ho, ha ha ha’ with claps.",
@@ -3460,6 +3827,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Seated laughter",
+     "art": "danceSeat",
      "steps": [
       "Seated, clap and chant ‘ho ho, ha ha ha’.",
       "Smile and laugh with your neighbour.",
@@ -3485,7 +3853,13 @@ const LIBRARY = {
    "id": "long-stretch",
    "type": "cooldowns",
    "name": "Long stretch",
+   "hook": "Eight slow stretches. Hold each one, breathe, and ease further.",
    "summary": "Eight slow stretches from neck to ankles, each held long enough to work.",
+   "setup": "A chair for each player and a clear wall.",
+   "energy": {
+    "music": "Slow, quiet music",
+    "call": "“Hold… breathe… ease a little further.”"
+   },
    "focus": [
     "mobility",
     "relaxation"
@@ -3500,6 +3874,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Standing and seated mix",
+     "art": "stretchCalf",
      "steps": [
       "Standing: calf stretch at the wall, hip-flexor stretch in a split stance holding the chair, side bend.",
       "Seated: hamstrings, chest, upper back, neck, wrists.",
@@ -3509,6 +3884,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Mostly seated, two standing",
+     "art": "stretchCalf",
      "steps": [
       "Standing holding the chair: calf stretch and side bend.",
       "Seated: hamstrings, chest, upper back, neck, wrists, ankles.",
@@ -3518,6 +3894,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "All seated",
+     "art": "stretchSide",
      "steps": [
       "Seated: neck, shoulders, chest, upper back.",
       "Seated: a gentle twist holding the chair back.",
@@ -3542,7 +3919,13 @@ const LIBRARY = {
    "id": "rose-and-candle",
    "type": "cooldowns",
    "name": "Smell the rose, blow the candle",
+   "hook": "Smell the rose, then blow the candle gently. Feel the breath slow down.",
    "summary": "Pursed-lip breathing that slows the breath and eases breathlessness.",
+   "setup": "Everyone seated, back tall.",
+   "energy": {
+    "music": "Soft music",
+    "call": "“Smell the rose… blow the candle…”"
+   },
    "focus": [
     "breathing",
     "relaxation",
@@ -3553,6 +3936,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Breath, then standing stretches",
+     "art": "roseCandle",
      "steps": [
       "Breathe in through the nose for two counts, as if smelling a rose.",
       "Breathe out through pursed lips for four counts, as if blowing a candle so it flickers but doesn’t go out.",
@@ -3562,6 +3946,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Breath, then supported stretches",
+     "art": "roseCandle",
      "steps": [
       "Ten rose-and-candle breaths, seated.",
       "Standing holding the chair: a calf stretch for each leg.",
@@ -3571,6 +3956,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "Breath, then seated stretches",
+     "art": "roseCandle",
      "steps": [
       "Ten rose-and-candle breaths.",
       "Seated: ankle circles and point-and-flex.",
@@ -3596,7 +3982,13 @@ const LIBRARY = {
    "id": "story-stretch",
    "type": "cooldowns",
    "name": "Story stretch",
+   "hook": "Hold a stretch while a friend tells a one-minute story.",
    "summary": "Slow seated stretches, each held while one person shares a short memory: stretching and good company.",
+   "setup": "Chairs in a circle, a bowl of story slips.",
+   "energy": {
+    "music": "No music: stories instead",
+    "call": "“Hold the stretch… who tells today’s story?”"
+   },
    "focus": [
     "mobility",
     "relaxation"
@@ -3609,6 +4001,7 @@ const LIBRARY = {
    "levels": {
     "active": {
      "title": "Seated and standing stretches",
+     "art": "storyStretch",
      "steps": [
       "The leader names a stretch and picks a slip.",
       "Hold the stretch while one person answers the prompt in about 30 seconds.",
@@ -3618,6 +4011,7 @@ const LIBRARY = {
     },
     "steady": {
      "title": "Mostly seated",
+     "art": "storyStretch",
      "steps": [
       "Same stories, with all stretches seated except the calf stretch at the chair.",
       "Breathe slowly while you listen."
@@ -3626,6 +4020,7 @@ const LIBRARY = {
     },
     "gentle": {
      "title": "All seated",
+     "art": "storyStretch",
      "steps": [
       "All stretches seated: shoulders, chest, gentle twist, hamstrings with the heel on the floor, ankles.",
       "Listen, breathe and ease into each stretch."
@@ -3765,167 +4160,680 @@ const LIBRARY = {
   "how-it-works": {
    "title": "How a Raunak morning works",
    "kind": "club",
+   "ask": {
+    "q": "Hands up: who thinks exercise has to be boring?",
+    "a": "By ten o’clock, nobody will."
+   },
+   "points": [
+    "Six parts every morning: namaste and team draw, warm-up game with the Daily Five, team contest, gupshup and rest, breathe and stretch, gyan and a brain game.",
+    "Every game has three versions: Active, Steady and Gentle. Your level can differ from game to game.",
+    "Teams are drawn fresh every day, so you play with everyone. Rivals umpire, so the scores are fair.",
+    "Rest whenever you like. It never costs your team a point."
+   ],
    "action": "Take the fitness check at home tonight, if you haven’t already."
   },
   "scam-calls": {
    "title": "Phone: spotting a scam call (OTP, KYC, ‘digital arrest’)",
    "kind": "phone",
+   "ask": {
+    "q": "True or false: a bank officer may ask for your OTP to stop a fraud.",
+    "a": "False. Never. Not a bank, not the police, not anyone."
+   },
+   "points": [
+    "No bank, police officer or courier ever asks for an OTP, a PIN or a screen-share on a call.",
+    "‘Digital arrest’ does not exist. Police do not hold anyone on a video call or ask for money to ‘clear your name’.",
+    "Pressure and fear (‘do it in ten minutes or your account closes’) are the sign of a scam. Hang up, then call your bank on the number printed on your card.",
+    "Report fraud on 1930, the national cyber-crime helpline, or at cybercrime.gov.in, as soon as possible."
+   ],
    "action": "Save 1930 in your phone as ‘Cyber fraud helpline’ before you leave today."
   },
   "for-families": {
    "title": "For families: what the club does and how it is run",
    "kind": "family",
+   "ask": {
+    "q": "Families: guess how many times your parent stood up from a chair today.",
+    "a": "Ask them tonight. It is one of their four numbers."
+   },
+   "points": [
+    "Ninety minutes, six days a week, downstairs: games with three levels so every member plays safely at their own pace.",
+    "Every member does a fitness check, and we confirm their level with simple tests when they join.",
+    "Four numbers (leg strength, balance, walking and grip) are measured at the start, at 4 weeks and at 12 weeks, and shared with the member.",
+    "Families are welcome at the monthly Fun Olympics."
+   ],
    "action": "Ask your parent to show you their numbers card each month."
   },
   "four-numbers": {
    "title": "Your four numbers, and what twelve weeks can change",
    "kind": "club",
+   "ask": {
+    "q": "Guess: which predicts independence better, your weight or how fast you rise from a chair?",
+    "a": "The chair. Leg strength is the better sign."
+   },
+   "points": [
+    "Chair stands tell us about leg strength: the strength you use for stairs, sofas and getting out of a car.",
+    "The balance holds tell us how steady you are when your feet are close together, as on a bus or in a queue.",
+    "Get up and go tells us how easily you stand, walk, turn and sit, all in one go.",
+    "Grip is a simple sign of overall strength. Together these four show your progress better than the weighing scale.",
+    "With steady practice, most people see a change in these numbers within weeks. We check again at 4 and 12 weeks."
+   ],
    "action": "Keep your numbers card safe and bring it on check days."
   },
   "bathroom-safety": {
    "title": "Home: making your bathroom safer",
    "kind": "health",
+   "ask": {
+    "q": "Which room in the home has the most slips?",
+    "a": "The bathroom: wet floor, low light, and getting up from the toilet."
+   },
+   "points": [
+    "Most slips at home happen in the bathroom: wet floors, low lighting and getting up from the toilet.",
+    "A rubber mat in the bathing area and a grab rail by the toilet and the bath are cheap and quick to fit.",
+    "A night light on the way to the bathroom helps at 3 a.m.",
+    "Sit on a plastic stool to bathe and to wash your feet. Standing on one leg on a wet floor is the risk."
+   ],
    "action": "Tonight, look at your bathroom and name one thing to change this week."
   },
   "winter-air": {
    "title": "Winter: bad-air days and keeping active indoors",
    "kind": "health",
+   "ask": {
+    "q": "What number on your phone tells you how clean the air is?",
+    "a": "The AQI. Above 300 is very poor: stay in, keep moving indoors."
+   },
+   "points": [
+    "Check the air quality (AQI) on your phone each morning. The weather app or the SAMEER app shows it.",
+    "On very poor days (AQI above 300), skip the outdoor walk. The club’s mornings stay indoors with doors closed.",
+    "Outdoors on bad days, an N95 mask that fits well helps more than a cloth mask.",
+    "Keep moving indoors: the Daily Five takes five minutes in your own home."
+   ],
    "action": "Find the AQI on your phone before you leave, with a neighbour’s help if needed."
   },
   "january-plan": {
    "title": "January: your batch, your level card and the month ahead",
    "kind": "club",
+   "ask": {
+    "q": "Which morning will you never miss in January?",
+    "a": "Any answer is right. Write it on your card!"
+   },
+   "points": [
+    "Batch timings are announced today.",
+    "Each member gets a level card for January.",
+    "Starting numbers for every member on Saturday 2 January, checks again on 28 January and in late March.",
+    "Launch prices close tonight."
+   ],
    "action": "Tell the team which batch you want before you leave."
   },
   "morning-rules": {
    "title": "How teams, umpires and stars work",
    "kind": "club",
+   "ask": {
+    "q": "Who umpires your team?",
+    "a": "A rival team’s umpire. That is why the scores are fair."
+   },
+   "points": [
+    "Ribbons are drawn level by level, so every team has a fair share of Active, Steady and Gentle players.",
+    "Each team names a captain and an umpire. Umpires judge a rival team, never their own, and their word is final.",
+    "Stars on the wall chart: one for coming, one for a personal best, one for fair play.",
+    "Points come from good form and personal bests, never from speed alone."
+   ],
    "action": "Learn the names of today’s team-mates."
   },
   "starting-card": {
    "title": "Your starting card: what each number means",
    "kind": "club",
+   "ask": {
+    "q": "Who is your only rival on the numbers card?",
+    "a": "You: your own last number."
+   },
+   "points": [
+    "Your numbers are your own starting line, not a pass or a fail.",
+    "Chair stands: for people over 60, published averages range from about 10 to 19 depending on age and sex. Over 50 and under 60, simply beat your own number.",
+    "Balance: holding the heel-to-toe stand for 10 seconds is a good sign. If you can’t yet, it is the first thing we will build.",
+    "Get up and go: most people over 60 take under 10 seconds. The aim is a smooth, unhurried walk."
+   ],
    "action": "Write your Daily Five sit-to-stand count on the card every Monday."
   },
   "leg-strength": {
    "title": "Health: why leg strength matters more after fifty",
    "kind": "health",
+   "ask": {
+    "q": "Does walking build strong thighs?",
+    "a": "Walking is great for the heart, but sit-to-stands build the thighs."
+   },
+   "points": [
+    "Muscle strength drops slowly every year after fifty, unless the muscles are used against some effort.",
+    "Strong thighs make stairs, low sofas, toilets and cars easy. That is independence.",
+    "Walking alone keeps the heart healthy but does little for thigh strength. Sit-to-stands do.",
+    "It is never too late: strength training works at 80 as well."
+   ],
    "action": "Do ten sit-to-stands from your sofa tonight, slowly."
   },
   "upi-safely": {
    "title": "Phone: paying by UPI safely",
    "kind": "phone",
+   "ask": {
+    "q": "True or false: you need your UPI PIN to receive money.",
+    "a": "False. A PIN only ever sends money out."
+   },
+   "points": [
+    "You enter your UPI PIN only to pay money. Never to receive it. A ‘collect request’ that asks for your PIN takes money out.",
+    "Check the name that appears before you pay. If it isn’t who you expect, stop.",
+    "Never scan a QR code to receive a refund or a prize.",
+    "Set a daily UPI limit in your bank app if you mostly pay small amounts."
+   ],
    "action": "Pair up and check each other’s daily UPI limit in the bank app."
   },
   "knees-winter": {
    "title": "Health: knees in the cold, and what helps",
    "kind": "health",
+   "ask": {
+    "q": "Cold, stiff knees: rest them all day, or move them gently?",
+    "a": "Move them gently. Rest makes them stiffer."
+   },
+   "points": [
+    "Many people feel stiffer knees in winter. Gentle movement is usually better than resting them all day.",
+    "Warm up before you climb stairs or walk: ankle circles and knee bends while seated.",
+    "Strong thigh muscles take load off the knee joint. That is why we do sit-to-stands daily.",
+    "Sharp pain, swelling or a knee that gives way needs a check with your doctor."
+   ],
    "action": "Do ten seated knee straightenings each side before getting out of bed tomorrow."
   },
   "whatsapp-video": {
    "title": "Phone: a WhatsApp video call, practised in pairs",
    "kind": "phone",
+   "ask": {
+    "q": "Who video-called someone this week?",
+    "a": "By the end of today, everyone will have."
+   },
+   "points": [
+    "Open the chat, tap the camera icon at the top, and hold the phone at arm’s length at eye level.",
+    "Switch to the back camera to show something (a plant, a dish) with the turning-arrows button.",
+    "Add a second person to the call with the ‘add person’ icon.",
+    "Answer only video calls from people you know. Unknown video calls can be scams."
+   ],
    "action": "Video-call a grandchild or a friend today."
   },
   "protein": {
    "title": "Food: protein after fifty (dal, paneer, curd, eggs)",
    "kind": "food",
+   "ask": {
+    "q": "Which has more protein: a bowl of dal or a bowl of rice?",
+    "a": "Dal, by far. Add some at breakfast too."
+   },
+   "points": [
+    "Muscles need protein to rebuild after exercise, and many Indian breakfasts are low in it.",
+    "Spread protein through the day: a bowl of dal, a katori of curd, paneer, sprouts, besan cheela, eggs or milk.",
+    "A good aim: some protein at every meal, not just at dinner.",
+    "If you have kidney disease or a special diet, ask your doctor how much is right for you."
+   ],
    "action": "Add one protein food to tomorrow’s breakfast."
   },
   "old-photo": {
    "title": "Show and tell: one old photograph",
    "kind": "memories",
+   "ask": {
+    "q": "Who brought the oldest photograph today?",
+    "a": "Let’s find out: oldest first!"
+   },
+   "points": [
+    "Members who brought a photograph tell its story in one minute: where, when and who.",
+    "The leader keeps time kindly, so everyone who wants a turn gets one.",
+    "Stories are not to be shared outside the room without permission."
+   ],
    "action": "Bring a photograph next Saturday if you didn’t today."
   },
   "bones-sun": {
    "title": "Health: bones, calcium, vitamin D and winter sun",
    "kind": "health",
+   "ask": {
+    "q": "Where does the body get most of its vitamin D?",
+    "a": "From sunlight on the skin."
+   },
+   "points": [
+    "Bones need calcium (milk, curd, paneer, ragi, til) and vitamin D, which the skin makes in sunlight.",
+    "Many Indians are low in vitamin D despite the sun. A blood test tells you; your doctor decides on tablets.",
+    "Bones also need load: standing, walking and strength moves keep them stronger.",
+    "Good balance and strong legs protect bones by preventing slips in the first place."
+   ],
    "action": "Sit in the winter sun for a while today, arms and face uncovered."
   },
   "cab-share": {
    "title": "Phone: booking a cab and sharing your trip",
    "kind": "phone",
+   "ask": {
+    "q": "Before you sit in a cab, what must you check?",
+    "a": "The number plate matches the one on your screen."
+   },
+   "points": [
+    "Open the cab app, type where you are going, choose the car type and confirm the pickup point.",
+    "Before you get in, match the car number on the screen with the number plate.",
+    "Tap ‘share trip’ so a family member can follow the ride live.",
+    "Pay through the app or in cash at the end. Never share an OTP with the driver except the ride-start code the app shows."
+   ],
    "action": "Book a practice ride to the society gate with a partner (and cancel it before it arrives)."
   },
   "lohri": {
    "title": "Lohri: the bonfire, rewri, gajak and the harvest",
    "kind": "festival",
+   "ask": {
+    "q": "Name three foods of Lohri.",
+    "a": "Rewri, gajak, peanuts, popcorn, sarson da saag, makki di roti…"
+   },
+   "points": [
+    "Lohri marks the end of the coldest days and the sugarcane and rabi harvest in Punjab.",
+    "Members share how Lohri was celebrated where they grew up.",
+    "A song or a boli from anyone who wants to."
+   ],
    "action": "Wish a neighbour you haven’t met yet a happy Lohri."
   },
   "sankranti": {
    "title": "Sankranti across India: Lohri, Pongal, Bihu, Uttarayan",
    "kind": "festival",
+   "ask": {
+    "q": "How many names does Sankranti have across India?",
+    "a": "At least six: Lohri, Pongal, Bihu, Uttarayan, Khichdi, Makar Sankranti."
+   },
+   "points": [
+    "One festival, many names: Makar Sankranti, Pongal in Tamil Nadu, Magh Bihu in Assam, Uttarayan in Gujarat, Khichdi in Uttar Pradesh and Bihar.",
+    "It marks the sun moving north and longer days ahead.",
+    "Members from each region describe one food or custom from home."
+   ],
    "action": "Teach someone one word from your mother tongue today."
   },
   "medicine-list": {
    "title": "Health: a medicine list for your wallet",
    "kind": "health",
+   "ask": {
+    "q": "Can you name every medicine you take, and its dose, right now?",
+    "a": "If not, today’s card fixes that."
+   },
+   "points": [
+    "Write every medicine you take, its dose and when, on one card. Include eye drops and supplements.",
+    "Add your allergies, your doctor’s name and number, and one family contact.",
+    "Keep one copy in your wallet and a photo on your phone.",
+    "Take the list to every doctor’s visit, so nothing is doubled or missed."
+   ],
    "action": "Fill in the blank medicine card we hand out today, with family help if needed."
   },
   "scam-forwards": {
    "title": "Phone: checking a WhatsApp forward before you share it",
    "kind": "phone",
+   "ask": {
+    "q": "A message says garlic water cures diabetes. Share it?",
+    "a": "No. Check before you share: search it with the words ‘fact check’."
+   },
+   "points": [
+    "‘Forwarded many times’ above a message means nobody knows who wrote it.",
+    "Miracle cures, urgent warnings and ‘share with ten people’ messages are almost always false.",
+    "Search the claim on Google with the word ‘fact check’ before sharing.",
+    "Never click links promising free gifts, pensions or prizes."
+   ],
    "action": "Next time a forward surprises you, ask your team-mates about it before sharing."
   },
   "diabetes-feet": {
    "title": "Health: diabetes and looking after your feet",
    "kind": "health",
+   "ask": {
+    "q": "How often should someone with diabetes look at their feet?",
+    "a": "Every day, including between the toes."
+   },
+   "points": [
+    "Diabetes can reduce feeling in the feet, so small cuts go unnoticed.",
+    "Look at your feet every day, including between the toes. Use a mirror or ask family.",
+    "Wear soft, closed, well-fitting shoes; avoid walking barefoot, even at home.",
+    "Show any cut, blister or colour change that doesn’t heal in a few days to your doctor."
+   ],
    "action": "Check your feet tonight before bed."
   },
   "phone-big-text": {
    "title": "Phone: bigger text, a louder ring and the emergency SOS button",
    "kind": "phone",
+   "ask": {
+    "q": "Can you read your phone without your glasses?",
+    "a": "After today’s settings, you might!"
+   },
+   "points": [
+    "Settings, Display: make the text and icons bigger.",
+    "Settings, Sound: raise the ring volume and turn on vibration.",
+    "Set up Emergency SOS: on most phones, pressing the power button quickly three to five times calls 112 and can alert your family. Set it up with family; don’t test it by actually calling.",
+    "Add an emergency contact that shows on the lock screen."
+   ],
    "action": "Pair up and set up each other’s emergency contact."
   },
   "sleep-winter": {
    "title": "Health: sleeping well in winter",
    "kind": "health",
+   "ask": {
+    "q": "Afternoon nap: ten minutes or two hours?",
+    "a": "Short is best. Long naps steal the night’s sleep."
+   },
+   "points": [
+    "Morning light and daytime activity help the body clock, and the club helps with both.",
+    "Keep tea and coffee to the morning, and dinner light and early.",
+    "A short afternoon nap is fine. Long naps make the night harder.",
+    "If you snore heavily or wake tired every day, mention it to your doctor."
+   ],
    "action": "Put the phone away 30 minutes before bed tonight."
   },
   "digilocker": {
    "title": "Phone: DigiLocker for Aadhaar, PAN and records",
    "kind": "phone",
+   "ask": {
+    "q": "Where can you keep a valid copy of your Aadhaar on your phone?",
+    "a": "DigiLocker, the government’s free app."
+   },
+   "points": [
+    "DigiLocker is the government’s free app for official copies of Aadhaar, PAN, driving licence and more.",
+    "Sign in with your Aadhaar-linked mobile number and an OTP that only you enter.",
+    "Documents fetched in DigiLocker are accepted as valid copies in many offices.",
+    "Never let anyone else enter the OTP for you."
+   ],
    "action": "Install DigiLocker with a family member’s help this week."
   },
   "water-winter": {
    "title": "Health: drinking enough water in winter",
    "kind": "health",
+   "ask": {
+    "q": "Do we need less water in winter?",
+    "a": "No. We just feel less thirsty."
+   },
+   "points": [
+    "We feel less thirsty in the cold, and thirst weakens with age, so many people drink too little in winter.",
+    "Too little water can bring headaches, constipation, dizziness on standing and urine infections.",
+    "Keep a bottle in sight and sip through the morning. Warm water and soups count.",
+    "If a doctor has limited your fluids for heart or kidney reasons, follow that advice."
+   ],
    "action": "Finish your water bottle before lunch today."
   },
   "eyes-ears": {
    "title": "Health: looking after your eyes and ears",
    "kind": "health",
+   "ask": {
+    "q": "When did you last have your eyes checked?",
+    "a": "If it was over a year ago, book it this week."
+   },
+   "points": [
+    "Get your eyes checked once a year: cataract, glaucoma and the right glasses all matter for balance on stairs.",
+    "Good light on stairs and in passages helps more than people expect.",
+    "If you often ask people to repeat themselves, a hearing test is quick and painless.",
+    "Clean glasses and a working hearing aid make every conversation easier."
+   ],
    "action": "Check that the stair light in your block works, and report it if it doesn’t."
   },
   "emergency-card": {
    "title": "Your emergency card: who to call and what to say",
    "kind": "health",
+   "ask": {
+    "q": "What is India’s single emergency number?",
+    "a": "112."
+   },
+   "points": [
+    "112 is India’s single emergency number for police, fire and ambulance.",
+    "Keep a card in your wallet: name, blood group, conditions, medicines, allergies and two family numbers.",
+    "For a sudden drooping face, weak arm or slurred speech, call 112 at once and note the time. Minutes matter.",
+    "Tell the person on the phone the society name, tower and flat number clearly."
+   ],
    "action": "Add your society address to your emergency card today."
   },
   "republic-memories": {
    "title": "Republic Day: a memory from an early Republic Day",
    "kind": "memories",
+   "ask": {
+    "q": "In which year was India’s first Republic Day?",
+    "a": "1950."
+   },
+   "points": [
+    "Members share a memory: a parade watched on the radio or TV, a school function, a flag hoisting.",
+    "The leader asks the oldest member present to begin.",
+    "One minute each, so everyone who wants to can share."
+   ],
    "action": "Tell a grandchild your Republic Day memory this week."
   },
   "photos-phone": {
    "title": "Phone: taking, finding and sending photographs",
    "kind": "phone",
+   "ask": {
+    "q": "Where does your phone keep the photos you take?",
+    "a": "In the Gallery or Photos app."
+   },
+   "points": [
+    "Hold the phone steady with both hands, and tap the screen where you want it sharp before you press the button.",
+    "Find photos in the Gallery or Photos app; search by a word like ‘flower’ to find them faster.",
+    "Share a photo on WhatsApp with the paperclip or plus button, then Gallery.",
+    "Delete blurry copies to keep the phone fast."
+   ],
    "action": "Send today’s team photograph to your family."
   },
   "four-week-numbers": {
    "title": "Reading your four-week numbers",
    "kind": "club",
+   "ask": {
+    "q": "Did your chair-stand number go up?",
+    "a": "Hands up! Even one more stand is real progress."
+   },
+   "points": [
+    "Compare each number with your starting card. A gain of even one or two chair stands is real progress.",
+    "Some numbers stay the same at four weeks. Strength builds first in the nerves, then in the muscle; most of the change shows by twelve weeks.",
+    "A number that went down is usually a bad day, a cold or poor sleep. We look at the trend, not one check.",
+    "The leader uses these numbers to suggest moving up a level in some games."
+   ],
    "action": "Show your card to your family this weekend."
   },
   "memory-habits": {
    "title": "Mind: habits that help memory (names, lists, routines)",
    "kind": "mind",
+   "ask": {
+    "q": "Where are your keys right now?",
+    "a": "If you had to think, today’s tip is for you."
+   },
+   "points": [
+    "Keep keys, glasses and phone in one fixed place every time.",
+    "When you meet someone, say their name back once, and link it to something you know.",
+    "Write lists, use phone reminders, and learn one new thing every month (a song, a game, a skill).",
+    "Daily movement, good sleep and company all help the brain as well as the body."
+   ],
    "action": "Pick one fixed place for your keys tonight."
   },
   "february-plan": {
    "title": "February: new games, and the twelve-week goal",
    "kind": "club",
+   "ask": {
+    "q": "What is your twelve-week goal?",
+    "a": "Write one number you want to beat by March."
+   },
+   "points": [
+    "Star of the month and the team medals are announced.",
+    "February brings new games and the next step on the Daily Five.",
+    "The twelve-week check is in late March: everyone picks one number to improve.",
+    "Bring a friend for a free taster morning in February."
+   ],
    "action": "Write your twelve-week goal on your card."
+  }
+ },
+ "brainGames": {
+  "Antakshari": {
+   "how": [
+    "Two or four teams take turns to sing a song.",
+    "Each song must start with the last sound of the song before.",
+    "A team that can’t start within ten seconds loses the turn."
+   ],
+   "win": "Most songs sung wins.",
+   "examples": [
+    "Start with ‘Ek do teen’, then pass the ‘n’ sound on."
+   ]
+  },
+  "Tambola": {
+   "how": [
+    "Everyone gets a ticket and a pen.",
+    "The leader calls numbers with a fun rhyme.",
+    "Shout when you have early five, a line or a full house."
+   ],
+   "win": "Small prizes for early five, each line and full house.",
+   "examples": [
+    "‘Number one, Kelly’s eye!’",
+    "‘Two little ducks, 22!’",
+    "‘Top of the house, 90!’"
+   ]
+  },
+  "Quiz": {
+   "how": [
+    "Teams sit together and pick one answerer.",
+    "The leader reads a question; teams have ten seconds to agree.",
+    "Wrong answers pass to the next team for a bonus point."
+   ],
+   "win": "Most points after ten questions wins.",
+   "examples": [
+    "Which river flows through Agra? (Yamuna)",
+    "Who sang ‘Lag ja gale’? (Lata Mangeshkar)",
+    "How many players in a cricket team? (Eleven)",
+    "Capital of Kerala? (Thiruvananthapuram)"
+   ]
+  },
+  "Finish the proverb": {
+   "how": [
+    "The leader says the first half of a proverb.",
+    "The first team to finish it scores a point.",
+    "Bonus point for the English version."
+   ],
+   "win": "Most proverbs finished wins.",
+   "examples": [
+    "‘Ab pachhtaye hot kya…’ (jab chidiya chug gayi khet)",
+    "‘Door ke dhol…’ (suhavne)",
+    "‘An apple a day…’ (keeps the doctor away)"
+   ]
+  },
+  "Memory tray": {
+   "how": [
+    "The leader shows a tray of objects for thirty seconds, then covers it.",
+    "Each team writes down every object it remembers.",
+    "Uncover and count together."
+   ],
+   "win": "Most objects remembered wins.",
+   "examples": [
+    "Spoon, key, comb, coin, pen, bangle, lemon, button, glasses, ribbon, bottle cap, matchbox, rubber band, stamp, toothbrush"
+   ]
+  },
+  "Name the film": {
+   "how": [
+    "The leader plays or says a song line or a famous dialogue.",
+    "Teams have ten seconds to name the film.",
+    "Bonus point for the year or the hero."
+   ],
+   "win": "Most films named wins.",
+   "examples": [
+    "‘Mere paas maa hai’ (Deewar)",
+    "‘Kitne aadmi the?’ (Sholay)",
+    "‘Pushpa, I hate tears’ (Amar Prem)"
+   ]
+  },
+  "Two truths": {
+   "how": [
+    "Each person says three things about themselves: two true, one made up.",
+    "The group votes on which one is made up.",
+    "Then the truth is revealed."
+   ],
+   "win": "Everyone wins: you learn something new about your neighbours.",
+   "examples": [
+    "‘I have flown in a helicopter, I can milk a cow, I have met Amitabh Bachchan.’"
+   ]
+  },
+  "Word chain": {
+   "how": [
+    "Sit in a circle. The first person names one item in today’s category.",
+    "The next person names one starting with the last letter.",
+    "Ten seconds each. Stuck? Pass, and you’re still in."
+   ],
+   "win": "The longest chain wins a round of applause.",
+   "examples": [
+    "Cities: Delhi, Indore, Ernakulam, Mumbai, Imphal…",
+    "Foods: Dal, Laddoo, Upma, Aloo…"
+   ]
+  },
+  "Mental maths": {
+   "how": [
+    "The leader reads a short shopping or bill story.",
+    "Teams work out the total without paper.",
+    "First correct answer scores."
+   ],
+   "win": "Most correct answers wins.",
+   "examples": [
+    "2 kg tomatoes at ₹40 and 1 kg onions at ₹35: total? (₹115)",
+    "₹500 note for a ₹287 bill: change? (₹213)"
+   ]
+  },
+  "Twenty questions": {
+   "how": [
+    "The leader thinks of a famous person, place or thing.",
+    "Teams take turns to ask yes-or-no questions.",
+    "Twenty questions in all; a team may guess on its turn."
+   ],
+   "win": "The team that guesses right wins.",
+   "examples": [
+    "Taj Mahal, Lata Mangeshkar, a pressure cooker, the Ambassador car"
+   ]
+  },
+  "Lohri songs": {
+   "how": [
+    "Teams take turns to sing a line of a Lohri or Punjabi folk song.",
+    "Everyone claps along.",
+    "A team that can’t sing within ten seconds passes."
+   ],
+   "win": "The team with the most songs wins, and everyone gets rewri.",
+   "examples": [
+    "‘Sundar mundriye ho!’"
+   ]
+  },
+  "Story chain": {
+   "how": [
+    "The leader starts a story with one sentence.",
+    "Each person adds one sentence in turn.",
+    "The last person must end the story."
+   ],
+   "win": "Everyone wins if the story makes the room laugh.",
+   "examples": [
+    "‘One morning, Sharma ji’s scooter would not start…’"
+   ]
+  },
+  "Spot the difference": {
+   "how": [
+    "Teams get two nearly identical pictures.",
+    "Circle every difference you find in two minutes.",
+    "Count together."
+   ],
+   "win": "Most differences found wins.",
+   "examples": [
+    "Print two pictures from any free spot-the-difference puzzle book."
+   ]
+  },
+  "Finish the song line": {
+   "how": [
+    "The leader sings the first half of a famous line.",
+    "The first team to sing the rest scores.",
+    "Everyone sings the full line together."
+   ],
+   "win": "Most lines finished wins.",
+   "examples": [
+    "‘Ek ladki ko dekha toh…’ (aisa laga)",
+    "‘Yeh dosti…’ (hum nahin todenge)"
+   ]
+  },
+  "Group photograph": {
+   "how": [
+    "Everyone gathers by team colour.",
+    "The leader counts down: ‘Three, two, one: Raunak!’",
+    "Photos shared only with everyone’s consent."
+   ],
+   "win": "A memory for the wall.",
+   "examples": []
+  },
+  "Medals": {
+   "how": [
+    "Team medals are announced from fourth to first.",
+    "The star of the month is named and cheered.",
+    "A group photograph with families."
+   ],
+   "win": "Everyone who came all month gets a star.",
+   "examples": []
   }
  }
 };

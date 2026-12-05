@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Scarf juggling",
+  "hook": "Learn to juggle with floating scarves. Yes, you can!",
   "summary": "Learn to juggle with light scarves that float down slowly. Learning a new skill like this is good for the brain at any age.",
+  "setup": "Two or three light scarves per player.",
+  "energy": {
+    "music": "Light, cheerful music",
+    "call": "“Throw… catch… throw… catch!”",
+    "twist": "Try three scarves when two feel easy."
+  },
   "focus": [
     "coordination",
     "mind",
@@ -16,7 +23,7 @@
   "levels": {
     "active": {
       "title": "Two, then three scarves",
-      "art": "relayStand",
+      "art": "scarfJuggle",
       "steps": [
         "Throw one scarf up across your body and catch it with the other hand.",
         "Then two scarves: throw the first, and as it peaks, throw the second.",
@@ -26,7 +33,7 @@
     },
     "steady": {
       "title": "One, then two scarves at the chair",
-      "art": "relayStand",
+      "art": "scarfJuggle",
       "steps": [
         "Stand in front of your chair.",
         "Throw one scarf across and catch it with the other hand.",
@@ -37,7 +44,7 @@
     },
     "gentle": {
       "title": "Seated, one or two scarves",
-      "art": "relaySeat",
+      "art": "scarfJuggle",
       "steps": [
         "Sit tall, away from the chair back.",
         "Throw a scarf up and catch it with the same hand, then the other hand.",

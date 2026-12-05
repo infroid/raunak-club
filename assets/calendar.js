@@ -66,14 +66,71 @@
     return `<li class="slot"><span class="slot-time">${clock(PLAN.slots[i])}</span><div><strong>${esc(title)}</strong><p>${body}</p></div></li>`;
   }
 
-  /* The Daily Five: the same five moves every morning, a little harder each week. */
+  /* ---------- The day, as a lively programme of six parts ---------- */
+  const lv = () => AV.level;
+  const LVN = () => AV.levels.find((l) => l.id === lv()).name;
+  const fig = (key) => (key ? `<figure class="pfig">${FIG(key)}</figure>` : "");
+  const steps = (list) => `<ol class="big-steps">${list.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>`;
+  const energy = (e) => `<ul class="energy">
+      <li><span aria-hidden="true">🎵</span><span><strong>Music</strong> ${esc(e.music)}</span></li>
+      <li><span aria-hidden="true">📣</span><span><strong>Leader calls</strong> ${esc(e.call)}</span></li>
+      ${e.twist ? `<li><span aria-hidden="true">✨</span><span><strong>Twist</strong> ${esc(e.twist)}</span></li>` : ""}
+    </ul>`;
+  const lvTag = (v) => `<p class="lvl-tag lvl--${lv()}"><strong>${esc(LVN())}</strong> ${esc(v.title)}</p>`;
+
+  function part(i, ico, title, mins, body, cls = "") {
+    return `<li class="prog-card ${cls}">
+      <div class="prog-head"><span class="prog-ico" aria-hidden="true">${ico}</span>
+        <div><span class="prog-time">${clock(PLAN.slots[i])}</span><h3>${esc(title)}</h3></div>
+        <span class="prog-min">${mins} min</span></div>
+      ${body}
+    </li>`;
+  }
+
+  function activityBlock(a, extra = "") {
+    const v = a.levels[lv()];
+    return `<p class="prog-name">${esc(a.name)}</p>
+      <p class="prog-hook">${esc(a.hook)}</p>
+      <div class="prog-body">${fig(v.art)}<div>${lvTag(v)}${steps(v.steps)}<p class="dose">⏱ ${esc(v.dose)}</p></div></div>
+      ${extra}${energy(a.energy)}
+      <p class="small"><a href="activities.html#${a.id}">All three levels and safety notes</a></p>`;
+  }
+
   function dailyFive(stageId) {
     const D = LIBRARY.dailyFive;
-    const lv = AV.level;
     const st = D.stages[stageId];
-    return `<strong>Daily Five: ${esc(st.name)}</strong>
-      <p>${esc(st.plain)} <span class="lvl-tag lvl--${lv}">${esc(st.dose[lv])}</span></p>
-      <ol class="how how--brief">${D.moves.map((m) => `<li><strong>${esc(m.name)}.</strong> ${esc(m.levels[lv])} <em>${esc(m.why)}</em></li>`).join("")}</ol>`;
+    return `<p class="prog-name">This week: ${esc(st.name)}</p>
+      <p class="prog-hook">Five moves, five minutes, every morning. This is where the strength comes from.</p>
+      <p class="dose-banner"><span class="lvl-tag lvl--${lv()}"><strong>${esc(LVN())}</strong></span> ${esc(st.dose[lv()])}</p>
+      <ol class="five">${D.moves.map((m, i) => `<li><span class="five-n">${i + 1}</span>${FIG(m.art)}<strong>${esc(m.name)}</strong><span>${esc(m.levels[lv()])}</span><em>${esc(m.why)}</em></li>`).join("")}</ol>`;
+  }
+
+  function contestBlock(g) {
+    const v = g.levels[lv()];
+    return `<div class="contest-card">
+      <p class="prog-name">${esc(g.name)}</p>
+      <p class="prog-hook">${esc(g.hook)}</p>
+      <div class="prog-body">${fig(v.art)}<div>
+        <p class="setup"><strong>Set-up:</strong> ${esc(g.setup)}</p>
+        <p class="win-line"><strong>🏆 How your team wins:</strong> ${esc(g.contest.play)}</p>
+      </div></div>
+      <div class="your-turn">${lvTag(v)}${steps(v.steps)}<p class="dose">⏱ ${esc(v.dose)}${v.score ? ` <strong>Points:</strong> ${esc(v.score)}` : ""}</p></div>
+      ${energy(g.energy)}
+      <details class="more"><summary>Umpires and safety</summary><p><strong>Who keeps it fair:</strong> ${esc(g.contest.fair)}</p><p><strong>Take care:</strong> ${esc(g.safety)} Calling a rest never costs a point.</p><p><strong>Kit:</strong> ${esc(g.kit.join("; "))}</p></details>
+      <p class="small"><a href="activities.html#${g.id}">Full card with all three levels</a></p>
+    </div>`;
+  }
+
+  function gyanBlock(day) {
+    const G = LIBRARY.gyan[day.gyan];
+    const key = Object.keys(LIBRARY.brainGames).find((k) => day.brain.startsWith(k));
+    const bg = LIBRARY.brainGames[key];
+    return `<div class="ask"><p><strong>Hands up!</strong> ${esc(G.ask.q)}</p><details><summary>Show the answer</summary><p>${esc(G.ask.a)}</p></details></div>
+      <p class="prog-name">${esc(G.title)}</p>
+      <ul class="points">${G.points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+      <p class="action"><strong>Your one thing to do today:</strong> ${esc(G.action)}</p>
+      <div class="brain"><p class="prog-name">🧠 ${esc(day.brain)}</p>${steps(bg.how)}<p><strong>Win:</strong> ${esc(bg.win)}</p>
+      ${bg.examples.length ? `<details class="more"><summary>Examples for the leader</summary><ul>${bg.examples.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details>` : ""}</div>`;
   }
 
   function renderDay() {
@@ -83,29 +140,35 @@
     const idx = days.indexOf(day);
     const prev = days[idx - 1];
     const next = days[idx + 1];
-    const teams = g.contest.teams === 2 ? "two teams" : "four teams";
+    const teams = g.contest.teams === 2 ? 2 : 4;
     const tag = day.phase === "trial" ? "Free trial week" : `January, week ${day.w}: ${wk.name}`;
+    const checkDay = day.game === "know-your-numbers";
+    const cheers = PLAN.teams.slice(0, teams === 2 ? 2 : 4).map((t) =>
+      `<li style="--team:${PLAN.cheers[t].colour}"><strong>${esc(t)}</strong><span>“${esc(PLAN.cheers[t].cheer)}”</span></li>`).join("");
+    const chat = PLAN.chats[idx % PLAN.chats.length];
 
     $("#day").innerHTML = `
       <p class="week-tag">${esc(tag)}</p>${day.label ? ` <p class="week-tag week-tag--hot">${esc(day.label)}</p>` : ""}
       <h2 tabindex="-1" id="day-title">${longDate(day.date)}</h2>
       <p class="week-note">${esc(batch.name)}, ${clock(0)} to ${clock(PLAN.minutes)}. ${esc(wk.note)}</p>
-      <p class="day-win"><strong>Today trains:</strong> ${esc(PLAN.themes[day.theme].name)}<br><strong>Everyday win:</strong> ${esc(day.win)}</p>
-      <div class="day-level"><p>Showing every part of the morning for</p>${AV.levelSwitch("Show the morning for")}</div>
+      <div class="today-win"><span>Today’s everyday win</span><strong>${esc(day.win)}</strong><em>Today trains: ${esc(PLAN.themes[day.theme].name)}</em></div>
+      <div class="day-level"><p>Show every part of the morning for</p>${AV.levelSwitch("Show the morning for")}</div>
 
-      <ol class="slots">
-        ${slot(0, "Namaste and team draw", `${esc(day.open)}. Then everyone draws a ribbon from the bag, level by level: today’s ${teams}. Each team picks a captain and an umpire.`)}
-        <li class="slot"><span class="slot-time">${clock(PLAN.slots[1])}</span><div>${AV.brief(ACT[day.warm])}</div></li>
-        ${day.game === "know-your-numbers" ? "" : `<li class="slot"><span class="slot-time">${clock(PLAN.slots[2] - LIBRARY.dailyFive.minutes)}</span><div>${dailyFive(wk.stage)}</div></li>`}
+      <ol class="prog">
+        ${part(0, "🙏", "Namaste and team draw", 10, `
+          <p class="prog-hook">${esc(day.open)}.</p>
+          ${steps([`Pick a ribbon from your level’s bag. Its colour is your team today: ${teams} teams.`, "Find your team-mates and choose a captain and an umpire.", "Shout your team cheer, loud!"])}
+          <ul class="cheers">${cheers}</ul>`)}
+        ${part(1, "🎵", "Warm-up game", 10, activityBlock(ACT[day.warm]))}
+        ${checkDay ? "" : part(1, "💪", "Daily Five", 5, dailyFive(wk.stage), "prog--five").replace(clock(PLAN.slots[1]), clock(PLAN.slots[2] - LIBRARY.dailyFive.minutes))}
+        ${part(2, "🏆", "Team contest", 20, contestBlock(g), "prog--contest")}
+        ${part(3, "💬", "Gupshup and rest", 15, `
+          ${steps(["Scores go up on the board. Cheer the leaders!", "Water and a sit-down.", "Today’s question for your table:"])}
+          <p class="chat">“${esc(chat)}”</p>`)}
+        ${part(4, "🌿", "Breathe and stretch", 15, activityBlock(ACT[day.cool]))}
+        ${part(5, "💡", "Gyan and brain game", 15, gyanBlock(day), "prog--gyan")}
       </ol>
-
-      ${AV.detail(g, { time: `${clock(PLAN.slots[2])} to ${clock(PLAN.slots[3])}, today’s contest`, link: true, compact: true })}
-
-      <ol class="slots">
-        ${slot(3, "Gupshup and rest", "Scores go up on the board. A water break and time to talk.")}
-        <li class="slot"><span class="slot-time">${clock(PLAN.slots[4])}</span><div>${AV.brief(ACT[day.cool])}</div></li>
-        ${slot(5, "Gyan of the day", `${esc(LIBRARY.gyan[day.gyan].title)}. Then: ${esc(day.brain.charAt(0).toLowerCase() + day.brain.slice(1))}. Each umpire awards one fair-play star to a rival.`)}
-      </ol>
+      <p class="small">Every rival umpire gives one fair-play star before everyone goes home.</p>
 
       <div class="day-nav">
         ${prev ? `<button type="button" class="btn btn--plain" data-go="${prev.date}">Previous: ${shortDate(prev.date)}</button>` : "<span></span>"}
@@ -113,6 +176,7 @@
       </div>`;
 
     document.querySelectorAll("#day [data-go]").forEach((b) => b.addEventListener("click", () => select(b.dataset.go, true)));
+    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelectorAll("#day svg").forEach((s) => s.pauseAnimations && s.pauseAnimations());
 
     document.querySelectorAll(".day-btn").forEach((b) => {
       const on = b.dataset.date === current;

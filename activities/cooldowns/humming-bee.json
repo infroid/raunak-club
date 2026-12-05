@@ -1,7 +1,13 @@
 {
   "$schema": "../schema.json",
   "name": "Humming-bee breath",
+  "hook": "Hum like a bee and feel your whole head buzz.",
   "summary": "Bhramari: a long humming out-breath that slows the heart and settles the mind.",
+  "setup": "Everyone seated, eyes closed.",
+  "energy": {
+    "music": "No music: just the hum",
+    "call": "“Breathe in… and hummm…”"
+  },
   "focus": [
     "breathing",
     "relaxation",
@@ -12,6 +18,7 @@
   "levels": {
     "active": {
       "title": "Bhramari, then back stretches",
+      "art": "hum",
       "steps": [
         "Sit tall, eyes closed. Breathe in through the nose.",
         "Hum softly like a bee as you breathe out, as long as is comfortable.",
@@ -21,6 +28,7 @@
     },
     "steady": {
       "title": "Bhramari, then chair stretches",
+      "art": "hum",
       "steps": [
         "Sit tall and hum on the out-breath, five rounds.",
         "Seated: lean forward gently over your knees to stretch the back.",
@@ -30,6 +38,7 @@
     },
     "gentle": {
       "title": "Bhramari, seated",
+      "art": "hum",
       "steps": [
         "Sit back in the chair, eyes closed if comfortable.",
         "Hum softly on the out-breath, five rounds.",

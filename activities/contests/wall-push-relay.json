@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Wall push-up relay",
+  "hook": "Push the wall, tag your team-mate, keep the relay going!",
   "summary": "Chest, arm and upper-back strength for pushing doors and getting up from bed.",
+  "setup": "A clear wall with one space per team.",
+  "energy": {
+    "music": "Upbeat music",
+    "call": "“Push! … Tag!”",
+    "twist": "Final set: the whole team pushes together."
+  },
   "focus": [
     "strength"
   ],

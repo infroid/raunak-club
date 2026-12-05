@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Target toss",
+  "hook": "Aim for the far bucket: three points! Who has the best aim?",
   "summary": "Aim, trunk control and shifting weight without losing balance.",
+  "setup": "Three buckets at two, three and four metres from the throwing lines.",
+  "energy": {
+    "music": "Cheerful music",
+    "call": "“Aim… toss!”",
+    "twist": "Last throw: use your other hand."
+  },
   "focus": [
     "coordination",
     "balance"

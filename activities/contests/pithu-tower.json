@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Pithu tower",
+  "hook": "Knock the cup tower down, then race to build it again!",
   "summary": "The old street game of pithu, rebuilt for a clubhouse: knock the tower down, then rebuild it as a team.",
+  "setup": "A table with a tower of ten cups for each team. A throwing line three metres away.",
+  "energy": {
+    "music": "Lively music",
+    "call": "“Aim… throw!”",
+    "twist": "Last two minutes: build the tower one cup taller."
+  },
   "focus": [
     "coordination",
     "balance",
@@ -21,7 +28,7 @@
   "levels": {
     "active": {
       "title": "Throw from three metres, then rebuild",
-      "art": "tossStand",
+      "art": "pithu",
       "steps": [
         "Throw underarm from the far line, three metres from the table.",
         "After the tower falls, walk to the table and rebuild your share of cups.",
@@ -34,7 +41,7 @@
     },
     "steady": {
       "title": "Throw from two metres, rebuild standing",
-      "art": "tossStand",
+      "art": "pithu",
       "steps": [
         "Throw underarm from the middle line, with a chair beside you.",
         "Rebuild at the table with one hand on the table edge if you like.",

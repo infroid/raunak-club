@@ -38,7 +38,7 @@
     if (filter.type !== "all" && a.type !== filter.type) return false;
     if (filter.focus !== "all" && !a.focus.includes(filter.focus)) return false;
     if (filter.q) {
-      const hay = [a.name, a.summary, ...a.kit, ...Object.values(a.levels).flatMap((v) => [v.title, ...v.steps])].join(" ").toLowerCase();
+      const hay = [a.name, a.hook, a.summary, ...a.kit, ...Object.values(a.levels).flatMap((v) => [v.title, ...v.steps])].join(" ").toLowerCase();
       if (!filter.q.split(/\s+/).every((w) => hay.includes(w))) return false;
     }
     return true;
@@ -53,7 +53,7 @@
         <div class="act-card-body">
           <p class="act-card-kind">${esc(type.name)}${a.dates.length ? ` · ${a.dates.length} morning${a.dates.length > 1 ? "s" : ""}` : ""}</p>
           <h3>${esc(a.name)}</h3>
-          <p>${esc(a.summary)}</p>
+          <p class="act-card-hook">${esc(a.hook)}</p>
           <p class="lvl-tag lvl--${AV.level}"><strong>${esc(LIBRARY.levels.find((l) => l.id === AV.level).name)}</strong> ${esc(v.title)}</p>
           <p class="chips">${AV.chips(a)}</p>
         </div>

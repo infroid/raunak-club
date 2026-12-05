@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Dance-off",
+  "hook": "Learn four moves, then dance them better than the other team!",
   "summary": "Twenty minutes of dancing: good exercise that feels like fun.",
+  "setup": "Two teams face each other with space to step. Chairs behind for seated dancers.",
+  "energy": {
+    "music": "Festive Bollywood hits from the 70s and 80s",
+    "call": "“Five, six, seven, eight!”",
+    "twist": "Each team adds one move of its own for the final."
+  },
   "focus": [
     "stamina",
     "coordination",

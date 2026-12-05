@@ -25,6 +25,33 @@ const PLAN = {
 
   teams: ["Genda", "Mor", "Gulab", "Neem"],
 
+  /* Each team's colour and cheer, shouted after the draw and after every win. */
+  cheers: {
+    Genda: { colour: "#f2a900", cheer: "Genda! Genda! Always blooming!" },
+    Mor: { colour: "#1f6f8b", cheer: "Mor! Mor! Dance some more!" },
+    Gulab: { colour: "#c2185b", cheer: "Gulab! Gulab! Simply lajawab!" },
+    Neem: { colour: "#2e7d4f", cheer: "Neem! Neem! Strongest team!" },
+  },
+
+  /* Gupshup starters: the leader reads one during the rest, so the quiet ones get talking too.
+     The plan page picks one per morning in turn. */
+  chats: [
+    "What did you have for breakfast as a child?",
+    "Which was the first film you saw in a cinema hall?",
+    "Which place in India would you love to visit again?",
+    "What was your first job, and your first salary?",
+    "Which song always makes you want to dance?",
+    "What is one thing you learnt this year?",
+    "Who was your favourite teacher, and why?",
+    "What game did you play most as a child?",
+    "Which festival food can you not resist?",
+    "What advice would you give your 20-year-old self?",
+    "Which old shop or market do you miss the most?",
+    "What was the best gift you ever received?",
+    "Which cricket match do you still remember?",
+    "What is your favourite winter memory?",
+  ],
+
   phases: {
     trial: { name: "Free trial week", dates: "25 to 31 December", note: "Free for everyone, every day including Sunday. Each session has 20 seats, and enrolled members get priority." },
     jan: { name: "January", dates: "1 to 30 January", note: "The club begins. Monday to Saturday; Sundays are rest days." },

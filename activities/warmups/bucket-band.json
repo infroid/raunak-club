@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Bucket band",
+  "hook": "Be the band! Copy the leader’s rhythm on your bucket.",
   "summary": "Drum on upturned buckets in call and response: rhythm, shoulder movement and a team sound.",
+  "setup": "An upturned bucket on a chair for each player, two wooden spoons.",
+  "energy": {
+    "music": "The buckets!",
+    "call": "“Dhum, dhum, ta!” then everyone plays it back",
+    "twist": "Teams take turns to invent a rhythm for the others."
+  },
   "focus": [
     "coordination",
     "mobility",
@@ -15,7 +22,7 @@
   "levels": {
     "active": {
       "title": "Standing drummer",
-      "art": "pressStand",
+      "art": "drumSeat",
       "steps": [
         "Stand with the bucket on a chair in front of you.",
         "The leader plays a short rhythm; everyone plays it back.",
@@ -25,7 +32,7 @@
     },
     "steady": {
       "title": "Standing at the bucket",
-      "art": "pressStand",
+      "art": "drumSeat",
       "steps": [
         "Stand with the bucket on a chair in front of you, feet still.",
         "Play back each rhythm, using both arms.",
@@ -35,7 +42,7 @@
     },
     "gentle": {
       "title": "Seated drummer",
-      "art": "pressSeat",
+      "art": "drumSeat",
       "steps": [
         "Sit with the bucket between your feet or on a stool in front of you.",
         "Play back each rhythm.",

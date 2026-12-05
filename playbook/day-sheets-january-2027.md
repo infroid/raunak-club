@@ -27,6 +27,8 @@ Print one morning per page. Timings are minutes after the batch start (see asset
 
 ### Warm-up: Name and a move
 
+**Say it with energy:** “Say your name and add a move. Can everyone remember them all?” Music: No music, lots of laughter.
+
 - **Active: Standing circle.** Ten minutes, about two rounds of the circle.
    1. Stand in a circle, a chair behind you.
    2. Say your name and add a move: a reach, a march, a side step.
@@ -52,8 +54,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Pass-it-on relay
 
+**Say it with energy:** “Over your head, down the line and back. Don’t drop the ball!”
+
 Shoulder reach and trunk rotation, with team spirit. 4 teams.
 
+- **Set-up:** Each team in a line, a chair behind every player.
+- **Music:** Fast, fun music. **Call:** “Over!” then “Twist!”. **Twist:** Last race: overhead, then twist, then overhead.
 - **How a team wins:** The ball travels down the line and back. Every player has a chair behind them; Gentle players sit, the others stand. Three races. A dropped ball restarts from the player who dropped it.
 - **Umpires:** A rival umpire walks the line and checks that every player handles the ball.
 
@@ -79,6 +85,8 @@ Shoulder reach and trunk rotation, with team spirit. 4 teams.
 
 ### Breathe and stretch: Smell the rose, blow the candle
 
+“Smell the rose, then blow the candle gently. Feel the breath slow down.” Music: Soft music.
+
 - **Active: Breath, then standing stretches.** Ten breaths, then each stretch held for 20 seconds.
    1. Breathe in through the nose for two counts, as if smelling a rose.
    2. Breathe out through pursed lips for four counts, as if blowing a candle so it flickers but doesn’t go out.
@@ -96,6 +104,8 @@ Shoulder reach and trunk rotation, with team spirit. 4 teams.
 
 ### Gyan: How teams, umpires and stars work
 
+**Open with a show of hands:** Who umpires your team? *(Answer: A rival team’s umpire. That is why the scores are fair.)*
+
 - Ribbons are drawn level by level, so every team has a fair share of Active, Steady and Gentle players.
 - Each team names a captain and an umpire. Umpires judge a rival team, never their own, and their word is final.
 - Stars on the wall chart: one for coming, one for a personal best, one for fair play.
@@ -105,7 +115,15 @@ Shoulder reach and trunk rotation, with team spirit. 4 teams.
 
 ### Brain game: Two truths about me
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Each person says three things about themselves: two true, one made up.
+2. The group votes on which one is made up.
+3. Then the truth is revealed.
+
+**Win:** Everyone wins: you learn something new about your neighbours.
+
+**Ready examples:** ‘I have flown in a helicopter, I can milk a cow, I have met Amitabh Bachchan.’
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -135,6 +153,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Keep it up
 
+**Say it with energy:** “Keep the balloon in the air with your partner for thirty counts!” Music: Bouncy music.
+
 - **Active: Standing pairs.** Ten minutes, changing partners twice.
    1. In pairs, standing an arm’s length apart.
    2. Keep one balloon in the air together for a count of thirty.
@@ -150,8 +170,12 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Team contest: Know your numbers
 
+**Say it with energy:** “Your four numbers today. Beat them in four weeks!”
+
 Four quick checks of leg strength, balance, walking and grip, the same way every time, so you can see your own progress at 4 and 12 weeks. 4 teams.
 
+- **Set-up:** Four stations round the room: chair stand, balance, get up and go, grip.
+- **Music:** Calm music while teams move round. **Call:** “Your only rival is your last number!”. **Twist:** Every member gets their card the same morning.
 - **How a team wins:** Teams move round the four stations together, about five minutes at each. Every member who completes all four checks with good form scores a point for the team. On retest days, every member who matches or beats a starting number scores one more point per number. Nobody is compared with a neighbour.
 - **Umpires:** The same trained assistant runs the same station on every test day and reads the same words from the card. A rival team writes the numbers on the card.
 
@@ -177,6 +201,8 @@ Four quick checks of leg strength, balance, walking and grip, the same way every
 
 ### Breathe and stretch: Laughter yoga
 
+“Laugh for no reason. It turns into real laughter in seconds!” Music: Light music.
+
 - **Active: Laughing walk-about.** Three minutes of laughter, two of breathing.
    1. Walk slowly round the room greeting people with a laugh instead of a namaste.
    2. Try the ‘milkshake’ and the ‘lion’ laughs.
@@ -194,6 +220,8 @@ Four quick checks of leg strength, balance, walking and grip, the same way every
 
 ### Gyan: Your starting card: what each number means
 
+**Open with a show of hands:** Who is your only rival on the numbers card? *(Answer: You: your own last number.)*
+
 - Your numbers are your own starting line, not a pass or a fail.
 - Chair stands: for people over 60, published averages range from about 10 to 19 depending on age and sex. Over 50 and under 60, simply beat your own number.
 - Balance: holding the heel-to-toe stand for 10 seconds is a good sign. If you can’t yet, it is the first thing we will build.
@@ -203,7 +231,15 @@ Four quick checks of leg strength, balance, walking and grip, the same way every
 
 ### Brain game: Antakshari, first round
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Two or four teams take turns to sing a song.
+2. Each song must start with the last sound of the song before.
+3. A team that can’t start within ten seconds loses the turn.
+
+**Win:** Most songs sung wins.
+
+**Ready examples:** Start with ‘Ek do teen’, then pass the ‘n’ sound on.
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -234,6 +270,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Musical march
 
+**Say it with energy:** “March to the music, freeze when it stops!” Music: Old Hindi film songs.
+
 - **Active: Knees-high march.** Two songs, building from slow to brisk.
    1. March on the spot, knees high, arms swinging.
    2. When the music stops, freeze like a statue for three counts.
@@ -259,8 +297,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps. **Monday
 
 ### Team contest: Chair-rise count
 
+**Say it with energy:** “How many times can you stand up in 30 seconds? Beat your own best!”
+
 Thigh strength for stairs, low sofas and getting out of a car. 4 teams.
 
+- **Set-up:** One sturdy chair per player, back against the wall. A partner from a rival team counts.
+- **Music:** A countdown drum roll before each round. **Call:** “Three, two, one… Go!” and “Stop!” at 30 seconds. **Twist:** Second round: can the whole team beat its first total?
 - **How a team wins:** Each player does the test for their own level. Reaching your level’s target scores three points for your team, and beating your own best scores two more. Team totals go on the board.
 - **Umpires:** The rival team’s umpire counts for you, and counts only a full stand followed by a controlled sit.
 
@@ -286,6 +328,8 @@ Thigh strength for stairs, low sofas and getting out of a car. 4 teams.
 
 ### Breathe and stretch: Long stretch
 
+“Eight slow stretches. Hold each one, breathe, and ease further.” Music: Slow, quiet music.
+
 - **Active: Standing and seated mix.** Eight stretches, each held for 20 to 30 seconds.
    1. Standing: calf stretch at the wall, hip-flexor stretch in a split stance holding the chair, side bend.
    2. Seated: hamstrings, chest, upper back, neck, wrists.
@@ -303,6 +347,8 @@ Thigh strength for stairs, low sofas and getting out of a car. 4 teams.
 
 ### Gyan: Health: why leg strength matters more after fifty
 
+**Open with a show of hands:** Does walking build strong thighs? *(Answer: Walking is great for the heart, but sit-to-stands build the thighs.)*
+
 - Muscle strength drops slowly every year after fifty, unless the muscles are used against some effort.
 - Strong thighs make stairs, low sofas, toilets and cars easy. That is independence.
 - Walking alone keeps the heart healthy but does little for thigh strength. Sit-to-stands do.
@@ -312,7 +358,15 @@ Thigh strength for stairs, low sofas and getting out of a car. 4 teams.
 
 ### Brain game: Word chain: cities of India
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Sit in a circle. The first person names one item in today’s category.
+2. The next person names one starting with the last letter.
+3. Ten seconds each. Stuck? Pass, and you’re still in.
+
+**Win:** The longest chain wins a round of applause.
+
+**Ready examples:** Cities: Delhi, Indore, Ernakulam, Mumbai, Imphal… · Foods: Dal, Laddoo, Upma, Aloo…
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -340,6 +394,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Mirror me
 
+**Say it with energy:** “Be your partner’s mirror! Copy every slow move.” Music: Slow instrumental music.
+
 - **Active: Standing pairs.** Ten minutes.
    1. In pairs, standing face to face.
    2. One leads slow reaches, side bends and knee bends; the other mirrors.
@@ -365,8 +421,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Statue
 
+**Say it with energy:** “Freeze like a statue! The steadiest player scores ten.”
+
 Standing balance, the skill that stops a stumble becoming a fall. 4 teams.
 
+- **Set-up:** A sturdy chair for each player. A rival holds the stopwatch.
+- **Music:** Music plays… then stops!. **Call:** “Freeze!”. **Twist:** Last round: who can hold the statue for 40 seconds?
 - **How a team wins:** One player from each team, all on the same level, holds a statue at the same moment. Each hold is scored out of ten, and team totals decide it.
 - **Umpires:** A rival umpire holds the stopwatch and stops it the moment a foot moves or a hand grips the chair.
 
@@ -392,6 +452,8 @@ Standing balance, the skill that stops a stumble becoming a fall. 4 teams.
 
 ### Breathe and stretch: Anulom vilom
 
+“Calm the breath: in on one side, out on the other.” Music: Soft flute music.
+
 - **Active: Breath, then standing stretches.** Three minutes of breathing, then each stretch held for 20 seconds, twice.
    1. Seated: close the right nostril with the thumb, breathe in through the left; close the left, breathe out through the right. Then the other way.
    2. Breathe slowly, about four counts in and six out. Never hold the breath.
@@ -409,6 +471,8 @@ Standing balance, the skill that stops a stumble becoming a fall. 4 teams.
 
 ### Gyan: Phone: paying by UPI safely
 
+**Open with a show of hands:** True or false: you need your UPI PIN to receive money. *(Answer: False. A PIN only ever sends money out.)*
+
 - You enter your UPI PIN only to pay money. Never to receive it. A ‘collect request’ that asks for your PIN takes money out.
 - Check the name that appears before you pay. If it isn’t who you expect, stop.
 - Never scan a QR code to receive a refund or a prize.
@@ -418,7 +482,15 @@ Standing balance, the skill that stops a stumble becoming a fall. 4 teams.
 
 ### Brain game: Finish the proverb
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. The leader says the first half of a proverb.
+2. The first team to finish it scores a point.
+3. Bonus point for the English version.
+
+**Win:** Most proverbs finished wins.
+
+**Ready examples:** ‘Ab pachhtaye hot kya…’ (jab chidiya chug gayi khet) · ‘Door ke dhol…’ (suhavne) · ‘An apple a day…’ (keeps the doctor away)
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -446,6 +518,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Dupatta waves
 
+**Say it with energy:** “Make big rainbows with your dupatta. Wake up those shoulders!” Music: Flowing old film songs.
+
 - **Active: Standing waves.** Ten minutes, to music.
    1. Standing, feet wide: wave a scarf in big circles.
    2. Then figures of eight, then overhead rainbows.
@@ -471,8 +545,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Bottle beat battle
 
+**Say it with energy:** “Lift your bottles to the beat. The team that moves as one wins!”
+
 Arm and shoulder strength for lifting a pressure cooker, a shopping bag or a grandchild. 2 teams.
 
+- **Set-up:** Two teams in two lines, facing each other. Bottles on the chair seat.
+- **Music:** A steady song with a clear beat, like ‘Ek Do Teen’. **Call:** “Up, two! Down, two!”. **Twist:** Final song: the leader speeds up for one verse.
 - **How a team wins:** Two teams lift in time to the same song: up for two beats, down for two. The team that stays together on the beat wins the round. Best of three songs. Every level lifts to the same beat, so everyone counts.
 - **Umpires:** Each team’s umpire watches the rival team and calls anyone who races ahead of the beat or swings the bottles.
 
@@ -498,6 +576,8 @@ Arm and shoulder strength for lifting a pressure cooker, a shopping bag or a gra
 
 ### Breathe and stretch: Smell the rose, blow the candle
 
+“Smell the rose, then blow the candle gently. Feel the breath slow down.” Music: Soft music.
+
 - **Active: Breath, then standing stretches.** Ten breaths, then each stretch held for 20 seconds.
    1. Breathe in through the nose for two counts, as if smelling a rose.
    2. Breathe out through pursed lips for four counts, as if blowing a candle so it flickers but doesn’t go out.
@@ -515,6 +595,8 @@ Arm and shoulder strength for lifting a pressure cooker, a shopping bag or a gra
 
 ### Gyan: Health: knees in the cold, and what helps
 
+**Open with a show of hands:** Cold, stiff knees: rest them all day, or move them gently? *(Answer: Move them gently. Rest makes them stiffer.)*
+
 - Many people feel stiffer knees in winter. Gentle movement is usually better than resting them all day.
 - Warm up before you climb stairs or walk: ankle circles and knee bends while seated.
 - Strong thigh muscles take load off the knee joint. That is why we do sit-to-stands daily.
@@ -524,7 +606,15 @@ Arm and shoulder strength for lifting a pressure cooker, a shopping bag or a gra
 
 ### Brain game: Memory tray: fifteen objects, thirty seconds
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. The leader shows a tray of objects for thirty seconds, then covers it.
+2. Each team writes down every object it remembers.
+3. Uncover and count together.
+
+**Win:** Most objects remembered wins.
+
+**Ready examples:** Spoon, key, comb, coin, pen, bangle, lemon, button, glasses, ribbon, bottle cap, matchbox, rubber band, stamp, toothbrush
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -552,6 +642,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Clap on threes
 
+**Say it with energy:** “Count round the circle, but clap on every three! Who slips first?” Music: No music: just counting and clapping.
+
 - **Active: Marching count.** Ten minutes; switch to fours when it gets easy.
    1. March on the spot in a circle.
    2. Count round the circle, one number each.
@@ -577,8 +669,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Stapu steps
 
+**Say it with energy:** “Remember the pattern, then step it out. Stapu for grown-ups!”
+
 Step patterns on a floor grid, like a slow game of stapu: better balance, quicker feet and a sharper memory. 4 teams.
 
+- **Set-up:** A taped grid on the floor, four squares across and ten long.
+- **Music:** Light background music. **Call:** “Look… cover… step!”. **Twist:** Final pattern: eight steps long.
 - **How a team wins:** The leader shows a step pattern for ten seconds, then turns the card over. Players step it from memory. Every level scores up to three points a pattern, and team totals go on the board.
 - **Umpires:** A rival umpire holds the card and checks each step against it.
 
@@ -604,6 +700,8 @@ Step patterns on a floor grid, like a slow game of stapu: better balance, quicke
 
 ### Breathe and stretch: Humming-bee breath
 
+“Hum like a bee and feel your whole head buzz.” Music: No music: just the hum.
+
 - **Active: Bhramari, then back stretches.** Five to seven rounds, then each stretch held for 20 seconds.
    1. Sit tall, eyes closed. Breathe in through the nose.
    2. Hum softly like a bee as you breathe out, as long as is comfortable.
@@ -621,6 +719,8 @@ Step patterns on a floor grid, like a slow game of stapu: better balance, quicke
 
 ### Gyan: Phone: a WhatsApp video call, practised in pairs
 
+**Open with a show of hands:** Who video-called someone this week? *(Answer: By the end of today, everyone will have.)*
+
 - Open the chat, tap the camera icon at the top, and hold the phone at arm’s length at eye level.
 - Switch to the back camera to show something (a plant, a dish) with the turning-arrows button.
 - Add a second person to the call with the ‘add person’ icon.
@@ -630,7 +730,15 @@ Step patterns on a floor grid, like a slow game of stapu: better balance, quicke
 
 ### Brain game: Name the film from the dialogue
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. The leader plays or says a song line or a famous dialogue.
+2. Teams have ten seconds to name the film.
+3. Bonus point for the year or the hero.
+
+**Win:** Most films named wins.
+
+**Ready examples:** ‘Mere paas maa hai’ (Deewar) · ‘Kitne aadmi the?’ (Sholay) · ‘Pushpa, I hate tears’ (Amar Prem)
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -660,6 +768,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Antakshari march
 
+**Say it with energy:** “March and sing! When the song stops, the next team picks up the last letter.” Music: The members’ own singing.
+
 - **Active: Marching and singing.** Eight to ten songs, about ten minutes.
    1. March on the spot while the group sings a song together.
    2. When the leader claps, the song stops. The next team must start a song with its last letter.
@@ -685,8 +795,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Dandiya rounds
 
+**Say it with energy:** “Grab your sticks! Tap, step and swap partners to garba songs.”
+
 Partner dandiya to old garba songs: rhythm, memory, footwork and a great deal of joy. 2 teams.
 
+- **Set-up:** Two lines facing each other, partners an arm’s length apart. Foam sticks for all.
+- **Music:** Slow garba songs, then one faster one. **Call:** “Tap, tap, step, step!”. **Twist:** Bonus points for a team’s own new move.
 - **How a team wins:** Each team learns a four-count pattern, then performs it together to a song. Every player scores one point for each verse they keep time, at any level. The team earns two bonus points for one new move it invents.
 - **Umpires:** The other team’s captain and the leader agree on each verse’s points together.
 
@@ -712,6 +826,8 @@ Partner dandiya to old garba songs: rhythm, memory, footwork and a great deal of
 
 ### Breathe and stretch: Guided relaxation
 
+“Five quiet minutes. Let every muscle go soft.” Music: Very soft instrumental music.
+
 - **Active: Seated relaxation.** Five minutes.
    1. Sit back, feet flat, hands on your thighs, eyes closed if comfortable.
    2. Follow the leader’s voice from toes to forehead, softening each part.
@@ -729,6 +845,8 @@ Partner dandiya to old garba songs: rhythm, memory, footwork and a great deal of
 
 ### Gyan: Food: protein after fifty (dal, paneer, curd, eggs)
 
+**Open with a show of hands:** Which has more protein: a bowl of dal or a bowl of rice? *(Answer: Dal, by far. Add some at breakfast too.)*
+
 - Muscles need protein to rebuild after exercise, and many Indian breakfasts are low in it.
 - Spread protein through the day: a bowl of dal, a katori of curd, paneer, sprouts, besan cheela, eggs or milk.
 - A good aim: some protein at every meal, not just at dinner.
@@ -738,7 +856,15 @@ Partner dandiya to old garba songs: rhythm, memory, footwork and a great deal of
 
 ### Brain game: Quiz: old Hindi film songs
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Teams sit together and pick one answerer.
+2. The leader reads a question; teams have ten seconds to agree.
+3. Wrong answers pass to the next team for a bonus point.
+
+**Win:** Most points after ten questions wins.
+
+**Ready examples:** Which river flows through Agra? (Yamuna) · Who sang ‘Lag ja gale’? (Lata Mangeshkar) · How many players in a cricket team? (Eleven) · Capital of Kerala? (Thiruvananthapuram)
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -767,6 +893,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Keep it up
 
+**Say it with energy:** “Keep the balloon in the air with your partner for thirty counts!” Music: Bouncy music.
+
 - **Active: Standing pairs.** Ten minutes, changing partners twice.
    1. In pairs, standing an arm’s length apart.
    2. Keep one balloon in the air together for a count of thirty.
@@ -792,8 +920,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Pithu tower
 
+**Say it with energy:** “Knock the cup tower down, then race to build it again!”
+
 The old street game of pithu, rebuilt for a clubhouse: knock the tower down, then rebuild it as a team. 4 teams.
 
+- **Set-up:** A table with a tower of ten cups for each team. A throwing line three metres away.
+- **Music:** Lively music. **Call:** “Aim… throw!”. **Twist:** Last two minutes: build the tower one cup taller.
 - **How a team wins:** Each team throws at its own tower of ten cups on a table. When the tower falls, the team rebuilds it in the same shape at the table before throwing again. The team with the most towers knocked and rebuilt in ten minutes wins.
 - **Umpires:** A rival umpire checks each rebuilt tower is the right shape before it counts.
 
@@ -819,6 +951,8 @@ The old street game of pithu, rebuilt for a clubhouse: knock the tower down, the
 
 ### Breathe and stretch: Laughter yoga
 
+“Laugh for no reason. It turns into real laughter in seconds!” Music: Light music.
+
 - **Active: Laughing walk-about.** Three minutes of laughter, two of breathing.
    1. Walk slowly round the room greeting people with a laugh instead of a namaste.
    2. Try the ‘milkshake’ and the ‘lion’ laughs.
@@ -836,6 +970,8 @@ The old street game of pithu, rebuilt for a clubhouse: knock the tower down, the
 
 ### Gyan: Show and tell: one old photograph
 
+**Open with a show of hands:** Who brought the oldest photograph today? *(Answer: Let’s find out: oldest first!)*
+
 - Members who brought a photograph tell its story in one minute: where, when and who.
 - The leader keeps time kindly, so everyone who wants a turn gets one.
 - Stories are not to be shared outside the room without permission.
@@ -844,7 +980,15 @@ The old street game of pithu, rebuilt for a clubhouse: knock the tower down, the
 
 ### Brain game: Tambola
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Everyone gets a ticket and a pen.
+2. The leader calls numbers with a fun rhyme.
+3. Shout when you have early five, a line or a full house.
+
+**Win:** Small prizes for early five, each line and full house.
+
+**Ready examples:** ‘Number one, Kelly’s eye!’ · ‘Two little ducks, 22!’ · ‘Top of the house, 90!’
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -874,6 +1018,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Head-to-toe joint roll
 
+**Say it with energy:** “Wake up every joint, from your neck to your toes!” Music: A gentle morning song.
+
 - **Active: Standing, one hand on the chair.** Five of each, about ten minutes.
    1. Slow neck turns, left and right (no full head rolls).
    2. Shoulder rolls, wrist circles and hip circles.
@@ -899,8 +1045,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps. **Monday
 
 ### Team contest: Slow-motion contest
 
+**Say it with energy:** “The slowest wins! Sit down like a feather.”
+
 Lowering yourself with control, which protects knees and avoids dropping heavily into a chair. 4 teams.
 
+- **Set-up:** One sturdy chair per player. One player from each team goes at a time.
+- **Music:** Slow, calm music. **Call:** “One… two… three… four…”. **Twist:** Last round: sit down over six counts.
 - **How a team wins:** The slowest wins. One player from each team, all on the same level, goes at the same moment, and the last to finish takes the point.
 - **Umpires:** Rival umpires watch for a pause: you must keep moving, however slowly.
 
@@ -926,6 +1076,8 @@ Lowering yourself with control, which protects knees and avoids dropping heavily
 
 ### Breathe and stretch: Story stretch
 
+“Hold a stretch while a friend tells a one-minute story.” Music: No music: stories instead.
+
 - **Active: Seated and standing stretches.** Six stretches, each held for 30 seconds.
    1. The leader names a stretch and picks a slip.
    2. Hold the stretch while one person answers the prompt in about 30 seconds.
@@ -941,6 +1093,8 @@ Lowering yourself with control, which protects knees and avoids dropping heavily
 
 ### Gyan: Health: bones, calcium, vitamin D and winter sun
 
+**Open with a show of hands:** Where does the body get most of its vitamin D? *(Answer: From sunlight on the skin.)*
+
 - Bones need calcium (milk, curd, paneer, ragi, til) and vitamin D, which the skin makes in sunlight.
 - Many Indians are low in vitamin D despite the sun. A blood test tells you; your doctor decides on tablets.
 - Bones also need load: standing, walking and strength moves keep them stronger.
@@ -950,7 +1104,15 @@ Lowering yourself with control, which protects knees and avoids dropping heavily
 
 ### Brain game: Mental maths: the sabzi bill
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. The leader reads a short shopping or bill story.
+2. Teams work out the total without paper.
+3. First correct answer scores.
+
+**Win:** Most correct answers wins.
+
+**Ready examples:** 2 kg tomatoes at ₹40 and 1 kg onions at ₹35: total? (₹115) · ₹500 note for a ₹287 bill: change? (₹213)
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -978,6 +1140,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Action charades
 
+**Say it with energy:** “Act it out without a word! Your team has one minute to guess.” Music: Quiz-show music for each turn.
+
 - **Active: Standing, whole body.** One turn each, about ten minutes.
    1. Pick a slip and act it out for your team, standing, with big arm and leg movements.
    2. Your team has one minute to guess.
@@ -1002,8 +1166,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Tightrope walk
 
+**Say it with energy:** “Walk the tightrope with a bean bag on your hand. Steady wins!”
+
 Walking balance for narrow spaces, crowds and uneven paths. 4 teams.
 
+- **Set-up:** A taped line beside a row of chairs or a wall rail.
+- **Music:** Circus music, quietly. **Call:** “Heel… toe… heel… toe…”. **Twist:** Last turn: name a city with every step.
 - **How a team wins:** Steadiness beats speed. Each player takes their level’s turn and scores up to three points.
 - **Umpires:** A rival umpire watches from the far end and calls step-offs, chair touches and dropped bags.
 
@@ -1029,6 +1197,8 @@ Walking balance for narrow spaces, crowds and uneven paths. 4 teams.
 
 ### Breathe and stretch: Anulom vilom
 
+“Calm the breath: in on one side, out on the other.” Music: Soft flute music.
+
 - **Active: Breath, then standing stretches.** Three minutes of breathing, then each stretch held for 20 seconds, twice.
    1. Seated: close the right nostril with the thumb, breathe in through the left; close the left, breathe out through the right. Then the other way.
    2. Breathe slowly, about four counts in and six out. Never hold the breath.
@@ -1046,6 +1216,8 @@ Walking balance for narrow spaces, crowds and uneven paths. 4 teams.
 
 ### Gyan: Phone: booking a cab and sharing your trip
 
+**Open with a show of hands:** Before you sit in a cab, what must you check? *(Answer: The number plate matches the one on your screen.)*
+
 - Open the cab app, type where you are going, choose the car type and confirm the pickup point.
 - Before you get in, match the car number on the screen with the number plate.
 - Tap ‘share trip’ so a family member can follow the ride live.
@@ -1055,7 +1227,15 @@ Walking balance for narrow spaces, crowds and uneven paths. 4 teams.
 
 ### Brain game: Twenty questions
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. The leader thinks of a famous person, place or thing.
+2. Teams take turns to ask yes-or-no questions.
+3. Twenty questions in all; a team may guess on its turn.
+
+**Win:** The team that guesses right wins.
+
+**Ready examples:** Taj Mahal, Lata Mangeshkar, a pressure cooker, the Ambassador car
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -1085,6 +1265,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Bucket band
 
+**Say it with energy:** “Be the band! Copy the leader’s rhythm on your bucket.” Music: The buckets!.
+
 - **Active: Standing drummer.** About ten rhythms, ten minutes.
    1. Stand with the bucket on a chair in front of you.
    2. The leader plays a short rhythm; everyone plays it back.
@@ -1110,8 +1292,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Dance-off
 
+**Say it with energy:** “Learn four moves, then dance them better than the other team!”
+
 Twenty minutes of dancing: good exercise that feels like fun. 2 teams.
 
+- **Set-up:** Two teams face each other with space to step. Chairs behind for seated dancers.
+- **Music:** Festive Bollywood hits from the 70s and 80s. **Call:** “Five, six, seven, eight!”. **Twist:** Each team adds one move of its own for the final.
 - **How a team wins:** Two teams learn the same four-move routine, each player at their own level, then perform for each other. Marks are for staying in step and for smiles.
 - **Umpires:** Each team marks the other out of ten and holds up the number together.
 
@@ -1137,6 +1323,8 @@ Twenty minutes of dancing: good exercise that feels like fun. 2 teams.
 
 ### Breathe and stretch: Laughter yoga
 
+“Laugh for no reason. It turns into real laughter in seconds!” Music: Light music.
+
 - **Active: Laughing walk-about.** Three minutes of laughter, two of breathing.
    1. Walk slowly round the room greeting people with a laugh instead of a namaste.
    2. Try the ‘milkshake’ and the ‘lion’ laughs.
@@ -1154,6 +1342,8 @@ Twenty minutes of dancing: good exercise that feels like fun. 2 teams.
 
 ### Gyan: Lohri: the bonfire, rewri, gajak and the harvest
 
+**Open with a show of hands:** Name three foods of Lohri. *(Answer: Rewri, gajak, peanuts, popcorn, sarson da saag, makki di roti…)*
+
 - Lohri marks the end of the coldest days and the sugarcane and rabi harvest in Punjab.
 - Members share how Lohri was celebrated where they grew up.
 - A song or a boli from anyone who wants to.
@@ -1162,7 +1352,15 @@ Twenty minutes of dancing: good exercise that feels like fun. 2 teams.
 
 ### Brain game: Lohri songs, team against team
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Teams take turns to sing a line of a Lohri or Punjabi folk song.
+2. Everyone claps along.
+3. A team that can’t sing within ten seconds passes.
+
+**Win:** The team with the most songs wins, and everyone gets rewri.
+
+**Ready examples:** ‘Sundar mundriye ho!’
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -1189,6 +1387,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Dupatta waves
 
+**Say it with energy:** “Make big rainbows with your dupatta. Wake up those shoulders!” Music: Flowing old film songs.
+
 - **Active: Standing waves.** Ten minutes, to music.
    1. Standing, feet wide: wave a scarf in big circles.
    2. Then figures of eight, then overhead rainbows.
@@ -1214,8 +1414,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Patang pull
 
+**Say it with energy:** “Pull the band like a kite string. Who brings their kite home first?”
+
 Pull the band as if hauling in a kite string: upper-back and arm strength for posture, reaching and carrying. 4 teams.
 
+- **Set-up:** Teams in a line, one band per team, a partner to hold the middle.
+- **Music:** Sankranti or kite-flying songs. **Call:** “Pull! … And slow back!”. **Twist:** Final: the whole team pulls together for ten.
 - **How a team wins:** A relay through three pulls. Each clean set passes the band to the next player, and the first team through twice wins. Sets are shorter at gentler levels, so every player takes about the same time.
 - **Umpires:** The rival umpire counts the reps and sends back any set done with a jerk.
 
@@ -1241,6 +1445,8 @@ Pull the band as if hauling in a kite string: upper-back and arm strength for po
 
 ### Breathe and stretch: Humming-bee breath
 
+“Hum like a bee and feel your whole head buzz.” Music: No music: just the hum.
+
 - **Active: Bhramari, then back stretches.** Five to seven rounds, then each stretch held for 20 seconds.
    1. Sit tall, eyes closed. Breathe in through the nose.
    2. Hum softly like a bee as you breathe out, as long as is comfortable.
@@ -1258,6 +1464,8 @@ Pull the band as if hauling in a kite string: upper-back and arm strength for po
 
 ### Gyan: Sankranti across India: Lohri, Pongal, Bihu, Uttarayan
 
+**Open with a show of hands:** How many names does Sankranti have across India? *(Answer: At least six: Lohri, Pongal, Bihu, Uttarayan, Khichdi, Makar Sankranti.)*
+
 - One festival, many names: Makar Sankranti, Pongal in Tamil Nadu, Magh Bihu in Assam, Uttarayan in Gujarat, Khichdi in Uttar Pradesh and Bihar.
 - It marks the sun moving north and longer days ahead.
 - Members from each region describe one food or custom from home.
@@ -1266,7 +1474,15 @@ Pull the band as if hauling in a kite string: upper-back and arm strength for po
 
 ### Brain game: Quiz: festivals of India
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Teams sit together and pick one answerer.
+2. The leader reads a question; teams have ten seconds to agree.
+3. Wrong answers pass to the next team for a bonus point.
+
+**Win:** Most points after ten questions wins.
+
+**Ready examples:** Which river flows through Agra? (Yamuna) · Who sang ‘Lag ja gale’? (Lata Mangeshkar) · How many players in a cricket team? (Eleven) · Capital of Kerala? (Thiruvananthapuram)
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -1294,6 +1510,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Clap on threes
 
+**Say it with energy:** “Count round the circle, but clap on every three! Who slips first?” Music: No music: just counting and clapping.
+
 - **Active: Marching count.** Ten minutes; switch to fours when it gets easy.
    1. March on the spot in a circle.
    2. Count round the circle, one number each.
@@ -1319,8 +1537,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Waiter’s walk
 
+**Say it with energy:** “Carry the tray, don’t drop the ball, and name a fruit with every step!”
+
 Walking while thinking or carrying something, as we do in daily life. 4 teams.
 
+- **Set-up:** Two cones in a figure of eight. A tray and a soft ball for each team.
+- **Music:** Restaurant-style music. **Call:** “Order up!”. **Twist:** Second lap: name a city, then a film star.
 - **How a team wins:** A relay. Each player must name something new from today’s list while they move. Each level scores up to two points a turn.
 - **Umpires:** A rival umpire judges the names: no repeats, and no prompting from team-mates.
 
@@ -1346,6 +1568,8 @@ Walking while thinking or carrying something, as we do in daily life. 4 teams.
 
 ### Breathe and stretch: Smell the rose, blow the candle
 
+“Smell the rose, then blow the candle gently. Feel the breath slow down.” Music: Soft music.
+
 - **Active: Breath, then standing stretches.** Ten breaths, then each stretch held for 20 seconds.
    1. Breathe in through the nose for two counts, as if smelling a rose.
    2. Breathe out through pursed lips for four counts, as if blowing a candle so it flickers but doesn’t go out.
@@ -1363,6 +1587,8 @@ Walking while thinking or carrying something, as we do in daily life. 4 teams.
 
 ### Gyan: Health: a medicine list for your wallet
 
+**Open with a show of hands:** Can you name every medicine you take, and its dose, right now? *(Answer: If not, today’s card fixes that.)*
+
 - Write every medicine you take, its dose and when, on one card. Include eye drops and supplements.
 - Add your allergies, your doctor’s name and number, and one family contact.
 - Keep one copy in your wallet and a photo on your phone.
@@ -1372,7 +1598,15 @@ Walking while thinking or carrying something, as we do in daily life. 4 teams.
 
 ### Brain game: Story chain: one sentence each
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. The leader starts a story with one sentence.
+2. Each person adds one sentence in turn.
+3. The last person must end the story.
+
+**Win:** Everyone wins if the story makes the room laugh.
+
+**Ready examples:** ‘One morning, Sharma ji’s scooter would not start…’
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -1403,6 +1637,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Scarf juggling
 
+**Say it with energy:** “Learn to juggle with floating scarves. Yes, you can!” Music: Light, cheerful music.
+
 - **Active: Two, then three scarves.** Five minutes, building up.
    1. Throw one scarf up across your body and catch it with the other hand.
    2. Then two scarves: throw the first, and as it peaks, throw the second.
@@ -1429,8 +1665,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Cup-stack relay
 
+**Say it with energy:** “Build the pyramid, take it down, pass it on. Fastest team wins!”
+
 Build and unbuild a cup pyramid against the clock: quick hands, sharp eyes and standing balance. 4 teams.
 
+- **Set-up:** One table per team with six plastic cups. Team lines up behind the table.
+- **Music:** Fast, cheerful music. **Call:** “Ready, steady, stack!”. **Twist:** Last round: build it with your other hand only.
 - **How a team wins:** A relay at the team’s table. Each player stacks six cups into a pyramid of three, two and one, then takes it down into a single stack, and the next player goes. The fastest team over three rounds wins.
 - **Umpires:** A rival umpire checks every pyramid stands before it is taken down.
 
@@ -1456,6 +1696,8 @@ Build and unbuild a cup pyramid against the clock: quick hands, sharp eyes and s
 
 ### Breathe and stretch: Long stretch
 
+“Eight slow stretches. Hold each one, breathe, and ease further.” Music: Slow, quiet music.
+
 - **Active: Standing and seated mix.** Eight stretches, each held for 20 to 30 seconds.
    1. Standing: calf stretch at the wall, hip-flexor stretch in a split stance holding the chair, side bend.
    2. Seated: hamstrings, chest, upper back, neck, wrists.
@@ -1473,6 +1715,8 @@ Build and unbuild a cup pyramid against the clock: quick hands, sharp eyes and s
 
 ### Gyan: Phone: checking a WhatsApp forward before you share it
 
+**Open with a show of hands:** A message says garlic water cures diabetes. Share it? *(Answer: No. Check before you share: search it with the words ‘fact check’.)*
+
 - ‘Forwarded many times’ above a message means nobody knows who wrote it.
 - Miracle cures, urgent warnings and ‘share with ten people’ messages are almost always false.
 - Search the claim on Google with the word ‘fact check’ before sharing.
@@ -1482,7 +1726,15 @@ Build and unbuild a cup pyramid against the clock: quick hands, sharp eyes and s
 
 ### Brain game: Antakshari semi-final
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Two or four teams take turns to sing a song.
+2. Each song must start with the last sound of the song before.
+3. A team that can’t start within ten seconds loses the turn.
+
+**Win:** Most songs sung wins.
+
+**Ready examples:** Start with ‘Ek do teen’, then pass the ‘n’ sound on.
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -1512,6 +1764,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Musical march
 
+**Say it with energy:** “March to the music, freeze when it stops!” Music: Old Hindi film songs.
+
 - **Active: Knees-high march.** Two songs, building from slow to brisk.
    1. March on the spot, knees high, arms swinging.
    2. When the music stops, freeze like a statue for three counts.
@@ -1537,8 +1791,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps. **Monday
 
 ### Team contest: Stair master
 
+**Say it with energy:** “Climb a mountain together, ten metres at a time!”
+
 Climbing stairs with confidence. 4 teams.
 
+- **Set-up:** Two or more low steps beside a rail. A mountain chart on the wall.
+- **Music:** Rousing music. **Call:** “Up, up, down, down!”. **Twist:** Last five minutes: every set counts double.
 - **How a team wins:** Teams climb a mountain together. Every completed set at any level adds ten metres on the wall chart, and the first team to 300 metres plants its flag.
 - **Umpires:** The rival umpire counts steps and pauses the count if a hand leaves the rail.
 
@@ -1566,6 +1824,8 @@ Climbing stairs with confidence. 4 teams.
 
 ### Breathe and stretch: Guided relaxation
 
+“Five quiet minutes. Let every muscle go soft.” Music: Very soft instrumental music.
+
 - **Active: Seated relaxation.** Five minutes.
    1. Sit back, feet flat, hands on your thighs, eyes closed if comfortable.
    2. Follow the leader’s voice from toes to forehead, softening each part.
@@ -1583,6 +1843,8 @@ Climbing stairs with confidence. 4 teams.
 
 ### Gyan: Health: diabetes and looking after your feet
 
+**Open with a show of hands:** How often should someone with diabetes look at their feet? *(Answer: Every day, including between the toes.)*
+
 - Diabetes can reduce feeling in the feet, so small cuts go unnoticed.
 - Look at your feet every day, including between the toes. Use a mirror or ask family.
 - Wear soft, closed, well-fitting shoes; avoid walking barefoot, even at home.
@@ -1592,7 +1854,15 @@ Climbing stairs with confidence. 4 teams.
 
 ### Brain game: Memory tray: twenty objects
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. The leader shows a tray of objects for thirty seconds, then covers it.
+2. Each team writes down every object it remembers.
+3. Uncover and count together.
+
+**Win:** Most objects remembered wins.
+
+**Ready examples:** Spoon, key, comb, coin, pen, bangle, lemon, button, glasses, ribbon, bottle cap, matchbox, rubber band, stamp, toothbrush
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -1620,6 +1890,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Mirror me
 
+**Say it with energy:** “Be your partner’s mirror! Copy every slow move.” Music: Slow instrumental music.
+
 - **Active: Standing pairs.** Ten minutes.
    1. In pairs, standing face to face.
    2. One leads slow reaches, side bends and knee bends; the other mirrors.
@@ -1645,8 +1917,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Crab-walk delivery
 
+**Say it with energy:** “Walk like a crab! Carry the balls sideways to your team’s bucket.”
+
 Sideways and backward steps, the directions in which most falls happen. 4 teams.
 
+- **Set-up:** A row of chairs as a rail, a bucket at the far end, soft balls at the start.
+- **Music:** Fun music while teams walk. **Call:** “Sideways, sideways!”. **Twist:** Final round: carry two balls at once.
 - **How a team wins:** Teams deliver soft balls to a bucket at the far end, moving only sideways. Each player’s level sets how they move. Each ball delivered is a point.
 - **Umpires:** A rival umpire calls crossed feet; that ball goes back to the start.
 
@@ -1674,6 +1950,8 @@ Sideways and backward steps, the directions in which most falls happen. 4 teams.
 
 ### Breathe and stretch: Anulom vilom
 
+“Calm the breath: in on one side, out on the other.” Music: Soft flute music.
+
 - **Active: Breath, then standing stretches.** Three minutes of breathing, then each stretch held for 20 seconds, twice.
    1. Seated: close the right nostril with the thumb, breathe in through the left; close the left, breathe out through the right. Then the other way.
    2. Breathe slowly, about four counts in and six out. Never hold the breath.
@@ -1691,6 +1969,8 @@ Sideways and backward steps, the directions in which most falls happen. 4 teams.
 
 ### Gyan: Phone: bigger text, a louder ring and the emergency SOS button
 
+**Open with a show of hands:** Can you read your phone without your glasses? *(Answer: After today’s settings, you might!)*
+
 - Settings, Display: make the text and icons bigger.
 - Settings, Sound: raise the ring volume and turn on vibration.
 - Set up Emergency SOS: on most phones, pressing the power button quickly three to five times calls 112 and can alert your family. Set it up with family; don’t test it by actually calling.
@@ -1700,7 +1980,15 @@ Sideways and backward steps, the directions in which most falls happen. 4 teams.
 
 ### Brain game: Spot the difference
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Teams get two nearly identical pictures.
+2. Circle every difference you find in two minutes.
+3. Count together.
+
+**Win:** Most differences found wins.
+
+**Ready examples:** Print two pictures from any free spot-the-difference puzzle book.
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -1729,6 +2017,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Pass the parcel
 
+**Say it with energy:** “Pass the parcel! When the music stops, you lead the move.” Music: Party music that stops at random.
+
 - **Active: Lead five arm circles, standing.** Ten minutes.
    1. Sit in the circle and pass the parcel to the music.
    2. When the music stops, the holder stands and leads five big arm circles.
@@ -1754,8 +2044,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Wall push-up relay
 
+**Say it with energy:** “Push the wall, tag your team-mate, keep the relay going!”
+
 Chest, arm and upper-back strength for pushing doors and getting up from bed. 4 teams.
 
+- **Set-up:** A clear wall with one space per team.
+- **Music:** Upbeat music. **Call:** “Push! … Tag!”. **Twist:** Final set: the whole team pushes together.
 - **How a team wins:** A relay: finish your set, walk (or signal) back and tag the next player. The umpires score form, not speed. Each clean set earns the team a point.
 - **Umpires:** The rival umpire stands side-on and awards the point only for slow, full movements.
 
@@ -1784,6 +2078,8 @@ Chest, arm and upper-back strength for pushing doors and getting up from bed. 4 
 
 ### Breathe and stretch: Smell the rose, blow the candle
 
+“Smell the rose, then blow the candle gently. Feel the breath slow down.” Music: Soft music.
+
 - **Active: Breath, then standing stretches.** Ten breaths, then each stretch held for 20 seconds.
    1. Breathe in through the nose for two counts, as if smelling a rose.
    2. Breathe out through pursed lips for four counts, as if blowing a candle so it flickers but doesn’t go out.
@@ -1801,6 +2097,8 @@ Chest, arm and upper-back strength for pushing doors and getting up from bed. 4 
 
 ### Gyan: Health: sleeping well in winter
 
+**Open with a show of hands:** Afternoon nap: ten minutes or two hours? *(Answer: Short is best. Long naps steal the night’s sleep.)*
+
 - Morning light and daytime activity help the body clock, and the club helps with both.
 - Keep tea and coffee to the morning, and dinner light and early.
 - A short afternoon nap is fine. Long naps make the night harder.
@@ -1810,7 +2108,15 @@ Chest, arm and upper-back strength for pushing doors and getting up from bed. 4 
 
 ### Brain game: Quiz: India’s states and capitals
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Teams sit together and pick one answerer.
+2. The leader reads a question; teams have ten seconds to agree.
+3. Wrong answers pass to the next team for a bonus point.
+
+**Win:** Most points after ten questions wins.
+
+**Ready examples:** Which river flows through Agra? (Yamuna) · Who sang ‘Lag ja gale’? (Lata Mangeshkar) · How many players in a cricket team? (Eleven) · Capital of Kerala? (Thiruvananthapuram)
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -1838,6 +2144,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Action charades
 
+**Say it with energy:** “Act it out without a word! Your team has one minute to guess.” Music: Quiz-show music for each turn.
+
 - **Active: Standing, whole body.** One turn each, about ten minutes.
    1. Pick a slip and act it out for your team, standing, with big arm and leg movements.
    2. Your team has one minute to guess.
@@ -1862,8 +2170,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Colour call
 
+**Say it with energy:** “Red! Blue! Yellow! Step to the colour before anyone else.”
+
 Step to the colour the leader calls: fast, safe stepping is what saves you from a trip. 4 teams.
 
+- **Set-up:** Four coloured paper plates taped flat round each player: red in front, green right, blue left, yellow behind.
+- **Music:** Quiz-show music for each round. **Call:** Leader calls a colour, then claps. **Twist:** Trick round: the leader says one colour but points to another. Follow the voice!
 - **How a team wins:** The leader calls a colour, and every player steps to it and back. A wrong step is a miss. After each round of ten calls, each player adds their score to the team board.
 - **Umpires:** Each team has a rival umpire watching four players.
 
@@ -1891,6 +2203,8 @@ Step to the colour the leader calls: fast, safe stepping is what saves you from 
 
 ### Breathe and stretch: Humming-bee breath
 
+“Hum like a bee and feel your whole head buzz.” Music: No music: just the hum.
+
 - **Active: Bhramari, then back stretches.** Five to seven rounds, then each stretch held for 20 seconds.
    1. Sit tall, eyes closed. Breathe in through the nose.
    2. Hum softly like a bee as you breathe out, as long as is comfortable.
@@ -1908,6 +2222,8 @@ Step to the colour the leader calls: fast, safe stepping is what saves you from 
 
 ### Gyan: Phone: DigiLocker for Aadhaar, PAN and records
 
+**Open with a show of hands:** Where can you keep a valid copy of your Aadhaar on your phone? *(Answer: DigiLocker, the government’s free app.)*
+
 - DigiLocker is the government’s free app for official copies of Aadhaar, PAN, driving licence and more.
 - Sign in with your Aadhaar-linked mobile number and an OTP that only you enter.
 - Documents fetched in DigiLocker are accepted as valid copies in many offices.
@@ -1917,7 +2233,15 @@ Step to the colour the leader calls: fast, safe stepping is what saves you from 
 
 ### Brain game: Mental maths: the electricity bill
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. The leader reads a short shopping or bill story.
+2. Teams work out the total without paper.
+3. First correct answer scores.
+
+**Win:** Most correct answers wins.
+
+**Ready examples:** 2 kg tomatoes at ₹40 and 1 kg onions at ₹35: total? (₹115) · ₹500 note for a ₹287 bill: change? (₹213)
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -1949,6 +2273,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Bucket band
 
+**Say it with energy:** “Be the band! Copy the leader’s rhythm on your bucket.” Music: The buckets!.
+
 - **Active: Standing drummer.** About ten rhythms, ten minutes.
    1. Stand with the bucket on a chair in front of you.
    2. The leader plays a short rhythm; everyone plays it back.
@@ -1974,8 +2300,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Housie moves
 
+**Say it with energy:** “Tambola with a twist: every number has a move!”
+
 Tambola, with a move for every number called: listening, memory and gentle movement in one. 4 teams.
 
+- **Set-up:** Players in rows with chairs behind them. One ticket per team. A number board at the front.
+- **Music:** A drum roll before each number. **Call:** “Number 22, two little ducks: march!”. **Twist:** Full house wins a prize for the whole team.
 - **How a team wins:** The leader calls a number. Every player does that number’s move for ten counts. Teams mark their ticket only if the whole team did the move. Prizes for early five, each line and full house.
 - **Umpires:** A rival umpire checks the ticket at every claim, against the called numbers.
 
@@ -2001,6 +2331,8 @@ Tambola, with a move for every number called: listening, memory and gentle movem
 
 ### Breathe and stretch: Story stretch
 
+“Hold a stretch while a friend tells a one-minute story.” Music: No music: stories instead.
+
 - **Active: Seated and standing stretches.** Six stretches, each held for 30 seconds.
    1. The leader names a stretch and picks a slip.
    2. Hold the stretch while one person answers the prompt in about 30 seconds.
@@ -2016,6 +2348,8 @@ Tambola, with a move for every number called: listening, memory and gentle movem
 
 ### Gyan: Health: drinking enough water in winter
 
+**Open with a show of hands:** Do we need less water in winter? *(Answer: No. We just feel less thirsty.)*
+
 - We feel less thirsty in the cold, and thirst weakens with age, so many people drink too little in winter.
 - Too little water can bring headaches, constipation, dizziness on standing and urine infections.
 - Keep a bottle in sight and sip through the morning. Warm water and soups count.
@@ -2025,7 +2359,15 @@ Tambola, with a move for every number called: listening, memory and gentle movem
 
 ### Brain game: Finish the song line
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. The leader sings the first half of a famous line.
+2. The first team to sing the rest scores.
+3. Everyone sings the full line together.
+
+**Win:** Most lines finished wins.
+
+**Ready examples:** ‘Ek ladki ko dekha toh…’ (aisa laga) · ‘Yeh dosti…’ (hum nahin todenge)
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -2055,6 +2397,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Keep it up
 
+**Say it with energy:** “Keep the balloon in the air with your partner for thirty counts!” Music: Bouncy music.
+
 - **Active: Standing pairs.** Ten minutes, changing partners twice.
    1. In pairs, standing an arm’s length apart.
    2. Keep one balloon in the air together for a count of thirty.
@@ -2080,8 +2424,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Four-station final
 
+**Say it with energy:** “Four stations, one minute each. Every rep counts for your team!”
+
 Everything from three weeks, put together. 4 teams.
 
+- **Set-up:** Four stations: chairs, a balance line, a clear wall, a chair row. One team per station.
+- **Music:** Energetic music during each minute. **Call:** Whistle to start, whistle to move on. **Twist:** Round two: beat your team’s round-one total.
 - **How a team wins:** Four teams, four stations, two rounds. Every player does their own level’s version. Reps are counted aloud as one team total and the highest grand total wins.
 - **Umpires:** At each station an umpire from the team behind you counts, and ignores rushed or half reps.
 
@@ -2107,6 +2455,8 @@ Everything from three weeks, put together. 4 teams.
 
 ### Breathe and stretch: Laughter yoga
 
+“Laugh for no reason. It turns into real laughter in seconds!” Music: Light music.
+
 - **Active: Laughing walk-about.** Three minutes of laughter, two of breathing.
    1. Walk slowly round the room greeting people with a laugh instead of a namaste.
    2. Try the ‘milkshake’ and the ‘lion’ laughs.
@@ -2124,6 +2474,8 @@ Everything from three weeks, put together. 4 teams.
 
 ### Gyan: Health: looking after your eyes and ears
 
+**Open with a show of hands:** When did you last have your eyes checked? *(Answer: If it was over a year ago, book it this week.)*
+
 - Get your eyes checked once a year: cataract, glaucoma and the right glasses all matter for balance on stairs.
 - Good light on stairs and in passages helps more than people expect.
 - If you often ask people to repeat themselves, a hearing test is quick and painless.
@@ -2133,7 +2485,15 @@ Everything from three weeks, put together. 4 teams.
 
 ### Brain game: Quiz: cricket
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Teams sit together and pick one answerer.
+2. The leader reads a question; teams have ten seconds to agree.
+3. Wrong answers pass to the next team for a bonus point.
+
+**Win:** Most points after ten questions wins.
+
+**Ready examples:** Which river flows through Agra? (Yamuna) · Who sang ‘Lag ja gale’? (Lata Mangeshkar) · How many players in a cricket team? (Eleven) · Capital of Kerala? (Thiruvananthapuram)
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -2161,6 +2521,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Head-to-toe joint roll
 
+**Say it with energy:** “Wake up every joint, from your neck to your toes!” Music: A gentle morning song.
+
 - **Active: Standing, one hand on the chair.** Five of each, about ten minutes.
    1. Slow neck turns, left and right (no full head rolls).
    2. Shoulder rolls, wrist circles and hip circles.
@@ -2186,8 +2548,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps. **Monday
 
 ### Team contest: Leg-day ladder
 
+**Say it with energy:** “Climb the ladder! Every rung your team finishes goes on the chart.”
+
 The month’s three leg moves, back to back. 4 teams.
 
+- **Set-up:** One sturdy chair per player. A ladder drawn on chart paper for each team.
+- **Music:** A steady upbeat song. **Call:** “Rung one… done!”. **Twist:** Last two minutes: every rung counts double.
 - **How a team wins:** Each rung a team finishes together is chalked on its ladder. A rung is the same three moves at every level. The tallest ladder after fifteen minutes wins.
 - **Umpires:** The rival umpire ticks a rung only when every member of the team has finished it.
 
@@ -2213,6 +2579,8 @@ The month’s three leg moves, back to back. 4 teams.
 
 ### Breathe and stretch: Long stretch
 
+“Eight slow stretches. Hold each one, breathe, and ease further.” Music: Slow, quiet music.
+
 - **Active: Standing and seated mix.** Eight stretches, each held for 20 to 30 seconds.
    1. Standing: calf stretch at the wall, hip-flexor stretch in a split stance holding the chair, side bend.
    2. Seated: hamstrings, chest, upper back, neck, wrists.
@@ -2230,6 +2598,8 @@ The month’s three leg moves, back to back. 4 teams.
 
 ### Gyan: Your emergency card: who to call and what to say
 
+**Open with a show of hands:** What is India’s single emergency number? *(Answer: 112.)*
+
 - 112 is India’s single emergency number for police, fire and ambulance.
 - Keep a card in your wallet: name, blood group, conditions, medicines, allergies and two family numbers.
 - For a sudden drooping face, weak arm or slurred speech, call 112 at once and note the time. Minutes matter.
@@ -2239,7 +2609,15 @@ The month’s three leg moves, back to back. 4 teams.
 
 ### Brain game: Word chain: foods
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Sit in a circle. The first person names one item in today’s category.
+2. The next person names one starting with the last letter.
+3. Ten seconds each. Stuck? Pass, and you’re still in.
+
+**Win:** The longest chain wins a round of applause.
+
+**Ready examples:** Cities: Delhi, Indore, Ernakulam, Mumbai, Imphal… · Foods: Dal, Laddoo, Upma, Aloo…
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -2269,6 +2647,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Musical march
 
+**Say it with energy:** “March to the music, freeze when it stops!” Music: Old Hindi film songs.
+
 - **Active: Knees-high march.** Two songs, building from slow to brisk.
    1. March on the spot, knees high, arms swinging.
    2. When the music stops, freeze like a statue for three counts.
@@ -2294,8 +2674,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Republic Day parade
 
+**Say it with energy:** “March, halt and salute: a parade fit for Rajpath!”
+
 Walking, stopping and turning on command: the everyday skill of changing direction safely, dressed as a march-past. 4 teams.
 
+- **Set-up:** A marching route marked with chairs, a small flag at the front.
+- **Music:** Patriotic marching songs. **Call:** “Left, right, left! … Halt!”. **Twist:** Each team picks a parade leader for its final march-past.
 - **How a team wins:** Each team rehearses, then performs a march-past for the others, every player at their own level within the same formation. Marks out of ten for staying in step.
 - **Umpires:** The three watching teams are the judges and hold up their marks together. No team marks itself.
 
@@ -2321,6 +2705,8 @@ Walking, stopping and turning on command: the everyday skill of changing directi
 
 ### Breathe and stretch: Humming-bee breath
 
+“Hum like a bee and feel your whole head buzz.” Music: No music: just the hum.
+
 - **Active: Bhramari, then back stretches.** Five to seven rounds, then each stretch held for 20 seconds.
    1. Sit tall, eyes closed. Breathe in through the nose.
    2. Hum softly like a bee as you breathe out, as long as is comfortable.
@@ -2338,6 +2724,8 @@ Walking, stopping and turning on command: the everyday skill of changing directi
 
 ### Gyan: Republic Day: a memory from an early Republic Day
 
+**Open with a show of hands:** In which year was India’s first Republic Day? *(Answer: 1950.)*
+
 - Members share a memory: a parade watched on the radio or TV, a school function, a flag hoisting.
 - The leader asks the oldest member present to begin.
 - One minute each, so everyone who wants to can share.
@@ -2346,7 +2734,15 @@ Walking, stopping and turning on command: the everyday skill of changing directi
 
 ### Brain game: Quiz: India
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Teams sit together and pick one answerer.
+2. The leader reads a question; teams have ten seconds to agree.
+3. Wrong answers pass to the next team for a bonus point.
+
+**Win:** Most points after ten questions wins.
+
+**Ready examples:** Which river flows through Agra? (Yamuna) · Who sang ‘Lag ja gale’? (Lata Mangeshkar) · How many players in a cricket team? (Eleven) · Capital of Kerala? (Thiruvananthapuram)
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -2374,6 +2770,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Dupatta waves
 
+**Say it with energy:** “Make big rainbows with your dupatta. Wake up those shoulders!” Music: Flowing old film songs.
+
 - **Active: Standing waves.** Ten minutes, to music.
    1. Standing, feet wide: wave a scarf in big circles.
    2. Then figures of eight, then overhead rainbows.
@@ -2399,8 +2797,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Shopping-bag relay
 
+**Say it with energy:** “Carry the shopping to the market and back. Every trip scores!”
+
 Grip and carrying strength for the market and the lift lobby. 4 teams.
 
+- **Set-up:** A stool at each end, ten metres apart. Cloth bags with water bottles inside.
+- **Music:** Bazaar sounds or cheerful music. **Call:** “To the market!”. **Twist:** Final trip: name a vegetable for every step you take.
 - **How a team wins:** A relay to the ‘market’ and back. The bag is handed over on a stool, never the floor. Each trip at any level scores a point.
 - **Umpires:** The rival umpire awards the point for posture: tall, unhurried, shoulders back.
 
@@ -2426,6 +2828,8 @@ Grip and carrying strength for the market and the lift lobby. 4 teams.
 
 ### Breathe and stretch: Smell the rose, blow the candle
 
+“Smell the rose, then blow the candle gently. Feel the breath slow down.” Music: Soft music.
+
 - **Active: Breath, then standing stretches.** Ten breaths, then each stretch held for 20 seconds.
    1. Breathe in through the nose for two counts, as if smelling a rose.
    2. Breathe out through pursed lips for four counts, as if blowing a candle so it flickers but doesn’t go out.
@@ -2443,6 +2847,8 @@ Grip and carrying strength for the market and the lift lobby. 4 teams.
 
 ### Gyan: Phone: taking, finding and sending photographs
 
+**Open with a show of hands:** Where does your phone keep the photos you take? *(Answer: In the Gallery or Photos app.)*
+
 - Hold the phone steady with both hands, and tap the screen where you want it sharp before you press the button.
 - Find photos in the Gallery or Photos app; search by a word like ‘flower’ to find them faster.
 - Share a photo on WhatsApp with the paperclip or plus button, then Gallery.
@@ -2452,7 +2858,15 @@ Grip and carrying strength for the market and the lift lobby. 4 teams.
 
 ### Brain game: Name the film from the song
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. The leader plays or says a song line or a famous dialogue.
+2. Teams have ten seconds to name the film.
+3. Bonus point for the year or the hero.
+
+**Win:** Most films named wins.
+
+**Ready examples:** ‘Mere paas maa hai’ (Deewar) · ‘Kitne aadmi the?’ (Sholay) · ‘Pushpa, I hate tears’ (Amar Prem)
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -2482,6 +2896,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Name and a move
 
+**Say it with energy:** “Say your name and add a move. Can everyone remember them all?” Music: No music, lots of laughter.
+
 - **Active: Standing circle.** Ten minutes, about two rounds of the circle.
    1. Stand in a circle, a chair behind you.
    2. Say your name and add a move: a reach, a march, a side step.
@@ -2497,8 +2913,12 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Team contest: Know your numbers
 
+**Say it with energy:** “Your four numbers today. Beat them in four weeks!”
+
 Four quick checks of leg strength, balance, walking and grip, the same way every time, so you can see your own progress at 4 and 12 weeks. 4 teams.
 
+- **Set-up:** Four stations round the room: chair stand, balance, get up and go, grip.
+- **Music:** Calm music while teams move round. **Call:** “Your only rival is your last number!”. **Twist:** Every member gets their card the same morning.
 - **How a team wins:** Teams move round the four stations together, about five minutes at each. Every member who completes all four checks with good form scores a point for the team. On retest days, every member who matches or beats a starting number scores one more point per number. Nobody is compared with a neighbour.
 - **Umpires:** The same trained assistant runs the same station on every test day and reads the same words from the card. A rival team writes the numbers on the card.
 
@@ -2524,6 +2944,8 @@ Four quick checks of leg strength, balance, walking and grip, the same way every
 
 ### Breathe and stretch: Anulom vilom
 
+“Calm the breath: in on one side, out on the other.” Music: Soft flute music.
+
 - **Active: Breath, then standing stretches.** Three minutes of breathing, then each stretch held for 20 seconds, twice.
    1. Seated: close the right nostril with the thumb, breathe in through the left; close the left, breathe out through the right. Then the other way.
    2. Breathe slowly, about four counts in and six out. Never hold the breath.
@@ -2541,6 +2963,8 @@ Four quick checks of leg strength, balance, walking and grip, the same way every
 
 ### Gyan: Reading your four-week numbers
 
+**Open with a show of hands:** Did your chair-stand number go up? *(Answer: Hands up! Even one more stand is real progress.)*
+
 - Compare each number with your starting card. A gain of even one or two chair stands is real progress.
 - Some numbers stay the same at four weeks. Strength builds first in the nerves, then in the muscle; most of the change shows by twelve weeks.
 - A number that went down is usually a bad day, a cold or poor sleep. We look at the trend, not one check.
@@ -2550,7 +2974,15 @@ Four quick checks of leg strength, balance, walking and grip, the same way every
 
 ### Brain game: Antakshari final
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Two or four teams take turns to sing a song.
+2. Each song must start with the last sound of the song before.
+3. A team that can’t start within ten seconds loses the turn.
+
+**Win:** Most songs sung wins.
+
+**Ready examples:** Start with ‘Ek do teen’, then pass the ‘n’ sound on.
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -2578,6 +3010,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Scarf juggling
 
+**Say it with energy:** “Learn to juggle with floating scarves. Yes, you can!” Music: Light, cheerful music.
+
 - **Active: Two, then three scarves.** Five minutes, building up.
    1. Throw one scarf up across your body and catch it with the other hand.
    2. Then two scarves: throw the first, and as it peaks, throw the second.
@@ -2604,8 +3038,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Tai chi mirror
 
+**Say it with energy:** “Move like clouds, together. The team that moves as one wins.”
+
 Slow weight-shifting, shown in trials to reduce falls. 2 teams.
 
+- **Set-up:** Two teams face each other in two lines, chairs behind.
+- **Music:** Soft flute music. **Call:** “Slowly… slowly…”. **Twist:** Final round: no leader, everyone follows the slowest player.
 - **How a team wins:** Two teams face each other. One leads the cloud hands and the other mirrors, then they swap. Each player follows at their own level. The team that moves most as one wins.
 - **Umpires:** Each team marks the other out of five for moving together, and both hold up their marks at once.
 
@@ -2631,6 +3069,8 @@ Slow weight-shifting, shown in trials to reduce falls. 2 teams.
 
 ### Breathe and stretch: Guided relaxation
 
+“Five quiet minutes. Let every muscle go soft.” Music: Very soft instrumental music.
+
 - **Active: Seated relaxation.** Five minutes.
    1. Sit back, feet flat, hands on your thighs, eyes closed if comfortable.
    2. Follow the leader’s voice from toes to forehead, softening each part.
@@ -2648,6 +3088,8 @@ Slow weight-shifting, shown in trials to reduce falls. 2 teams.
 
 ### Gyan: Mind: habits that help memory (names, lists, routines)
 
+**Open with a show of hands:** Where are your keys right now? *(Answer: If you had to think, today’s tip is for you.)*
+
 - Keep keys, glasses and phone in one fixed place every time.
 - When you meet someone, say their name back once, and link it to something you know.
 - Write lists, use phone reminders, and learn one new thing every month (a song, a game, a skill).
@@ -2657,7 +3099,15 @@ Slow weight-shifting, shown in trials to reduce falls. 2 teams.
 
 ### Brain game: Quiz of the month
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Teams sit together and pick one answerer.
+2. The leader reads a question; teams have ten seconds to agree.
+3. Wrong answers pass to the next team for a bonus point.
+
+**Win:** Most points after ten questions wins.
+
+**Ready examples:** Which river flows through Agra? (Yamuna) · Who sang ‘Lag ja gale’? (Lata Mangeshkar) · How many players in a cricket team? (Eleven) · Capital of Kerala? (Thiruvananthapuram)
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 
@@ -2686,6 +3136,8 @@ Use today’s teams where it suits the game. Keep it light: nobody is put on the
 
 ### Warm-up: Clap on threes
 
+**Say it with energy:** “Count round the circle, but clap on every three! Who slips first?” Music: No music: just counting and clapping.
+
 - **Active: Marching count.** Ten minutes; switch to fours when it gets easy.
    1. March on the spot in a circle.
    2. Count round the circle, one number each.
@@ -2711,8 +3163,12 @@ Moves: Sit to stand, Heel raises, Balance hold, Wall press, Side steps.
 
 ### Team contest: Fun Olympics final
 
+**Say it with energy:** “Medals, families and three favourite games: the big finale!”
+
 Three favourite games, team scores and medals. Families are invited. 4 teams.
 
+- **Set-up:** Three event areas: balloon net, buckets for the toss, a line of chairs for the relay.
+- **Music:** Opening march music and a medal fanfare. **Call:** “Let the games begin!”. **Twist:** Families join the last event.
 - **How a team wins:** Three events, team scores added up. Every level’s points count the same. Medals for everyone, a trophy for the winners and a star of the month.
 - **Umpires:** Each event is umpired by the two teams not playing in it.
 
@@ -2738,6 +3194,8 @@ Three favourite games, team scores and medals. Families are invited. 4 teams.
 
 ### Breathe and stretch: Laughter yoga
 
+“Laugh for no reason. It turns into real laughter in seconds!” Music: Light music.
+
 - **Active: Laughing walk-about.** Three minutes of laughter, two of breathing.
    1. Walk slowly round the room greeting people with a laugh instead of a namaste.
    2. Try the ‘milkshake’ and the ‘lion’ laughs.
@@ -2755,6 +3213,8 @@ Three favourite games, team scores and medals. Families are invited. 4 teams.
 
 ### Gyan: February: new games, and the twelve-week goal
 
+**Open with a show of hands:** What is your twelve-week goal? *(Answer: Write one number you want to beat by March.)*
+
 - Star of the month and the team medals are announced.
 - February brings new games and the next step on the Daily Five.
 - The twelve-week check is in late March: everyone picks one number to improve.
@@ -2764,7 +3224,13 @@ Three favourite games, team scores and medals. Families are invited. 4 teams.
 
 ### Brain game: Medals, star of the month and a group photograph
 
-Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.
+1. Team medals are announced from fourth to first.
+2. The star of the month is named and cheered.
+3. A group photograph with families.
+
+**Win:** Everyone who came all month gets a star.
+
+Keep it light: nobody is put on the spot, and anyone may pass.
 
 **After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.
 

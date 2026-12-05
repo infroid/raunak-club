@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Pass-it-on relay",
+  "hook": "Over your head, down the line and back. Don’t drop the ball!",
   "summary": "Shoulder reach and trunk rotation, with team spirit.",
+  "setup": "Each team in a line, a chair behind every player.",
+  "energy": {
+    "music": "Fast, fun music",
+    "call": "“Over!” then “Twist!”",
+    "twist": "Last race: overhead, then twist, then overhead."
+  },
   "focus": [
     "mobility",
     "coordination"

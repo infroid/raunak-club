@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Laughter yoga",
+  "hook": "Laugh for no reason. It turns into real laughter in seconds!",
   "summary": "Guided laughter that turns into real laughter, then slow breathing.",
+  "setup": "Space to walk round the room.",
+  "energy": {
+    "music": "Light music",
+    "call": "“Ha ha, ho ho!”",
+    "twist": "The lion laugh: tongue out, hands up!"
+  },
   "focus": [
     "relaxation",
     "breathing",
@@ -12,6 +19,7 @@
   "levels": {
     "active": {
       "title": "Laughing walk-about",
+      "art": "laugh",
       "steps": [
         "Walk slowly round the room greeting people with a laugh instead of a namaste.",
         "Try the ‘milkshake’ and the ‘lion’ laughs.",
@@ -21,6 +29,7 @@
     },
     "steady": {
       "title": "Laughing at the chairs",
+      "art": "laugh",
       "steps": [
         "Stand at your chair and laugh with the people either side.",
         "Gentle laughs only: ‘ho ho, ha ha ha’ with claps.",
@@ -30,6 +39,7 @@
     },
     "gentle": {
       "title": "Seated laughter",
+      "art": "danceSeat",
       "steps": [
         "Seated, clap and chant ‘ho ho, ha ha ha’.",
         "Smile and laugh with your neighbour.",

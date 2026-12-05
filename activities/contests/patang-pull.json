@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Patang pull",
+  "hook": "Pull the band like a kite string. Who brings their kite home first?",
   "summary": "Pull the band as if hauling in a kite string: upper-back and arm strength for posture, reaching and carrying.",
+  "setup": "Teams in a line, one band per team, a partner to hold the middle.",
+  "energy": {
+    "music": "Sankranti or kite-flying songs",
+    "call": "“Pull! … And slow back!”",
+    "twist": "Final: the whole team pulls together for ten."
+  },
   "focus": [
     "strength"
   ],
@@ -19,7 +26,7 @@
   "levels": {
     "active": {
       "title": "Standing band set",
-      "art": "bandPullStand",
+      "art": "kite",
       "steps": [
         "Pull-apart: hold a medium band at chest height and pull your hands wide, squeezing your shoulder blades. Ten times.",
         "Row: a partner holds the middle, you pull both ends to your ribs. Ten times.",
@@ -41,7 +48,7 @@
     },
     "gentle": {
       "title": "Seated band set",
-      "art": "bandPullSeat",
+      "art": "bandRowSeat",
       "steps": [
         "Pull-apart: hold a light band at chest height and pull your hands wide. Eight times.",
         "Row: loop the band round your feet and pull back to your ribs. Eight times.",

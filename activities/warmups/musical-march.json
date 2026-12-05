@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Musical march",
+  "hook": "March to the music, freeze when it stops!",
   "summary": "Raise the heart rate gently and practise stopping on a signal.",
+  "setup": "Everyone in rows with a chair behind.",
+  "energy": {
+    "music": "Old Hindi film songs",
+    "call": "Music stops: “Freeze!”",
+    "twist": "Last round: freeze on one leg (Active)."
+  },
   "focus": [
     "stamina",
     "balance"

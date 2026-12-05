@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Pass the parcel",
+  "hook": "Pass the parcel! When the music stops, you lead the move.",
   "summary": "Laughter, a little surprise, and every joint warmed by a different leader.",
+  "setup": "Everyone seated in a circle.",
+  "energy": {
+    "music": "Party music that stops at random",
+    "call": "Music stops: “Your turn to lead!”",
+    "twist": "A small surprise inside the last layer."
+  },
   "focus": [
     "mobility",
     "mind"
@@ -14,6 +21,7 @@
   "levels": {
     "active": {
       "title": "Lead five arm circles, standing",
+      "art": "parcel",
       "steps": [
         "Sit in the circle and pass the parcel to the music.",
         "When the music stops, the holder stands and leads five big arm circles.",
@@ -23,6 +31,7 @@
     },
     "steady": {
       "title": "Lead from your chair",
+      "art": "parcel",
       "steps": [
         "Pass the parcel to the music.",
         "When you hold it at the stop, lead five arm circles standing at your chair or seated.",
@@ -32,6 +41,7 @@
     },
     "gentle": {
       "title": "Seated shoulder rolls",
+      "art": "parcel",
       "steps": [
         "Pass the parcel seated.",
         "When you hold it at the stop, lead five slow shoulder rolls or wrist circles.",

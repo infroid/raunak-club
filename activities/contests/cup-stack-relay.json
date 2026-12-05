@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Cup-stack relay",
+  "hook": "Build the pyramid, take it down, pass it on. Fastest team wins!",
   "summary": "Build and unbuild a cup pyramid against the clock: quick hands, sharp eyes and standing balance.",
+  "setup": "One table per team with six plastic cups. Team lines up behind the table.",
+  "energy": {
+    "music": "Fast, cheerful music",
+    "call": "“Ready, steady, stack!”",
+    "twist": "Last round: build it with your other hand only."
+  },
   "focus": [
     "coordination",
     "mind",
@@ -21,7 +28,7 @@
   "levels": {
     "active": {
       "title": "Standing, both hands, six cups",
-      "art": "relayStand",
+      "art": "cupStack",
       "steps": [
         "Stand at the table, feet hip-width apart.",
         "Build a pyramid of three, two, one using both hands.",
@@ -34,7 +41,7 @@
     },
     "steady": {
       "title": "Standing, three cups",
-      "art": "relayStand",
+      "art": "cupStack",
       "steps": [
         "Stand at the table with your hip touching its edge.",
         "Build a pyramid of two and one.",
@@ -46,7 +53,7 @@
     },
     "gentle": {
       "title": "Seated, three cups",
-      "art": "relaySeat",
+      "art": "cupStack",
       "steps": [
         "Sit at the table, close in.",
         "Build a pyramid of two and one.",

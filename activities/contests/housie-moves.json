@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Housie moves",
+  "hook": "Tambola with a twist: every number has a move!",
   "summary": "Tambola, with a move for every number called: listening, memory and gentle movement in one.",
+  "setup": "Players in rows with chairs behind them. One ticket per team. A number board at the front.",
+  "energy": {
+    "music": "A drum roll before each number",
+    "call": "“Number 22, two little ducks: march!”",
+    "twist": "Full house wins a prize for the whole team."
+  },
   "focus": [
     "mind",
     "stamina",
@@ -23,7 +30,7 @@
   "levels": {
     "active": {
       "title": "Standing moves",
-      "art": "marchStand",
+      "art": "clapStand",
       "steps": [
         "Stand with your chair behind you.",
         "Arm moves: overhead reach, punches or arm circles.",

@@ -56,16 +56,18 @@ const AV = (() => {
     const v = a.levels[level];
     const l = LV[level];
     const type = LIBRARY.types[a.type];
-    const fig = v.art ? `<figure>${FIG(v.art)}<figcaption>${esc(l.name)}: ${esc(lower(v.title))}</figcaption></figure>` : "";
+    const fig = v.art ? `<figure>${FIG(v.art)}<figcaption>${esc(l.name)}: ${esc(lower(v.title))}<br><a class="gif-link" href="assets/gif/${v.art}.gif" download>Save as a GIF to share on WhatsApp</a></figcaption></figure>` : "";
     const sources = (a.sources || []).map((s) => `<li><a href="${esc(LIBRARY.sources[s].url)}" rel="noopener">${esc(LIBRARY.sources[s].label)}</a></li>`).join("");
     return `
       <article class="game act act--${a.type}" data-activity="${a.id}">
         <header>
           <p class="game-time">${opts.time ? esc(opts.time) : esc(type.name)}</p>
           <h3>${opts.link ? `<a href="activities.html#${a.id}">${esc(a.name)}</a>` : esc(a.name)}</h3>
+          <p class="act-hook">${esc(a.hook)}</p>
           <p>${esc(a.summary)}</p>
           <p class="chips">${chips(a)}</p>
         </header>
+        <p class="act-setup"><strong>Set-up:</strong> ${esc(a.setup)}</p>
         ${a.contest ? `<div class="contest">
           <div><h4>How you win</h4><p>${esc(a.contest.play)}</p></div>
           <div><h4>Who keeps it fair</h4><p>${esc(a.contest.fair)}</p></div>
@@ -87,6 +89,7 @@ const AV = (() => {
               <div><dt>Effort</dt><dd>${esc(l.effort)}</dd></div>
               ${opts.compact ? "" : `<div><dt>The leader says</dt><dd><ul class="cues">${a.cues.map((c) => `<li>${esc(c)}</li>`).join("")}</ul></dd></div>`}
               ${a.kit.length ? `<div><dt>You need</dt><dd>${a.kit.map(esc).join("; ")}</dd></div>` : ""}
+              <div><dt>Make it lively</dt><dd>🎵 ${esc(a.energy.music)}. 📣 ${esc(a.energy.call)}${a.energy.twist ? `. ✨ ${esc(a.energy.twist)}` : ""}</dd></div>
               <div class="care"><dt>Take care</dt><dd>${esc(a.safety)} Calling a rest for yourself or a team-mate never costs a point.</dd></div>
             </dl>
             ${!opts.compact && sources ? `<details class="sources"><summary>Where this comes from</summary><ul>${sources}</ul></details>` : ""}
@@ -99,6 +102,7 @@ const AV = (() => {
   function brief(a) {
     const v = a.levels[level];
     return `<strong>${esc(LIBRARY.types[a.type].slot)}: ${esc(a.name)}</strong>
+      <p>${esc(a.hook)}</p>
       <p><span class="lvl-tag lvl--${level}"><strong>${esc(LV[level].name)}</strong> ${esc(v.title)}</span></p>
       <ol class="how how--brief">${v.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>
       <p class="small">${esc(v.dose)} <a href="activities.html#${a.id}">All three levels</a></p>`;

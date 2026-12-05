@@ -577,3 +577,61 @@ html { scroll-padding-top: calc(var(--head-h, 0px) + 0.5rem); }
 
 /* Daily plan: what the morning trains and its everyday win */
 .day-win { margin-top: 0.75rem; padding: 0.75rem 1rem; border-left: 4px solid currentColor; background: rgba(0, 0, 0, 0.04); border-radius: 0.25rem; line-height: 1.5; }
+
+/* ---------- Daily plan: the morning as a lively programme ---------- */
+.today-win { display: grid; gap: 0.2rem; margin: 1rem 0 1.25rem; padding: 1rem 1.2rem; border-radius: 1.25rem; background: var(--marigold); color: var(--ink); max-width: 46rem; }
+.today-win span { font: 700 0.85rem/1.2 var(--body); text-transform: uppercase; letter-spacing: 0.06em; }
+.today-win strong { font: 800 clamp(1.35rem, 4.5vw, 1.8rem)/1.15 var(--display); }
+.today-win em { font-style: normal; font-size: 1rem; }
+.prog { list-style: none; margin: 1.5rem 0; padding: 0; display: grid; gap: 1.1rem; max-width: 52rem; }
+.prog-card { background: var(--white); border: 2px solid var(--line); border-radius: 1.25rem; padding: 1rem 1.1rem 1.1rem; }
+.prog-head { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 0.75rem; margin-bottom: 0.6rem; }
+.prog-ico { font-size: 1.7rem; width: 2.8rem; height: 2.8rem; display: grid; place-items: center; border-radius: 50%; background: var(--leaf); }
+.prog-time { display: block; font: 700 0.95rem/1.2 var(--display); color: var(--peacock); font-variant-numeric: tabular-nums; }
+.prog-head h3 { font-size: 1.35rem; }
+.prog-min { font: 700 0.85rem/1 var(--body); background: var(--chalk); border: 1.5px solid var(--line); border-radius: 999px; padding: 0.3rem 0.6rem; white-space: nowrap; }
+.prog-name { font: 800 1.3rem/1.2 var(--display); margin: 0.4rem 0 0.2rem; }
+.prog-hook { font-size: 1.15rem; font-weight: 500; color: var(--rani); margin: 0 0 0.75rem; }
+.prog-body { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 1rem; align-items: start; }
+.pfig { margin: 0; background: var(--leaf); border-radius: 1rem; padding: 0.4rem; }
+.pfig svg, .five svg { display: block; width: 100%; height: auto; }
+.big-steps { margin: 0.4rem 0 0.6rem; padding-left: 0; list-style: none; counter-reset: s; display: grid; gap: 0.45rem; }
+.big-steps li { counter-increment: s; display: grid; grid-template-columns: 2rem 1fr; gap: 0.5rem; align-items: start; font-size: 1.08rem; line-height: 1.45; }
+.big-steps li::before { content: counter(s); display: grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--ink); color: var(--marigold); font: 800 0.95rem/1 var(--display); }
+.dose { font-size: 1rem; margin: 0.2rem 0 0.4rem; }
+.energy { list-style: none; padding: 0; margin: 0.75rem 0 0.4rem; display: grid; gap: 0.4rem; }
+.energy li { display: grid; grid-template-columns: 1.8rem 1fr; gap: 0.4rem; font-size: 1rem; line-height: 1.4; background: var(--chalk); border-radius: 0.75rem; padding: 0.45rem 0.6rem; }
+.energy strong { display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--peacock); }
+.cheers { list-style: none; padding: 0; margin: 0.6rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.5rem; }
+.cheers li { border-left: 8px solid var(--team); background: var(--chalk); border-radius: 0.75rem; padding: 0.45rem 0.7rem; display: grid; }
+.cheers span { font-size: 0.98rem; }
+.prog--five { border-color: var(--marigold); }
+.dose-banner { font-weight: 600; background: var(--chalk); border-radius: 0.75rem; padding: 0.55rem 0.75rem; }
+.five { list-style: none; padding: 0; margin: 0.5rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 0.6rem; }
+.five li { position: relative; display: grid; gap: 0.2rem; align-content: start; background: var(--leaf); border-radius: 1rem; padding: 0.5rem 0.6rem 0.7rem; font-size: 0.98rem; line-height: 1.35; }
+.five strong { font: 800 1.05rem/1.2 var(--display); }
+.five em { font-size: 0.9rem; color: var(--peacock); }
+.five-n { position: absolute; top: 0.4rem; left: 0.5rem; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--ink); color: var(--marigold); display: grid; place-items: center; font: 800 0.9rem/1 var(--display); }
+.prog--contest { border: 3px solid var(--ink); }
+.prog--contest .prog-ico { background: var(--marigold); }
+.contest-card .setup, .contest-card .win-line { font-size: 1.02rem; margin: 0 0 0.6rem; }
+.your-turn { margin-top: 0.6rem; border-top: 2px dashed var(--line); padding-top: 0.6rem; }
+.more { margin: 0.6rem 0; font-size: 1rem; }
+.more summary { cursor: pointer; font-weight: 600; color: var(--peacock); }
+.chat { font: 700 1.25rem/1.35 var(--display); background: var(--leaf); border-radius: 1rem; padding: 0.8rem 1rem; margin: 0; }
+.ask { background: var(--ink); color: var(--chalk); border-radius: 1rem; padding: 0.8rem 1rem; margin-bottom: 0.6rem; }
+.ask p { margin: 0; font-size: 1.12rem; }
+.ask summary { cursor: pointer; color: var(--marigold); font-weight: 700; margin-top: 0.4rem; }
+.points { margin: 0.3rem 0 0.6rem; padding-left: 1.2rem; display: grid; gap: 0.35rem; }
+.action { background: var(--marigold); border-radius: 0.75rem; padding: 0.6rem 0.8rem; }
+.brain { margin-top: 0.9rem; border-top: 2px dashed var(--line); padding-top: 0.4rem; }
+@media (max-width: 40rem) {
+  .prog-body { grid-template-columns: 1fr; }
+  .pfig { max-width: 20rem; }
+  .prog-card { padding: 0.85rem 0.85rem 1rem; }
+  .five { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.act-hook { font-size: 1.15rem; font-weight: 600; color: var(--marigold); }
+.act-setup { margin: 0; padding: 0.8rem 1.4rem; background: var(--leaf); font-size: 1.02rem; max-width: none; }
+.act-card-hook { font-weight: 500; color: var(--rani); }
+.gif-link { font-size: 0.9rem; font-weight: 500; }
