@@ -574,4 +574,3 @@ html { scroll-padding-top: calc(var(--head-h, 0px) + 0.5rem); }
   .nav-drop-menu { display: block; position: static; border: 0; box-shadow: none; padding: 0 0 0 1rem; min-width: 0; background: none; }
   .site-nav .nav-drop-menu a { padding: 0.8rem 0.25rem; }
 }
-
