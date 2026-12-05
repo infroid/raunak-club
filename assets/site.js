@@ -9,6 +9,7 @@ const SITE = {
   royaltyRate: 0.10,
   collectionRate: 0.90,   // share of list fees actually collected (pauses, travel, late payers)
   contingency: 0.05,
+  gstRate: 0.05,          // fitness services; prices include GST if the business is registered
   centralTeamCost: 140000,
   listFee: 3000,          // founding members pay 2,500; six-month plans taken by 31 Dec pay 500 less
   capacity: 20,
@@ -23,8 +24,8 @@ const inr = (n) => (n < 0 ? "−" : "") + "₹" + Math.abs(Math.round(n)).toLoca
 const COST_LINES = [
   { k: "leader", label: "Session leader", yours: 5200, low: 5000, likely: 10000, high: 15000, perBatch: true,
     basis: "Draft: ₹200 a session. A Gurugram studio advertises ₹4,000–5,000 a month for a part-time morning trainer; freelance group rates of ₹240–480 an hour come to ₹9,400–18,700." },
-  { k: "assistants", label: "Two assistants, one man and one woman", yours: 6000, low: 7600, likely: 8000, high: 10000, perBatch: true,
-    basis: "Draft: ₹3,000 each. Haryana’s unskilled minimum wage of ₹585 a day works out to about ₹3,800 each for two hours a day." },
+  { k: "assistants", label: "Two assistants, one man and one woman", yours: 6000, low: 8600, likely: 8600, high: 10000, perBatch: true,
+    basis: "Draft: ₹3,000 each. Haryana’s unskilled minimum wage of ₹585 a day (₹73 an hour), for 2¼ hours a day including setup and pack-down over 26 days, is about ₹4,300 each. The legal floor, so the low estimate too." },
   { k: "physio", label: "Physiotherapist visits", yours: 0, low: 1200, likely: 3000, high: 6000,
     basis: "Not in the draft. Two to four visits a month at ₹600–1,500." },
   { k: "props", label: "Props and consumables", yours: 1300, low: 1000, likely: 1300, high: 1500, perBatch: true,
@@ -48,7 +49,7 @@ const COST_LINES = [
 ];
 
 /* ---- One economic model, used by every calculator and table ---- */
-function batchModel({ members, fee, batches = 1, leader = "hire", scenario = "likely", royalty = 0, collection = SITE.collectionRate }) {
+function batchModel({ members, fee, batches = 1, leader = "hire", scenario = "likely", royalty = 0, collection = SITE.collectionRate, gst = false }) {
   const extra = batches - 1;
   const lines = {};
   let operating = 0;
@@ -62,7 +63,8 @@ function batchModel({ members, fee, batches = 1, leader = "hire", scenario = "li
   });
   const cushion = scenario === "yours" ? 0 : operating * SITE.contingency;
   operating += cushion;
-  const revenue = members * fee * batches * (scenario === "yours" ? 1 : collection);
+  // With GST registration, the published fee includes 5% tax, so the club keeps fee ÷ 1.05.
+  const revenue = members * fee * batches * (scenario === "yours" ? 1 : collection) / (gst ? 1 + SITE.gstRate : 1);
   const royaltyDue = revenue * royalty;
   return { revenue, lines, cushion, operating, royaltyDue, keep: revenue - operating - royaltyDue };
 }
@@ -319,6 +321,10 @@ function fillFigures() {
     beSelfBlend: breakEven({ fee: 2750, leader: "self" }),
     beHireLaunch: breakEven({ fee: 2250 }),
     beSelfLaunch: breakEven({ fee: 2250, leader: "self" }),
+    beHireListGst: breakEven({ fee, gst: true }),
+    beSelfListGst: breakEven({ fee, leader: "self", gst: true }),
+    beHireLaunchGst: breakEven({ fee: 2250, gst: true }),
+    beSelfLaunchGst: breakEven({ fee: 2250, leader: "self", gst: true }),
     beLowList: breakEven({ fee, scenario: "low" }),
     beHighList: breakEven({ fee, scenario: "high" }),
     loss10Hire: inr(-keep({ members: 10, fee: 2500 })),
