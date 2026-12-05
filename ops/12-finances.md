@@ -90,7 +90,7 @@ Launch prepayments reduce the cash needed: 12 members on 6-month plans at ₹2,0
 
 ## Two batches (later)
 
-The second batch adds a leader's time (if hired), the assistants' extra hours (₹8,600 → ₹16,200 for two at ₹8,100 each), props, water, celebrations and cover, and a second hall slot fee. The physio and equipment lines grow by about half; insurance, marketing and admin are shared. Use the calculator on `business-model.html` and update the assistant figure to ₹4,300.
+The second batch adds a leader's time (if hired), the assistants' extra hours (₹8,600 → ₹16,200 for two at ₹8,100 each), props, water, celebrations and cover, and a second hall slot fee. The physio and equipment lines grow by about half; insurance, marketing and admin are shared. Use the calculator on `business-model.html` (updated 5 Dec with these figures and a GST case).
 
 ## Monthly finance routine (organiser)
 
@@ -107,4 +107,4 @@ The second batch adds a leader's time (if hired), the assistants' extra hours (�
 
 | Date | Change |
 | --- | --- |
-| 5 Dec 2026 | First version. Assistants ₹4,000 → ₹4,300 each; kit ₹18,200 → ₹30,000; trial week ₹8,000 → ₹16,000; prepaid collection 100%; founding-first revenue. |
+| 5 Dec 2026 | First version; site calculator updated to match (assistants, kit, trial week, chairs, GST case). Assistants ₹4,000 → ₹4,300 each; kit ₹18,200 → ₹30,000; trial week ₹8,000 → ₹16,000; prepaid collection 100%; founding-first revenue. |

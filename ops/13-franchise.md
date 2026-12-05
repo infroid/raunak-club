@@ -18,7 +18,7 @@ Partner clubs open only after the 90-day pilot passes its scorecard ([08](08-att
 ## Checks on the numbers
 
 - **Joining fee vs kit.** The itemised kit is about ₹30,000 ([10](10-equipment.md)), not ₹18,000. At ₹30,000 the fee covers only the kit, and training is free. **Recommendation [A]:** ₹40,000 joining fee (kit ₹30,000 + training ₹10,000), or keep ₹30,000 and have partners buy chairs and the trunk themselves.
-- **Royalty.** 10% is the top of the usual 5% to 10% range for Indian fitness franchises **[V]** (FranchiseBazar, cited on the site). A partner leading their own batch at ₹3,000 needs about 10 members to break even; with a hired leader, about 14 (site calculator).
+- **Royalty.** 10% is the top of the usual 5% to 10% range for Indian fitness franchises **[V]** (FranchiseBazar, cited on the site). A partner leading their own batch at ₹3,000 needs about 10 members to break even; with a hired leader, about 15 (site calculator, 5 Dec).
 - **GST on royalty and joining fee [A]:** franchise fees are business services, usually 18% GST if Infroid is registered. Confirm with the accountant.
 
 ## Partner journey: about six weeks
