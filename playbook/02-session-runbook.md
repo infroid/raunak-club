@@ -27,7 +27,7 @@ Every member, every morning, before they play. The assistant asks four questions
 
 | Question | If the answer is worrying |
 | --- | --- |
-| 1. How are you feeling today? Any fever, cold or unusual tiredness? | Unwell: play Gentle only, or watch today. That is fine and still earns the attendance star. |
+| 1. How are you feeling today? Any fever, cold or unusual tiredness? | **Fever, or feeling feverish: no exercise today.** Go home and rest; come back when it has been gone a day. A mild cold or tiredness: Gentle only, or watch. Either way it still earns the attendance star. |
 | 2. Since yesterday, any chest pain, dizziness, fainting or unusual breathlessness? | **Yes: no exercise today.** Sit, rest, and call a family member to collect them. Suggest they see their doctor. Note it in the log. |
 | 3. Have you taken your usual morning medicines and eaten something? | Diabetes and no food: a biscuit or fruit first, and play Gentle. BP tablets missed: Gentle only. |
 | 4. Any new pain, fall or injury since your last morning? | Play Gentle for the affected part, and tell the leader. A fall since last time: log it. |
