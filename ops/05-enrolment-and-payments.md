@@ -83,7 +83,7 @@ Decided 5 December. Print them on the back of the receipt and the consent form.
 
 ## Enrolment day run sheet: Tuesday 15 December
 
-**[?]** Venue and hours not yet fixed (launch audit, 5 Dec). Proposed: clubhouse, **9:00 to 13:00 and 17:00 to 19:30**, so working sons and daughters can come in the evening **[A]**.
+**[?]** Venue and hours not yet fixed (launch audit, 5 Dec). Proposed: clubhouse open day, **10:00 to 13:00 and 17:00 to 19:00**, so working sons and daughters can come in the evening **[A]**. No pressure to pay on the day: launch prices stay open until 31 December.
 
 ### Stations
 
@@ -111,13 +111,13 @@ flowchart LR
 
 | Time | What |
 | --- | --- |
-| 8:00 | Setup (venue checklist in [02](02-venue-setup.md)), test the QR with ₹1 |
-| 8:45 | Team huddle: today's prices, the refund rule, "never promise a level" |
-| 9:00 | Doors open |
-| 11:00 | Five-minute demo: a warm-up game with volunteers (Gentle and Active side by side) |
+| 9:00 | Setup (venue checklist in [02](02-venue-setup.md)), test the QR with ₹1 |
+| 9:45 | Team huddle: today's prices, the refund rule, "never promise a level" |
+| 10:00 | Doors open |
+| 11:30 | Five-minute demo: a warm-up game with volunteers (Gentle and Active side by side) |
 | 13:00 | Morning close; count payments vs receipts; update the register |
 | 17:00 | Evening session; repeat the 18:00 demo for families |
-| 19:30 | Close; reconcile; WhatsApp thank-you to everyone who came, with the trial week dates |
+| 19:00 | Close; reconcile; WhatsApp thank-you to everyone who came, with the trial week dates |
 
 ### What to say (and not say)
 
