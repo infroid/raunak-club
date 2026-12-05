@@ -1,0 +1,365 @@
+{
+  "$comment": "Gyan of the day: the 10-minute talk before the closing game. One entry per topic; each morning in assets/plan.js names one by id, and no topic repeats. 'points' are the leader's talking notes (say them in your own words, Hindi or English); 'action' is the one thing members do afterwards. 'review' says who must approve the notes before use: physio for anything about health, food or the body, leader for the rest. Keep it practical, positive and short. Never promise medical outcomes.",
+  "topics": {
+    "how-it-works": {
+      "title": "How a Raunak morning works",
+      "kind": "club", "review": "leader",
+      "points": [
+        "Six parts every morning: namaste and team draw, warm-up game with the Daily Five, team contest, gupshup and rest, breathe and stretch, gyan and a brain game.",
+        "Every game has three versions: Active, Steady and Gentle. Your level can differ from game to game.",
+        "Teams are drawn fresh every day, so you play with everyone. Rivals umpire, so the scores are fair.",
+        "Rest whenever you like. It never costs your team a point."
+      ],
+      "action": "Take the fitness check at home tonight, if you haven’t already."
+    },
+    "scam-calls": {
+      "title": "Phone: spotting a scam call (OTP, KYC, ‘digital arrest’)",
+      "kind": "phone", "review": "leader",
+      "points": [
+        "No bank, police officer or courier ever asks for an OTP, a PIN or a screen-share on a call.",
+        "‘Digital arrest’ does not exist. Police do not hold anyone on a video call or ask for money to ‘clear your name’.",
+        "Pressure and fear (‘do it in ten minutes or your account closes’) are the sign of a scam. Hang up, then call your bank on the number printed on your card.",
+        "Report fraud on 1930, the national cyber-crime helpline, or at cybercrime.gov.in, as soon as possible."
+      ],
+      "action": "Save 1930 in your phone as ‘Cyber fraud helpline’ before you leave today."
+    },
+    "for-families": {
+      "title": "For families: what the club does and how it is run",
+      "kind": "family", "review": "leader",
+      "points": [
+        "Ninety minutes, six days a week, downstairs: games with three levels so every member plays safely at their own pace.",
+        "Every member does a fitness check, and the physiotherapist confirms their level.",
+        "Four numbers (leg strength, balance, walking and grip) are measured at the start, at 4 weeks and at 12 weeks, and shared with the member.",
+        "Families are welcome at the monthly Fun Olympics."
+      ],
+      "action": "Ask your parent to show you their numbers card each month."
+    },
+    "four-numbers": {
+      "title": "Your four numbers, and what twelve weeks can change",
+      "kind": "club", "review": "physio",
+      "points": [
+        "Chair stands tell us about leg strength: the strength you use for stairs, sofas and getting out of a car.",
+        "The balance holds tell us how steady you are when your feet are close together, as on a bus or in a queue.",
+        "Get up and go tells us how easily you stand, walk, turn and sit, all in one go.",
+        "Grip is a simple sign of overall strength. Together these four show your progress better than the weighing scale.",
+        "With steady practice, most people see a change in these numbers within weeks. We check again at 4 and 12 weeks."
+      ],
+      "action": "Keep your numbers card safe and bring it on check days."
+    },
+    "bathroom-safety": {
+      "title": "Home: making your bathroom safer",
+      "kind": "health", "review": "physio",
+      "points": [
+        "Most slips at home happen in the bathroom: wet floors, low lighting and getting up from the toilet.",
+        "A rubber mat in the bathing area and a grab rail by the toilet and the bath are cheap and quick to fit.",
+        "A night light on the way to the bathroom helps at 3 a.m.",
+        "Sit on a plastic stool to bathe and to wash your feet. Standing on one leg on a wet floor is the risk."
+      ],
+      "action": "Tonight, look at your bathroom and name one thing to change this week."
+    },
+    "winter-air": {
+      "title": "Winter: bad-air days and keeping active indoors",
+      "kind": "health", "review": "physio",
+      "points": [
+        "Check the air quality (AQI) on your phone each morning. The weather app or the SAMEER app shows it.",
+        "On very poor days (AQI above 300), skip the outdoor walk. The club’s mornings stay indoors with doors closed.",
+        "Outdoors on bad days, an N95 mask that fits well helps more than a cloth mask.",
+        "Keep moving indoors: the Daily Five takes five minutes in your own home."
+      ],
+      "action": "Find the AQI on your phone before you leave, with a neighbour’s help if needed."
+    },
+    "january-plan": {
+      "title": "January: your batch, your level card and the month ahead",
+      "kind": "club", "review": "leader",
+      "points": [
+        "Batch timings are announced today.",
+        "Each member gets a level card for January, confirmed by the physiotherapist.",
+        "Starting numbers for every member on Saturday 2 January, checks again on 28 January and in late March.",
+        "Launch prices close tonight."
+      ],
+      "action": "Tell the team which batch you want before you leave."
+    },
+    "morning-rules": {
+      "title": "How teams, umpires and stars work",
+      "kind": "club", "review": "leader",
+      "points": [
+        "Ribbons are drawn level by level, so every team has a fair share of Active, Steady and Gentle players.",
+        "Each team names a captain and an umpire. Umpires judge a rival team, never their own, and their word is final.",
+        "Stars on the wall chart: one for coming, one for a personal best, one for fair play.",
+        "Points come from good form and personal bests, never from speed alone."
+      ],
+      "action": "Learn the names of today’s team-mates."
+    },
+    "starting-card": {
+      "title": "Your starting card: what each number means",
+      "kind": "club", "review": "physio",
+      "points": [
+        "Your numbers are your own starting line, not a pass or a fail.",
+        "Chair stands: for people over 60, published averages range from about 10 to 19 depending on age and sex. Over 50 and under 60, simply beat your own number.",
+        "Balance: holding the heel-to-toe stand for 10 seconds is a good sign. If you can’t yet, it is the first thing we will build.",
+        "Get up and go: most people over 60 take under 10 seconds. The aim is a smooth, unhurried walk."
+      ],
+      "action": "Write your Daily Five sit-to-stand count on the card every Monday."
+    },
+    "leg-strength": {
+      "title": "Health: why leg strength matters more after fifty",
+      "kind": "health", "review": "physio",
+      "points": [
+        "Muscle strength drops slowly every year after fifty, unless the muscles are used against some effort.",
+        "Strong thighs make stairs, low sofas, toilets and cars easy. That is independence.",
+        "Walking alone keeps the heart healthy but does little for thigh strength. Sit-to-stands do.",
+        "It is never too late: strength training works at 80 as well."
+      ],
+      "action": "Do ten sit-to-stands from your sofa tonight, slowly."
+    },
+    "upi-safely": {
+      "title": "Phone: paying by UPI safely",
+      "kind": "phone", "review": "leader",
+      "points": [
+        "You enter your UPI PIN only to pay money. Never to receive it. A ‘collect request’ that asks for your PIN takes money out.",
+        "Check the name that appears before you pay. If it isn’t who you expect, stop.",
+        "Never scan a QR code to receive a refund or a prize.",
+        "Set a daily UPI limit in your bank app if you mostly pay small amounts."
+      ],
+      "action": "Pair up and check each other’s daily UPI limit in the bank app."
+    },
+    "knees-winter": {
+      "title": "Health: knees in the cold, and what helps",
+      "kind": "health", "review": "physio",
+      "points": [
+        "Many people feel stiffer knees in winter. Gentle movement is usually better than resting them all day.",
+        "Warm up before you climb stairs or walk: ankle circles and knee bends while seated.",
+        "Strong thigh muscles take load off the knee joint. That is why we do sit-to-stands daily.",
+        "Sharp pain, swelling or a knee that gives way needs a check with your doctor."
+      ],
+      "action": "Do ten seated knee straightenings each side before getting out of bed tomorrow."
+    },
+    "whatsapp-video": {
+      "title": "Phone: a WhatsApp video call, practised in pairs",
+      "kind": "phone", "review": "leader",
+      "points": [
+        "Open the chat, tap the camera icon at the top, and hold the phone at arm’s length at eye level.",
+        "Switch to the back camera to show something (a plant, a dish) with the turning-arrows button.",
+        "Add a second person to the call with the ‘add person’ icon.",
+        "Answer only video calls from people you know. Unknown video calls can be scams."
+      ],
+      "action": "Video-call a grandchild or a friend today."
+    },
+    "protein": {
+      "title": "Food: protein after fifty (dal, paneer, curd, eggs)",
+      "kind": "food", "review": "physio",
+      "points": [
+        "Muscles need protein to rebuild after exercise, and many Indian breakfasts are low in it.",
+        "Spread protein through the day: a bowl of dal, a katori of curd, paneer, sprouts, besan cheela, eggs or milk.",
+        "A good aim: some protein at every meal, not just at dinner.",
+        "If you have kidney disease or a special diet, ask your doctor how much is right for you."
+      ],
+      "action": "Add one protein food to tomorrow’s breakfast."
+    },
+    "old-photo": {
+      "title": "Show and tell: one old photograph",
+      "kind": "memories", "review": "leader",
+      "points": [
+        "Members who brought a photograph tell its story in one minute: where, when and who.",
+        "The leader keeps time kindly, so everyone who wants a turn gets one.",
+        "Stories are not to be shared outside the room without permission."
+      ],
+      "action": "Bring a photograph next Saturday if you didn’t today."
+    },
+    "bones-sun": {
+      "title": "Health: bones, calcium, vitamin D and winter sun",
+      "kind": "health", "review": "physio",
+      "points": [
+        "Bones need calcium (milk, curd, paneer, ragi, til) and vitamin D, which the skin makes in sunlight.",
+        "Many Indians are low in vitamin D despite the sun. A blood test tells you; your doctor decides on tablets.",
+        "Bones also need load: standing, walking and strength moves keep them stronger.",
+        "Good balance and strong legs protect bones by preventing slips in the first place."
+      ],
+      "action": "Sit in the winter sun for a while today, arms and face uncovered."
+    },
+    "cab-share": {
+      "title": "Phone: booking a cab and sharing your trip",
+      "kind": "phone", "review": "leader",
+      "points": [
+        "Open the cab app, type where you are going, choose the car type and confirm the pickup point.",
+        "Before you get in, match the car number on the screen with the number plate.",
+        "Tap ‘share trip’ so a family member can follow the ride live.",
+        "Pay through the app or in cash at the end. Never share an OTP with the driver except the ride-start code the app shows."
+      ],
+      "action": "Book a practice ride to the society gate with a partner (and cancel it before it arrives)."
+    },
+    "lohri": {
+      "title": "Lohri: the bonfire, rewri, gajak and the harvest",
+      "kind": "festival", "review": "leader",
+      "points": [
+        "Lohri marks the end of the coldest days and the sugarcane and rabi harvest in Punjab.",
+        "Members share how Lohri was celebrated where they grew up.",
+        "A song or a boli from anyone who wants to."
+      ],
+      "action": "Wish a neighbour you haven’t met yet a happy Lohri."
+    },
+    "sankranti": {
+      "title": "Sankranti across India: Lohri, Pongal, Bihu, Uttarayan",
+      "kind": "festival", "review": "leader",
+      "points": [
+        "One festival, many names: Makar Sankranti, Pongal in Tamil Nadu, Magh Bihu in Assam, Uttarayan in Gujarat, Khichdi in Uttar Pradesh and Bihar.",
+        "It marks the sun moving north and longer days ahead.",
+        "Members from each region describe one food or custom from home."
+      ],
+      "action": "Teach someone one word from your mother tongue today."
+    },
+    "medicine-list": {
+      "title": "Health: a medicine list for your wallet",
+      "kind": "health", "review": "physio",
+      "points": [
+        "Write every medicine you take, its dose and when, on one card. Include eye drops and supplements.",
+        "Add your allergies, your doctor’s name and number, and one family contact.",
+        "Keep one copy in your wallet and a photo on your phone.",
+        "Take the list to every doctor’s visit, so nothing is doubled or missed."
+      ],
+      "action": "Fill in the blank medicine card we hand out today, with family help if needed."
+    },
+    "scam-forwards": {
+      "title": "Phone: checking a WhatsApp forward before you share it",
+      "kind": "phone", "review": "leader",
+      "points": [
+        "‘Forwarded many times’ above a message means nobody knows who wrote it.",
+        "Miracle cures, urgent warnings and ‘share with ten people’ messages are almost always false.",
+        "Search the claim on Google with the word ‘fact check’ before sharing.",
+        "Never click links promising free gifts, pensions or prizes."
+      ],
+      "action": "Next time a forward surprises you, ask your team-mates about it before sharing."
+    },
+    "diabetes-feet": {
+      "title": "Health: diabetes and looking after your feet",
+      "kind": "health", "review": "physio",
+      "points": [
+        "Diabetes can reduce feeling in the feet, so small cuts go unnoticed.",
+        "Look at your feet every day, including between the toes. Use a mirror or ask family.",
+        "Wear soft, closed, well-fitting shoes; avoid walking barefoot, even at home.",
+        "Show any cut, blister or colour change that doesn’t heal in a few days to your doctor."
+      ],
+      "action": "Check your feet tonight before bed."
+    },
+    "phone-big-text": {
+      "title": "Phone: bigger text, a louder ring and the emergency SOS button",
+      "kind": "phone", "review": "leader",
+      "points": [
+        "Settings, Display: make the text and icons bigger.",
+        "Settings, Sound: raise the ring volume and turn on vibration.",
+        "Set up Emergency SOS: on most phones, pressing the power button quickly three to five times calls 112 and can alert your family. Set it up with family; don’t test it by actually calling.",
+        "Add an emergency contact that shows on the lock screen."
+      ],
+      "action": "Pair up and set up each other’s emergency contact."
+    },
+    "sleep-winter": {
+      "title": "Health: sleeping well in winter",
+      "kind": "health", "review": "physio",
+      "points": [
+        "Morning light and daytime activity help the body clock, and the club helps with both.",
+        "Keep tea and coffee to the morning, and dinner light and early.",
+        "A short afternoon nap is fine. Long naps make the night harder.",
+        "If you snore heavily or wake tired every day, mention it to your doctor."
+      ],
+      "action": "Put the phone away 30 minutes before bed tonight."
+    },
+    "digilocker": {
+      "title": "Phone: DigiLocker for Aadhaar, PAN and records",
+      "kind": "phone", "review": "leader",
+      "points": [
+        "DigiLocker is the government’s free app for official copies of Aadhaar, PAN, driving licence and more.",
+        "Sign in with your Aadhaar-linked mobile number and an OTP that only you enter.",
+        "Documents fetched in DigiLocker are accepted as valid copies in many offices.",
+        "Never let anyone else enter the OTP for you."
+      ],
+      "action": "Install DigiLocker with a family member’s help this week."
+    },
+    "water-winter": {
+      "title": "Health: drinking enough water in winter",
+      "kind": "health", "review": "physio",
+      "points": [
+        "We feel less thirsty in the cold, and thirst weakens with age, so many people drink too little in winter.",
+        "Too little water can bring headaches, constipation, dizziness on standing and urine infections.",
+        "Keep a bottle in sight and sip through the morning. Warm water and soups count.",
+        "If a doctor has limited your fluids for heart or kidney reasons, follow that advice."
+      ],
+      "action": "Finish your water bottle before lunch today."
+    },
+    "eyes-ears": {
+      "title": "Health: looking after your eyes and ears",
+      "kind": "health", "review": "physio",
+      "points": [
+        "Get your eyes checked once a year: cataract, glaucoma and the right glasses all matter for balance on stairs.",
+        "Good light on stairs and in passages helps more than people expect.",
+        "If you often ask people to repeat themselves, a hearing test is quick and painless.",
+        "Clean glasses and a working hearing aid make every conversation easier."
+      ],
+      "action": "Check that the stair light in your block works, and report it if it doesn’t."
+    },
+    "emergency-card": {
+      "title": "Your emergency card: who to call and what to say",
+      "kind": "health", "review": "physio",
+      "points": [
+        "112 is India’s single emergency number for police, fire and ambulance.",
+        "Keep a card in your wallet: name, blood group, conditions, medicines, allergies and two family numbers.",
+        "For a sudden drooping face, weak arm or slurred speech, call 112 at once and note the time. Minutes matter.",
+        "Tell the person on the phone the society name, tower and flat number clearly."
+      ],
+      "action": "Add your society address to your emergency card today."
+    },
+    "republic-memories": {
+      "title": "Republic Day: a memory from an early Republic Day",
+      "kind": "memories", "review": "leader",
+      "points": [
+        "Members share a memory: a parade watched on the radio or TV, a school function, a flag hoisting.",
+        "The leader asks the oldest member present to begin.",
+        "One minute each, so everyone who wants to can share."
+      ],
+      "action": "Tell a grandchild your Republic Day memory this week."
+    },
+    "photos-phone": {
+      "title": "Phone: taking, finding and sending photographs",
+      "kind": "phone", "review": "leader",
+      "points": [
+        "Hold the phone steady with both hands, and tap the screen where you want it sharp before you press the button.",
+        "Find photos in the Gallery or Photos app; search by a word like ‘flower’ to find them faster.",
+        "Share a photo on WhatsApp with the paperclip or plus button, then Gallery.",
+        "Delete blurry copies to keep the phone fast."
+      ],
+      "action": "Send today’s team photograph to your family."
+    },
+    "four-week-numbers": {
+      "title": "Reading your four-week numbers",
+      "kind": "club", "review": "physio",
+      "points": [
+        "Compare each number with your starting card. A gain of even one or two chair stands is real progress.",
+        "Some numbers stay the same at four weeks. Strength builds first in the nerves, then in the muscle; most of the change shows by twelve weeks.",
+        "A number that went down is usually a bad day, a cold or poor sleep. We look at the trend, not one check.",
+        "The physiotherapist uses these numbers to suggest moving up a level in some games."
+      ],
+      "action": "Show your card to your family this weekend."
+    },
+    "memory-habits": {
+      "title": "Mind: habits that help memory (names, lists, routines)",
+      "kind": "mind", "review": "physio",
+      "points": [
+        "Keep keys, glasses and phone in one fixed place every time.",
+        "When you meet someone, say their name back once, and link it to something you know.",
+        "Write lists, use phone reminders, and learn one new thing every month (a song, a game, a skill).",
+        "Daily movement, good sleep and company all help the brain as well as the body."
+      ],
+      "action": "Pick one fixed place for your keys tonight."
+    },
+    "february-plan": {
+      "title": "February: new games, and the twelve-week goal",
+      "kind": "club", "review": "leader",
+      "points": [
+        "Star of the month and the team medals are announced.",
+        "February brings new games and the next step on the Daily Five.",
+        "The twelve-week check is in late March: everyone picks one number to improve.",
+        "Bring a friend for a free taster morning in February."
+      ],
+      "action": "Write your twelve-week goal on your card."
+    }
+  }
+}

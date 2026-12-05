@@ -18,6 +18,8 @@ const levelsFile = readJSON("levels.json");
 const { sources } = readJSON("sources.json");
 const tags = readJSON("tags.json");
 const assessment = readJSON("assessment.json");
+const dailyFive = readJSON("daily-five.json");
+const gyan = readJSON("gyan.json").topics;
 const LEVEL_IDS = levelsFile.levels.map((l) => l.id);
 
 /* ---- Load and check every activity ---- */
@@ -75,21 +77,89 @@ for (const type of Object.keys(tags.types)) {
   }
 }
 
+/* ---- Check the Daily Five ---- */
+(() => {
+  const where = "activities/daily-five.json";
+  if (!isText(dailyFive.name) || !isText(dailyFive.summary)) fail(where, "needs a name and a summary");
+  (dailyFive.sources || []).filter((k) => !sources[k]).forEach((k) => fail(where, `unknown source "${k}"`));
+  if (!Array.isArray(dailyFive.moves) || dailyFive.moves.length !== 5) fail(where, "needs exactly five moves");
+  (dailyFive.moves || []).forEach((m) => {
+    if (!isText(m.name) || !isText(m.why)) fail(where, `move "${m.id}" needs a name and a why`);
+    if (m.art && !FIG(m.art)) fail(where, `move "${m.id}": picture "${m.art}" does not exist`);
+    LEVEL_IDS.forEach((lv) => { if (!isText((m.levels || {})[lv])) fail(where, `move "${m.id}" is missing the ${lv} version`); });
+  });
+  Object.entries(dailyFive.stages || {}).forEach(([id, st]) => {
+    if (!isText(st.name) || !isText(st.plain)) fail(where, `stage "${id}" needs a name and plain words`);
+    LEVEL_IDS.forEach((lv) => { if (!isText((st.dose || {})[lv])) fail(where, `stage "${id}" is missing the ${lv} dose`); });
+  });
+})();
+
+/* ---- Check the gyan topics ---- */
+Object.entries(gyan).forEach(([id, g]) => {
+  const where = `activities/gyan.json, ${id}`;
+  if (!isText(g.title) || !isText(g.action)) fail(where, "needs a title and an action");
+  if (!isTextList(g.points, 2)) fail(where, "needs at least two talking points");
+  if (!["physio", "leader"].includes(g.review)) fail(where, `"review" must be physio or leader`);
+  if (/\bchai\b/i.test(JSON.stringify(g))) fail(where, "no chai mentions (marketing rule)");
+});
+
 /* ---- Check the plan against the activities ---- */
 const slotType = { warm: "warmups", game: "contests", cool: "cooldowns" };
 const seenDates = new Set();
-PLAN.days.forEach((d) => {
+const seenGyan = {};
+Object.entries(PLAN.weeks).forEach(([w, wk]) => { if (!dailyFive.stages[wk.stage]) fail(`assets/plan.js, week ${w}`, `unknown Daily Five stage "${wk.stage}"`); });
+PLAN.days.forEach((d, i) => {
   const where = `assets/plan.js, ${d.date}`;
   if (seenDates.has(d.date)) fail(where, "date appears twice");
+  if (i && d.date <= PLAN.days[i - 1].date) fail(where, "days must be in date order");
   seenDates.add(d.date);
   if (!PLAN.weeks[d.w]) fail(where, `unknown week "${d.w}"`);
   if (!PLAN.phases[d.phase]) fail(where, `unknown phase "${d.phase}"`);
+  if (!PLAN.themes[d.theme]) fail(where, `unknown theme "${d.theme}"`);
+  if (!isText(d.win)) fail(where, `"win" (the everyday skill) is missing`);
+  if (!isText(d.brain) || !isText(d.open)) fail(where, `"open" and "brain" must be text`);
+  if (!gyan[d.gyan]) fail(where, `gyan "${d.gyan}" is not in activities/gyan.json`);
+  else if (seenGyan[d.gyan]) fail(where, `gyan "${d.gyan}" already used on ${seenGyan[d.gyan]}`);
+  else seenGyan[d.gyan] = d.date;
+  if (/\bchai\b/i.test(JSON.stringify(d))) fail(where, "no chai mentions (marketing rule)");
   for (const [slot, type] of Object.entries(slotType)) {
     const a = activities[d[slot]];
     if (!a) fail(where, `${slot} "${d[slot]}" is not an activity`);
     else if (a.type !== type) fail(where, `${slot} "${d[slot]}" is a ${tags.types[a.type].name.toLowerCase()}, not a ${tags.types[type].name.toLowerCase()}`);
   }
 });
+
+/* ---- Variety and training-load rules ---- */
+(() => {
+  const V = PLAN.variety;
+  const gapRule = (field, min, label, exempt = []) => {
+    const last = {};
+    PLAN.days.forEach((d, i) => {
+      const k = d[field];
+      if (!exempt.includes(k) && last[k] !== undefined && i - last[k] < min)
+        fail(`assets/plan.js, ${d.date}`, `${label} "${k}" comes back after ${i - last[k]} sessions (${PLAN.days[last[k]].date}); the rule is at least ${min}`);
+      last[k] = i;
+    });
+  };
+  gapRule("game", V.contest, "contest", V.exempt);
+  gapRule("warm", V.warm, "warm-up");
+  gapRule("cool", V.cool, "cool-down");
+  gapRule("brain", V.brain, "brain game");
+  PLAN.days.forEach((d, i) => {
+    const p = PLAN.days[i - 1];
+    if (p && d.theme === "legs" && p.theme === "legs") fail(`assets/plan.js, ${d.date}`, "two leg-strength mornings in a row; legs need a day between");
+    if (p && d.game === p.game) fail(`assets/plan.js, ${d.date}`, "same contest two mornings running");
+  });
+  /* WHO: strength on 2+ days and balance on 3+ days a week. The Daily Five gives both every day;
+     on top of that, each full club week needs 2+ strength contests and 2+ balance contests. */
+  Object.keys(PLAN.weeks).forEach((w) => {
+    const ds = PLAN.days.filter((d) => String(d.w) === w && d.phase !== "trial"); // the trial week is a taster
+    if (ds.length < 6) return;
+    const count = (f) => ds.filter((d) => activities[d.game] && activities[d.game].focus.includes(f)).length;
+    if (count("strength") < 2) fail(`assets/plan.js, week ${w}`, `only ${count("strength")} strength contests; need 2 or more`);
+    if (count("balance") < 2) fail(`assets/plan.js, week ${w}`, `only ${count("balance")} balance contests; need 2 or more`);
+  });
+})();
 PLAN.batches.forEach((b) => { if (!/^\d{2}:\d{2}$/.test(b.start)) fail(`assets/plan.js, batch ${b.id}`, "start must look like 08:30"); });
 
 /* ---- Check the fitness check rules ---- */
@@ -138,6 +208,8 @@ const outputs = {};
 const library = {
   levels: levelsFile.levels, rules: levelsFile.rules, assessment,
   focus: tags.focus, types: tags.types, sources, activities,
+  dailyFive: (({ $comment, ...rest }) => rest)(dailyFive),
+  gyan: Object.fromEntries(Object.entries(gyan).map(([id, g]) => [id, { title: g.title, kind: g.kind, action: g.action }])),
 };
 outputs["assets/activities.js"] =
   "/* Generated by scripts/build.js from the files in activities/. Do not edit by hand. */\n" +
@@ -180,13 +252,15 @@ PLAN.batches.forEach((batch) => {
       day.phase === "trial" ? "Free trial week" : `January, week ${day.w}: ${PLAN.weeks[day.w].name}`,
       "",
       `${at(0)}  Namaste and team draw (${g.contest.teams} teams)`,
-      `${at(1)}  Warm-up game: ${w.name}`,
+      `Today trains: ${PLAN.themes[day.theme].name}. Everyday win: ${day.win}.`,
+      "",
+      `${at(1)}  Warm-up game: ${w.name}${day.game === "know-your-numbers" ? "" : `, then the Daily Five (${dailyFive.stages[PLAN.weeks[day.w].stage].name.toLowerCase()})`}`,
       `${at(2)}  Team contest: ${g.name}`,
       `   How you win: ${g.contest.play}`,
       ...LEVEL_IDS.map((lv) => `   ${levelNames[lv]}: ${g.levels[lv].title}. ${g.levels[lv].dose}${g.levels[lv].score ? " " + g.levels[lv].score : ""}`),
       `${at(3)}  Gupshup and rest`,
       `${at(4)}  Breathe and stretch: ${c.name}`,
-      `${at(5)}  ${day.gyan}. Then: ${day.brain}`,
+      `${at(5)}  Gyan: ${gyan[day.gyan].title}. Then: ${day.brain}`,
       "",
       "Bring: walking shoes, a 500 ml water bottle, a small towel, your own medicines.",
     ].join("\n");
@@ -205,6 +279,132 @@ PLAN.batches.forEach((batch) => {
   lines.push("END:VCALENDAR");
   outputs[`raunak-club-${batch.id}-batch.ics`] = lines.map(fold).join("\r\n") + "\r\n";
 });
+
+/* ---- Playbook: printable leader day sheets and the physiotherapist's sign-off pack ---- */
+const LVN = levelNames;
+const fmtDate = (isoDate) => {
+  const [y, m, d] = isoDate.split("-").map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d));
+  return dt.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+};
+const mdEsc = (t) => String(t).replace(/\|/g, "\\|");
+const SLOT_NAMES = ["Namaste and team draw", "Warm-up game and Daily Five", "Team contest", "Gupshup and rest", "Breathe and stretch", "Gyan and brain game"];
+const offset = (m) => `+${m} min`;
+
+function levelBlock(a, opts = {}) {
+  return LEVEL_IDS.map((lv) => {
+    const v = a.levels[lv];
+    const lines = [`**${LVN[lv]}: ${v.title}.** ${v.dose}${v.score ? ` *Score:* ${v.score}` : ""}`];
+    v.steps.forEach((st, i) => lines.push(`   ${i + 1}. ${st}`));
+    if (opts.harder && v.harder) lines.push(`   *Harder (week 4, for anyone who finished the full dose easily last time):* ${v.harder}`);
+    return `- ${lines.join("\n")}`;
+  }).join("\n");
+}
+
+function daySheet(day) {
+  const g = activities[day.game], w = activities[day.warm], c = activities[day.cool];
+  const wk = PLAN.weeks[day.w];
+  const st = dailyFive.stages[wk.stage];
+  const checkDay = day.game === "know-your-numbers";
+  const g2 = gyan[day.gyan];
+  const kit = [...new Set([...w.kit, ...g.kit, ...c.kit, ...(checkDay ? [] : ["A sturdy chair per member in a row, with space to side-step (Daily Five)"])])];
+  const out = [];
+  out.push(`## ${fmtDate(day.date)}${day.label ? `: ${day.label}` : ""}`, "");
+  out.push(`*${day.phase === "trial" ? "Free trial week" : `January week ${day.w}: ${wk.name}`}.* Trains: **${PLAN.themes[day.theme].name}**. Everyday win to say aloud: **${day.win}.**`, "");
+  out.push("**Kit to set out before members arrive**", "", ...kit.map((k) => `- [ ] ${k}`), "");
+  out.push("| When | Part | What happens |", "| --- | --- | --- |");
+  const rows = [
+    `${mdEsc(day.open)}. Ribbons drawn level by level into ${g.contest.teams} teams; each team names a captain and an umpire.`,
+    `${mdEsc(w.name)} (about 10 min), then ${checkDay ? "no Daily Five today: the checks are the workout." : `the Daily Five, ${mdEsc(st.name.toLowerCase())} stage (5 min).`}`,
+    `${mdEsc(g.name)}. ${mdEsc(g.contest.play)}`,
+    "Scores on the board, water, gupshup. Assistants note anyone who looked tired or unwell.",
+    `${mdEsc(c.name)}.`,
+    `Gyan: ${mdEsc(g2.title)}. Then: ${mdEsc(day.brain)}. Umpires award fair-play stars.`,
+  ];
+  rows.forEach((r, i) => out.push(`| ${offset(PLAN.slots[i])} | ${SLOT_NAMES[i]} | ${r} |`));
+  out.push("");
+  out.push(`### Warm-up: ${w.name}`, "", levelBlock(w), "");
+  if (!checkDay) {
+    out.push(`### Daily Five: ${st.name}`, "", st.plain, "");
+    LEVEL_IDS.forEach((lv) => out.push(`- **${LVN[lv]}:** ${st.dose[lv]}`));
+    out.push("", `Moves: ${dailyFive.moves.map((m) => m.name).join(", ")}.${day.date >= "2027-01-04" && new Date(day.date + "T00:00:00Z").getUTCDay() === 1 ? " **Monday: write each member's first-round sit-to-stand count on their card.**" : ""}`, "");
+  }
+  out.push(`### Team contest: ${g.name}`, "", `${g.summary} ${g.contest.teams} teams.`, "", `- **How a team wins:** ${g.contest.play}`, `- **Umpires:** ${g.contest.fair}`, "", levelBlock(g, { harder: wk.stage === "push" }), "");
+  out.push(`**Say aloud:** ${g.cues.map((x) => `“${x}”`).join(" ")}`, "", `**Safety:** ${g.safety}`, "");
+  out.push(`### Breathe and stretch: ${c.name}`, "", levelBlock(c), "", `**Safety:** ${c.safety}`, "");
+  out.push(`### Gyan: ${g2.title}`, "", ...g2.points.map((x) => `- ${x}`), "", `**Today’s one action:** ${g2.action}`, "");
+  out.push(`### Brain game: ${day.brain}`, "", "Use today’s teams where it suits the game. Keep it light: nobody is put on the spot, and anyone may pass.", "");
+  out.push("**After the session:** attendance, stars and team scores on the chart; incident and wellbeing notes in the log; kit packed and counted.", "", "---", "");
+  return out.join("\n");
+}
+
+const sheetHead = (title, intro) => [
+  "<!-- Generated by scripts/build.js from assets/plan.js and activities/. Do not edit by hand. -->",
+  `# ${title}`, "", intro, "",
+  "Print one morning per page. Timings are minutes after the batch start (see assets/plan.js for batch times). Read the session runbook (playbook/02-session-runbook.md) first.", "", "",
+].join("\n");
+outputs["playbook/day-sheets-trial-week.md"] = sheetHead("Leader day sheets: free trial week, 25 to 31 December 2026",
+  "Everything the leader and the two assistants need for each trial morning: kit, timings, every level of every activity, safety notes, the gyan talk and the brain game.") +
+  PLAN.days.filter((d) => d.phase === "trial").map(daySheet).join("\n");
+outputs["playbook/day-sheets-january-2027.md"] = sheetHead("Leader day sheets: January 2027",
+  "Everything the leader and the two assistants need for each January morning. Sundays are rest days.") +
+  PLAN.days.filter((d) => d.phase === "jan").map(daySheet).join("\n");
+
+/* The physiotherapist's sign-off pack. */
+(() => {
+  const box = "☐ OK  ☐ Change  ☐ Remove";
+  const o = [];
+  o.push("<!-- Generated by scripts/build.js. Do not edit by hand; change the source files and rebuild. -->",
+    "# Physiotherapist review and sign-off pack", "",
+    "An interim safety review of everything here was done on 5 December 2026 (see `playbook/05-safety-review.md`), and the changes it called for are already in. When a registered physiotherapist visits (from 15 December), they go through this pack: mark each row OK, Change (write the change in the notes) or Remove, and sign section 7. The team updates the source files, rebuilds and re-prints until every row is OK.", "",
+    "**Aim:** countersigned before the trial week starts on 25 December 2026. Review the items marked **in plan** first.", "",
+    "## 1. Who may join, and the three levels", "",
+    "Source: `activities/assessment.json` and `activities/levels.json`. The fitness check is a self-assessment at home; the physiotherapist confirms each member's level in person.", "",
+    "| Screening question | If yes | Review | Notes |", "| --- | --- | --- | --- |");
+  assessment.screening.questions.forEach((q) => o.push(`| ${mdEsc(q.q)} | ${q.ifYes === "notEligible" ? "Cannot join" : "Physio first"} | ${box} | |`));
+  o.push("", "| Test | Answers (points) | Review | Notes |", "| --- | --- | --- | --- |");
+  assessment.tests.questions.forEach((q) => o.push(`| ${mdEsc(q.q)} | ${q.options.map((x) => `${mdEsc(x.label)} (${x.points}${x.result ? ", cannot join" : ""})`).join("; ")} | ${box} | |`));
+  o.push("", "| Level | Rule | Review | Notes |", "| --- | --- | --- | --- |");
+  assessment.levels.forEach((r) => o.push(`| ${LVN[r.level]} | ${r.minScore}+ points${r.require ? `, and at least ${Object.entries(r.require).map(([k, v]) => `${v} on ${k}`).join(", ")}` : ""} | ${box} | |`));
+  levelsFile.levels.forEach((l) => o.push(`| ${l.name} (who) | ${mdEsc(l.who)} Effort: ${mdEsc(l.effort)} | ${box} | |`));
+  levelsFile.rules.forEach((r) => o.push(`| Level rule | ${mdEsc(r)} | ${box} | |`));
+  o.push("", "## 2. The four checks (baseline, 4 weeks, 12 weeks)", "",
+    "Protocol in `playbook/03-numbers-protocol.md`. Confirm the protocol, who may skip which check, and the stop rules.", "",
+    `| Item | Review | Notes |`, "| --- | --- | --- |",
+    `| Know your numbers: four-station protocol | ${box} | |`,
+    `| Exclusions (grip with uncontrolled BP or hand injury; walking check only for members who walk indoors on their own) | ${box} | |`,
+    `| Check dates: 28 Dec (taster), 2 Jan (baseline), 28 Jan (4 weeks), week of 22 Mar (12 weeks) | ${box} | |`, "");
+  o.push("## 3. The Daily Five (every morning)", "", dailyFive.summary, "", "| Move | Active | Steady | Gentle | Review | Notes |", "| --- | --- | --- | --- | --- | --- |");
+  dailyFive.moves.forEach((m) => o.push(`| ${m.name} | ${mdEsc(m.levels.active)} | ${mdEsc(m.levels.steady)} | ${mdEsc(m.levels.gentle)} | ${box} | |`));
+  o.push("", "| Stage (weeks) | Active | Steady | Gentle | Review | Notes |", "| --- | --- | --- | --- | --- | --- |");
+  Object.entries(dailyFive.stages).forEach(([id, stg]) => {
+    const wks = Object.entries(PLAN.weeks).filter(([, wk]) => wk.stage === id).map(([w]) => (w === "t" ? "trial" : `wk ${w}`)).join(", ") || "spare";
+    o.push(`| ${stg.name} (${wks}) | ${mdEsc(stg.dose.active)} | ${mdEsc(stg.dose.steady)} | ${mdEsc(stg.dose.gentle)} | ${box} | |`);
+  });
+  o.push("", `Safety: ${dailyFive.safety}  ${box}`, "");
+  const scheduled = new Set(PLAN.days.flatMap((d) => [d.warm, d.game, d.cool]));
+  o.push("## 4. Every activity, every level", "",
+    "Activities used in the trial week or January are marked **in plan**; review those first. Full steps are in the leader day sheets and on activities.html.", "");
+  Object.keys(tags.types).forEach((type) => {
+    o.push(`### ${tags.types[type].plural}`, "");
+    Object.values(activities).filter((a) => a.type === type).sort((x, y) => x.name.localeCompare(y.name)).forEach((a) => {
+      o.push(`#### ${a.name}${scheduled.has(a.id) ? " (in plan)" : ""}`, "", `${a.summary} Focus: ${a.focus.join(", ")}. Kit: ${a.kit.join("; ") || "none"}.`, "",
+        "| Level | Version and dose | Review | Notes |", "| --- | --- | --- | --- |");
+      LEVEL_IDS.forEach((lv) => { const v = a.levels[lv]; o.push(`| ${LVN[lv]} | ${mdEsc(v.title)}. ${mdEsc(v.steps.join(" "))} *${mdEsc(v.dose)}*${v.harder ? ` Harder: ${mdEsc(v.harder)}` : ""} | ${box} | |`); });
+      o.push(`| Safety note | ${mdEsc(a.safety)} | ${box} | |`, "");
+    });
+  });
+  o.push("## 5. Health gyan talks", "", "Only topics marked for physio review are listed. Check every point is accurate, safe and makes no promise of a medical outcome.", "");
+  Object.entries(gyan).filter(([, x]) => x.review === "physio").forEach(([id, x]) => {
+    const on = PLAN.days.find((d) => d.gyan === id);
+    o.push(`#### ${x.title}${on ? ` (${on.date})` : ""}`, "", ...x.points.map((pt) => `- ${pt}`), `- Action: ${x.action}`, "", `${box}  Notes:`, "");
+  });
+  o.push("## 6. Session safety rules", "", "From `playbook/02-session-runbook.md`, sections 4 and 7: the arrival check, stop rules, BP and diabetes guidance, cold and bad-air rules, and the emergency steps.", "", `${box}  Notes:`, "",
+    "## 7. Sign-off", "",
+    "I have reviewed sections 1 to 6. With the changes noted, the programme is suitable for the members whose level I have confirmed.", "",
+    "| | |", "| --- | --- |", "| Name | |", "| Registration number | |", "| Signature | |", "| Date | |", "");
+  outputs["playbook/physio-review.md"] = o.join("\n");
+})();
 
 const counts = Object.keys(tags.types).map((t) => `${Object.values(activities).filter((a) => a.type === t).length} ${tags.types[t].plural.toLowerCase()}`).join(", ");
 if (CHECK_ONLY) {

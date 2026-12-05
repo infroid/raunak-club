@@ -66,6 +66,16 @@
     return `<li class="slot"><span class="slot-time">${clock(PLAN.slots[i])}</span><div><strong>${esc(title)}</strong><p>${body}</p></div></li>`;
   }
 
+  /* The Daily Five: the same five moves every morning, a little harder each week. */
+  function dailyFive(stageId) {
+    const D = LIBRARY.dailyFive;
+    const lv = AV.level;
+    const st = D.stages[stageId];
+    return `<strong>Daily Five: ${esc(st.name)}</strong>
+      <p>${esc(st.plain)} <span class="lvl-tag lvl--${lv}">${esc(st.dose[lv])}</span></p>
+      <ol class="how how--brief">${D.moves.map((m) => `<li><strong>${esc(m.name)}.</strong> ${esc(m.levels[lv])} <em>${esc(m.why)}</em></li>`).join("")}</ol>`;
+  }
+
   function renderDay() {
     const day = byDate[current];
     const g = ACT[day.game];
@@ -80,11 +90,13 @@
       <p class="week-tag">${esc(tag)}</p>${day.label ? ` <p class="week-tag week-tag--hot">${esc(day.label)}</p>` : ""}
       <h2 tabindex="-1" id="day-title">${longDate(day.date)}</h2>
       <p class="week-note">${esc(batch.name)}, ${clock(0)} to ${clock(PLAN.minutes)}. ${esc(wk.note)}</p>
+      <p class="day-win"><strong>Today trains:</strong> ${esc(PLAN.themes[day.theme].name)}<br><strong>Everyday win:</strong> ${esc(day.win)}</p>
       <div class="day-level"><p>Showing every part of the morning for</p>${AV.levelSwitch("Show the morning for")}</div>
 
       <ol class="slots">
         ${slot(0, "Namaste and team draw", `${esc(day.open)}. Then everyone draws a ribbon from the bag, level by level: today’s ${teams}. Each team picks a captain and an umpire.`)}
         <li class="slot"><span class="slot-time">${clock(PLAN.slots[1])}</span><div>${AV.brief(ACT[day.warm])}</div></li>
+        ${day.game === "know-your-numbers" ? "" : `<li class="slot"><span class="slot-time">${clock(PLAN.slots[2] - LIBRARY.dailyFive.minutes)}</span><div>${dailyFive(wk.stage)}</div></li>`}
       </ol>
 
       ${AV.detail(g, { time: `${clock(PLAN.slots[2])} to ${clock(PLAN.slots[3])}, today’s contest`, link: true, compact: true })}
@@ -92,7 +104,7 @@
       <ol class="slots">
         ${slot(3, "Gupshup and rest", "Scores go up on the board. A water break and time to talk.")}
         <li class="slot"><span class="slot-time">${clock(PLAN.slots[4])}</span><div>${AV.brief(ACT[day.cool])}</div></li>
-        ${slot(5, "Gyan of the day", `${esc(day.gyan)}. Then: ${esc(day.brain.charAt(0).toLowerCase() + day.brain.slice(1))}. Each umpire awards one fair-play star to a rival.`)}
+        ${slot(5, "Gyan of the day", `${esc(LIBRARY.gyan[day.gyan].title)}. Then: ${esc(day.brain.charAt(0).toLowerCase() + day.brain.slice(1))}. Each umpire awards one fair-play star to a rival.`)}
       </ol>
 
       <div class="day-nav">
@@ -121,7 +133,7 @@
       if (!rows.length) return;
       html += `<h3>${n === "t" ? esc(wk.name) + ", " + PLAN.phases.trial.dates : `January, week ${n}: ${esc(wk.name)}`}</h3><ul class="month-list">`;
       rows.forEach((x) => {
-        html += `<li><button type="button" data-go="${x.date}"><span class="ml-date">${shortDate(x.date).replace(/ \w+$/, "")}</span><span class="ml-name">${esc(ACT[x.game].name)}${x.label ? ` <em>${esc(x.label)}</em>` : ""}</span><span class="ml-goal">${esc(x.gyan)}</span></button></li>`;
+        html += `<li><button type="button" data-go="${x.date}"><span class="ml-date">${shortDate(x.date).replace(/ \w+$/, "")}</span><span class="ml-name">${esc(ACT[x.game].name)}${x.label ? ` <em>${esc(x.label)}</em>` : ""}</span><span class="ml-goal">${esc(x.win)}</span></button></li>`;
       });
       html += "</ul>";
     });

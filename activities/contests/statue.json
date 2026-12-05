@@ -1,7 +1,7 @@
 {
   "$schema": "../schema.json",
   "name": "Statue",
-  "summary": "Standing balance, the skill that stops a stumble becoming a fall. This is your second starting number.",
+  "summary": "Standing balance, the skill that stops a stumble becoming a fall.",
   "focus": [
     "balance"
   ],
