@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Name and a move",
+  "hook": "Say your name and add a move. Can everyone remember them all?",
   "summary": "Learn everyone’s name while every joint wakes up.",
+  "setup": "Everyone in a circle.",
+  "energy": {
+    "music": "No music, lots of laughter",
+    "call": "“I’m Kamla, and this is my move!”",
+    "twist": "Last round: say someone else’s name and move."
+  },
   "focus": [
     "mobility",
     "mind"
@@ -13,7 +20,7 @@
   "levels": {
     "active": {
       "title": "Standing circle",
-      "art": "danceStand",
+      "art": "wave",
       "steps": [
         "Stand in a circle, a chair behind you.",
         "Say your name and add a move: a reach, a march, a side step.",
@@ -23,7 +30,7 @@
     },
     "steady": {
       "title": "Standing at your chair",
-      "art": "danceStand",
+      "art": "wave",
       "steps": [
         "Stand in front of your chair, one hand on its back.",
         "Say your name and add an arm or leg move that keeps both feet near the chair.",

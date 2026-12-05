@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Station championship",
+  "hook": "Three stations, one champion team. Count every rep aloud!",
   "summary": "A first taste of everything: legs, calves and arms in one circuit.",
+  "setup": "Three stations: chairs, chair backs for heel raises, a clear wall.",
+  "energy": {
+    "music": "Upbeat music for each minute",
+    "call": "Whistle to move on",
+    "twist": "Round two: beat your round-one total."
+  },
   "focus": [
     "strength",
     "stamina"

@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Four-station final",
+  "hook": "Four stations, one minute each. Every rep counts for your team!",
   "summary": "Everything from three weeks, put together.",
+  "setup": "Four stations: chairs, a balance line, a clear wall, a chair row. One team per station.",
+  "energy": {
+    "music": "Energetic music during each minute",
+    "call": "Whistle to start, whistle to move on",
+    "twist": "Round two: beat your team’s round-one total."
+  },
   "focus": [
     "strength",
     "balance",
@@ -24,7 +31,7 @@
   "levels": {
     "active": {
       "title": "Standing stations",
-      "art": "sideStep",
+      "art": "sitToStand",
       "steps": [
         "Station one: sit-to-stand, arms crossed.",
         "Station two: heel-to-toe stand, hand hovering over the chair.",

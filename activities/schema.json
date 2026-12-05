@@ -3,52 +3,186 @@
   "title": "Raunak Club activity",
   "description": "One activity, with a version for each fitness level. The file name is the activity's id. scripts/build.js checks every file against these rules.",
   "type": "object",
-  "required": ["name", "summary", "focus", "kit", "levels", "cues", "safety"],
+  "required": [
+    "name",
+    "hook",
+    "summary",
+    "setup",
+    "energy",
+    "focus",
+    "kit",
+    "levels",
+    "cues",
+    "safety"
+  ],
   "additionalProperties": false,
   "definitions": {
     "level": {
       "type": "object",
-      "required": ["title", "steps", "dose"],
+      "required": [
+        "title",
+        "steps",
+        "dose"
+      ],
       "additionalProperties": false,
       "properties": {
-        "title": { "type": "string", "description": "Short name of this version, e.g. \"Arms crossed, 30 seconds\"." },
-        "art": { "type": "string", "description": "Picture key from assets/figures.js." },
-        "steps": { "type": "array", "items": { "type": "string" }, "minItems": 2, "maxItems": 6, "description": "What to do, in order. One sentence or two each." },
-        "dose": { "type": "string", "description": "How much: sets, reps, time, rest." },
-        "score": { "type": "string", "description": "Contests: how this level scores, set so every level can earn the same points." },
-        "harder": { "type": "string", "description": "How to make it harder before moving up a level." }
+        "title": {
+          "type": "string",
+          "description": "Short name of this version, e.g. \"Arms crossed, 30 seconds\"."
+        },
+        "art": {
+          "type": "string",
+          "description": "Picture key from assets/figures.js."
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2,
+          "maxItems": 6,
+          "description": "What to do, in order. One sentence or two each."
+        },
+        "dose": {
+          "type": "string",
+          "description": "How much: sets, reps, time, rest."
+        },
+        "score": {
+          "type": "string",
+          "description": "Contests: how this level scores, set so every level can earn the same points."
+        },
+        "harder": {
+          "type": "string",
+          "description": "How to make it harder before moving up a level."
+        }
       }
     }
   },
   "properties": {
-    "$schema": { "type": "string" },
-    "name": { "type": "string" },
-    "summary": { "type": "string", "description": "One sentence: what it trains and why it matters in daily life." },
-    "focus": { "type": "array", "minItems": 1, "items": { "enum": ["strength", "balance", "mobility", "stamina", "coordination", "mind", "breathing", "relaxation"] } },
-    "sources": { "type": "array", "items": { "type": "string" }, "description": "Keys from activities/sources.json." },
-    "kit": { "type": "array", "items": { "type": "string" } },
+    "$schema": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "hook": {
+      "type": "string",
+      "description": "One lively line, 16 words or fewer, that makes people want to play. Said aloud by the leader."
+    },
+    "summary": {
+      "type": "string",
+      "description": "One sentence: what it trains and why it matters in daily life."
+    },
+    "setup": {
+      "type": "string",
+      "description": "How the floor is set up, in one or two sentences."
+    },
+    "energy": {
+      "type": "object",
+      "required": [
+        "music",
+        "call"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "music": {
+          "type": "string"
+        },
+        "call": {
+          "type": "string",
+          "description": "What the leader shouts to start or keep the rhythm."
+        },
+        "twist": {
+          "type": "string",
+          "description": "A surprise last round."
+        }
+      }
+    },
+    "focus": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "strength",
+          "balance",
+          "mobility",
+          "stamina",
+          "coordination",
+          "mind",
+          "breathing",
+          "relaxation"
+        ]
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Keys from activities/sources.json."
+    },
+    "kit": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "contest": {
       "type": "object",
       "description": "Required for contests, not allowed otherwise.",
-      "required": ["teams", "play", "fair"],
+      "required": [
+        "teams",
+        "play",
+        "fair"
+      ],
       "additionalProperties": false,
       "properties": {
-        "teams": { "enum": [2, 4] },
-        "play": { "type": "string", "description": "How a team wins, written for a batch that mixes all three levels." },
-        "fair": { "type": "string", "description": "Who umpires and what they check." }
+        "teams": {
+          "enum": [
+            2,
+            4
+          ]
+        },
+        "play": {
+          "type": "string",
+          "description": "How a team wins, written for a batch that mixes all three levels."
+        },
+        "fair": {
+          "type": "string",
+          "description": "Who umpires and what they check."
+        }
       }
     },
     "levels": {
       "type": "object",
-      "required": ["active", "steady", "gentle"],
+      "required": [
+        "active",
+        "steady",
+        "gentle"
+      ],
       "additionalProperties": false,
       "properties": {
-        "active": { "$ref": "#/definitions/level" },
-        "steady": { "$ref": "#/definitions/level" },
-        "gentle": { "$ref": "#/definitions/level" }
+        "active": {
+          "$ref": "#/definitions/level"
+        },
+        "steady": {
+          "$ref": "#/definitions/level"
+        },
+        "gentle": {
+          "$ref": "#/definitions/level"
+        }
       }
     },
-    "cues": { "type": "array", "items": { "type": "string" }, "minItems": 1, "description": "Coaching cues the leader says aloud." },
-    "safety": { "type": "string" }
+    "cues": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "description": "Coaching cues the leader says aloud."
+    },
+    "safety": {
+      "type": "string"
+    }
   }
 }

@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Colour call",
+  "hook": "Red! Blue! Yellow! Step to the colour before anyone else.",
   "summary": "Step to the colour the leader calls: fast, safe stepping is what saves you from a trip.",
+  "setup": "Four coloured paper plates taped flat round each player: red in front, green right, blue left, yellow behind.",
+  "energy": {
+    "music": "Quiz-show music for each round",
+    "call": "Leader calls a colour, then claps",
+    "twist": "Trick round: the leader says one colour but points to another. Follow the voice!"
+  },
   "focus": [
     "balance",
     "coordination",
@@ -23,7 +30,7 @@
   "levels": {
     "active": {
       "title": "Four colours, standing",
-      "art": "sideStep",
+      "art": "colourStep",
       "steps": [
         "Stand in the middle of your four plates, chair behind you.",
         "When a colour is called, step onto it with the nearest foot and come back to the middle.",
@@ -36,7 +43,7 @@
     },
     "steady": {
       "title": "Three colours, at the chair",
-      "art": "sideStepChair",
+      "art": "colourStep",
       "steps": [
         "Stand beside your chair, one hand on its back.",
         "Use only red, green and blue. Yellow means ‘clap twice’.",
@@ -49,7 +56,7 @@
     },
     "gentle": {
       "title": "Seated colour taps",
-      "art": "seatedHeel",
+      "art": "clockSeat",
       "steps": [
         "Sit tall with your plates within easy reach of your feet.",
         "Tap the called colour with your nearest foot, then bring the foot back.",

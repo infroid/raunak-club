@@ -1,7 +1,13 @@
 {
   "$schema": "../schema.json",
   "name": "Long stretch",
+  "hook": "Eight slow stretches. Hold each one, breathe, and ease further.",
   "summary": "Eight slow stretches from neck to ankles, each held long enough to work.",
+  "setup": "A chair for each player and a clear wall.",
+  "energy": {
+    "music": "Slow, quiet music",
+    "call": "“Hold… breathe… ease a little further.”"
+  },
   "focus": [
     "mobility",
     "relaxation"
@@ -16,6 +22,7 @@
   "levels": {
     "active": {
       "title": "Standing and seated mix",
+      "art": "stretchCalf",
       "steps": [
         "Standing: calf stretch at the wall, hip-flexor stretch in a split stance holding the chair, side bend.",
         "Seated: hamstrings, chest, upper back, neck, wrists.",
@@ -25,6 +32,7 @@
     },
     "steady": {
       "title": "Mostly seated, two standing",
+      "art": "stretchCalf",
       "steps": [
         "Standing holding the chair: calf stretch and side bend.",
         "Seated: hamstrings, chest, upper back, neck, wrists, ankles.",
@@ -34,6 +42,7 @@
     },
     "gentle": {
       "title": "All seated",
+      "art": "stretchSide",
       "steps": [
         "Seated: neck, shoulders, chest, upper back.",
         "Seated: a gentle twist holding the chair back.",

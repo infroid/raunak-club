@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Balloon volleyball",
+  "hook": "Volleyball with a balloon: slow enough for everyone, fast enough for big laughs!",
   "summary": "Reaching, reaction time and a great deal of laughter.",
+  "setup": "A ribbon net between two chairs. Seated players in front, standing players behind.",
+  "energy": {
+    "music": "Upbeat old film songs between points",
+    "call": "Leader: “Serve!” Teams: “Ready!”",
+    "twist": "Last game: two balloons at once!"
+  },
   "focus": [
     "coordination",
     "mobility",

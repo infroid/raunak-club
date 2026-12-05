@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Hips-and-shoulders cup",
+  "hook": "Three stations, one golden cup. Count every rep out loud!",
   "summary": "Hip strength for a steady walk and upper-back strength for good posture.",
+  "setup": "Three stations with chairs and bands. One team per station.",
+  "energy": {
+    "music": "Bright music during each minute",
+    "call": "Whistle to move on",
+    "twist": "Last minute: everyone counts together for the grand total."
+  },
   "focus": [
     "strength"
   ],

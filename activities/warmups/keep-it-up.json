@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Keep it up",
+  "hook": "Keep the balloon in the air with your partner for thirty counts!",
   "summary": "Quick hands, quick eyes and plenty of laughter.",
+  "setup": "Pairs with one balloon each.",
+  "energy": {
+    "music": "Bouncy music",
+    "call": "Pairs count out loud together",
+    "twist": "Last round: three pairs share two balloons."
+  },
   "focus": [
     "coordination"
   ],

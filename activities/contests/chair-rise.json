@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Chair-rise count",
+  "hook": "How many times can you stand up in 30 seconds? Beat your own best!",
   "summary": "Thigh strength for stairs, low sofas and getting out of a car.",
+  "setup": "One sturdy chair per player, back against the wall. A partner from a rival team counts.",
+  "energy": {
+    "music": "A countdown drum roll before each round",
+    "call": "“Three, two, one… Go!” and “Stop!” at 30 seconds",
+    "twist": "Second round: can the whole team beat its first total?"
+  },
   "focus": [
     "strength"
   ],

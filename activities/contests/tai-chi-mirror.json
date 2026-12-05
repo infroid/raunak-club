@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Tai chi mirror",
+  "hook": "Move like clouds, together. The team that moves as one wins.",
   "summary": "Slow weight-shifting, shown in trials to reduce falls.",
+  "setup": "Two teams face each other in two lines, chairs behind.",
+  "energy": {
+    "music": "Soft flute music",
+    "call": "“Slowly… slowly…”",
+    "twist": "Final round: no leader, everyone follows the slowest player."
+  },
   "focus": [
     "balance",
     "mobility",

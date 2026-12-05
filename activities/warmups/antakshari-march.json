@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Antakshari march",
+  "hook": "March and sing! When the song stops, the next team picks up the last letter.",
   "summary": "March to a song, then sing the next one from its last letter: a warm-up for the legs and the memory.",
+  "setup": "Everyone standing in a circle, chairs behind.",
+  "energy": {
+    "music": "The members’ own singing",
+    "call": "Leader claps to stop the song",
+    "twist": "Final round: only songs from before 1980."
+  },
   "focus": [
     "stamina",
     "mind"

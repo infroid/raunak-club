@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Tip-toe wave",
+  "hook": "Send a wave of heel raises down your line. Most waves wins!",
   "summary": "Strong calves and ankles for steadier walking and climbing kerbs.",
+  "setup": "Each team in a line behind its chairs.",
+  "energy": {
+    "music": "A Mexican-wave cheer at the end of each wave",
+    "call": "“Up… and down!”",
+    "twist": "Final wave: the whole team rises together."
+  },
   "focus": [
     "strength",
     "balance"

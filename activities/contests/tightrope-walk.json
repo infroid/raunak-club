@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Tightrope walk",
+  "hook": "Walk the tightrope with a bean bag on your hand. Steady wins!",
   "summary": "Walking balance for narrow spaces, crowds and uneven paths.",
+  "setup": "A taped line beside a row of chairs or a wall rail.",
+  "energy": {
+    "music": "Circus music, quietly",
+    "call": "“Heel… toe… heel… toe…”",
+    "twist": "Last turn: name a city with every step."
+  },
   "focus": [
     "balance"
   ],

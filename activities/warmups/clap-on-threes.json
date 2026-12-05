@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Clap on threes",
+  "hook": "Count round the circle, but clap on every three! Who slips first?",
   "summary": "Moving while counting: a warm-up for the brain and the legs at once.",
+  "setup": "Everyone in a circle, marching on the spot.",
+  "energy": {
+    "music": "No music: just counting and clapping",
+    "call": "“One, two, CLAP!”",
+    "twist": "Next round: clap on threes, stamp on fives."
+  },
   "focus": [
     "mind",
     "stamina"
@@ -11,7 +18,7 @@
   "levels": {
     "active": {
       "title": "Marching count",
-      "art": "marchStand",
+      "art": "clapStand",
       "steps": [
         "March on the spot in a circle.",
         "Count round the circle, one number each.",
@@ -21,7 +28,7 @@
     },
     "steady": {
       "title": "Marching count at the chair",
-      "art": "marchStand",
+      "art": "clapStand",
       "steps": [
         "March on the spot holding your chair.",
         "Count round the circle.",

@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Crab-walk delivery",
+  "hook": "Walk like a crab! Carry the balls sideways to your team’s bucket.",
   "summary": "Sideways and backward steps, the directions in which most falls happen.",
+  "setup": "A row of chairs as a rail, a bucket at the far end, soft balls at the start.",
+  "energy": {
+    "music": "Fun music while teams walk",
+    "call": "“Sideways, sideways!”",
+    "twist": "Final round: carry two balls at once."
+  },
   "focus": [
     "balance",
     "strength"
@@ -21,7 +28,7 @@
   "levels": {
     "active": {
       "title": "Sideways and backwards",
-      "art": "sideStep",
+      "art": "backStep",
       "steps": [
         "Stand facing the row of chairs, knees soft, a ball in one hand.",
         "Take ten side steps to the right without crossing your feet, then ten to the left.",

@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Waiter’s walk",
+  "hook": "Carry the tray, don’t drop the ball, and name a fruit with every step!",
   "summary": "Walking while thinking or carrying something, as we do in daily life.",
+  "setup": "Two cones in a figure of eight. A tray and a soft ball for each team.",
+  "energy": {
+    "music": "Restaurant-style music",
+    "call": "“Order up!”",
+    "twist": "Second lap: name a city, then a film star."
+  },
   "focus": [
     "balance",
     "mind"

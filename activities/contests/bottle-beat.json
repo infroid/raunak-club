@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Bottle beat battle",
+  "hook": "Lift your bottles to the beat. The team that moves as one wins!",
   "summary": "Arm and shoulder strength for lifting a pressure cooker, a shopping bag or a grandchild.",
+  "setup": "Two teams in two lines, facing each other. Bottles on the chair seat.",
+  "energy": {
+    "music": "A steady song with a clear beat, like ‘Ek Do Teen’",
+    "call": "“Up, two! Down, two!”",
+    "twist": "Final song: the leader speeds up for one verse."
+  },
   "focus": [
     "strength",
     "coordination"

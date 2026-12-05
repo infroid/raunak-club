@@ -1,7 +1,13 @@
 {
   "$schema": "../schema.json",
   "name": "Guided relaxation",
+  "hook": "Five quiet minutes. Let every muscle go soft.",
   "summary": "Five quiet minutes, relaxing the body from toes to forehead.",
+  "setup": "Everyone seated, feet flat, eyes closed if comfortable.",
+  "energy": {
+    "music": "Very soft instrumental music",
+    "call": "The leader’s calm voice, toes to forehead"
+  },
   "focus": [
     "relaxation",
     "breathing"
@@ -13,6 +19,7 @@
   "levels": {
     "active": {
       "title": "Seated relaxation",
+      "art": "relax",
       "steps": [
         "Sit back, feet flat, hands on your thighs, eyes closed if comfortable.",
         "Follow the leader’s voice from toes to forehead, softening each part.",
@@ -22,6 +29,7 @@
     },
     "steady": {
       "title": "Seated relaxation",
+      "art": "relax",
       "steps": [
         "Sit back with your feet flat.",
         "Follow the leader from toes to forehead.",
@@ -31,6 +39,7 @@
     },
     "gentle": {
       "title": "Seated relaxation",
+      "art": "relax",
       "steps": [
         "Sit back with a cushion behind you if you like.",
         "Follow the leader from toes to forehead.",

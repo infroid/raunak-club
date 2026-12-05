@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Head-to-toe joint roll",
+  "hook": "Wake up every joint, from your neck to your toes!",
   "summary": "Every joint moved through a comfortable range, from neck to ankles.",
+  "setup": "A chair for each player.",
+  "energy": {
+    "music": "A gentle morning song",
+    "call": "“Neck… shoulders… wrists… hips… knees… ankles!”",
+    "twist": "Each member names a joint for the group."
+  },
   "focus": [
     "mobility"
   ],
@@ -12,6 +19,7 @@
   "levels": {
     "active": {
       "title": "Standing, one hand on the chair",
+      "art": "armCircles",
       "steps": [
         "Slow neck turns, left and right (no full head rolls).",
         "Shoulder rolls, wrist circles and hip circles.",
@@ -21,6 +29,7 @@
     },
     "steady": {
       "title": "Standing for some, seated for some",
+      "art": "armCircles",
       "steps": [
         "Seated: neck turns, shoulder rolls, wrist circles.",
         "Standing, both hands on the chair: small hip circles and gentle knee bends.",
@@ -30,6 +39,7 @@
     },
     "gentle": {
       "title": "Seated",
+      "art": "footCircle",
       "steps": [
         "Neck turns, shoulder rolls, wrist circles.",
         "Knee lifts in turn.",

@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Know your numbers",
+  "hook": "Your four numbers today. Beat them in four weeks!",
   "summary": "Four quick checks of leg strength, balance, walking and grip, the same way every time, so you can see your own progress at 4 and 12 weeks.",
+  "setup": "Four stations round the room: chair stand, balance, get up and go, grip.",
+  "energy": {
+    "music": "Calm music while teams move round",
+    "call": "“Your only rival is your last number!”",
+    "twist": "Every member gets their card the same morning."
+  },
   "focus": [
     "strength",
     "balance"
@@ -38,7 +45,7 @@
     },
     "steady": {
       "title": "All four checks, a hand on the chair between tries",
-      "art": "sitToStandHands",
+      "art": "getUpGo",
       "steps": [
         "Chair stand: arms crossed if you can, otherwise hands on thighs. The card notes which you used, so next time is a fair comparison.",
         "Balance: the assistant stands beside you and helps you into each position, then lets go. Stop at the first one you can’t hold for 10 seconds.",
@@ -49,7 +56,7 @@
     },
     "gentle": {
       "title": "Seated grip, supported checks",
-      "art": "sitToStandHands",
+      "art": "gripMeter",
       "steps": [
         "Chair stand: using the armrests, count stands or half-rises in 30 seconds, an assistant beside you.",
         "Balance: feet together, holding the chair, then let go if you feel ready. The assistant keeps a hand close.",

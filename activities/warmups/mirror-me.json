@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Mirror me",
+  "hook": "Be your partner’s mirror! Copy every slow move.",
   "summary": "Slow, controlled movement and paying close attention to a partner.",
+  "setup": "Pairs face to face, a chair beside each.",
+  "energy": {
+    "music": "Slow instrumental music",
+    "call": "“Leader… mirror… swap!”",
+    "twist": "Final round: the whole room mirrors the leader."
+  },
   "focus": [
     "mobility",
     "coordination",
@@ -14,6 +21,7 @@
   "levels": {
     "active": {
       "title": "Standing pairs",
+      "art": "mirror",
       "steps": [
         "In pairs, standing face to face.",
         "One leads slow reaches, side bends and knee bends; the other mirrors.",
@@ -23,6 +31,7 @@
     },
     "steady": {
       "title": "Standing at chairs",
+      "art": "mirror",
       "steps": [
         "Stand facing your partner, each with a hand on a chair.",
         "Lead slow one-arm reaches and gentle side bends.",
@@ -32,6 +41,7 @@
     },
     "gentle": {
       "title": "Seated pairs",
+      "art": "taiChiSeat",
       "steps": [
         "Sit facing your partner.",
         "Lead slow arm and shoulder moves; your partner mirrors.",

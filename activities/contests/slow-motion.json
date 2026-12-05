@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Slow-motion contest",
+  "hook": "The slowest wins! Sit down like a feather.",
   "summary": "Lowering yourself with control, which protects knees and avoids dropping heavily into a chair.",
+  "setup": "One sturdy chair per player. One player from each team goes at a time.",
+  "energy": {
+    "music": "Slow, calm music",
+    "call": "“One… two… three… four…”",
+    "twist": "Last round: sit down over six counts."
+  },
   "focus": [
     "strength"
   ],
@@ -20,7 +27,7 @@
   "levels": {
     "active": {
       "title": "Four-count lowering",
-      "art": "sitToStand",
+      "art": "slowSit",
       "steps": [
         "Hold one bottle against your chest with both hands.",
         "Stand up at normal speed.",

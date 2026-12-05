@@ -1,7 +1,14 @@
 {
   "$schema": "../schema.json",
   "name": "Action charades",
+  "hook": "Act it out without a word! Your team has one minute to guess.",
   "summary": "Act out a film title or an everyday task without words: big movements and big laughs.",
+  "setup": "Slips with film titles and daily tasks in a bowl.",
+  "energy": {
+    "music": "Quiz-show music for each turn",
+    "call": "“Lights, camera, action!”",
+    "twist": "Last round: act it out in pairs."
+  },
   "focus": [
     "mobility",
     "mind",
@@ -14,7 +21,7 @@
   "levels": {
     "active": {
       "title": "Standing, whole body",
-      "art": "danceStand",
+      "art": "charades",
       "steps": [
         "Pick a slip and act it out for your team, standing, with big arm and leg movements.",
         "Your team has one minute to guess.",
@@ -24,7 +31,7 @@
     },
     "steady": {
       "title": "Standing at the chair",
-      "art": "danceStand",
+      "art": "charades",
       "steps": [
         "Act standing by your chair, using one or both arms.",
         "Sit to act whenever you like.",
@@ -34,7 +41,7 @@
     },
     "gentle": {
       "title": "Seated acting",
-      "art": "danceSeat",
+      "art": "charades",
       "steps": [
         "Act seated, using arms, shoulders, face and feet.",
         "Copy the action ten times once it is guessed."

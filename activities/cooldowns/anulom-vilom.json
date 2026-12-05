@@ -1,7 +1,13 @@
 {
   "$schema": "../schema.json",
   "name": "Anulom vilom",
+  "hook": "Calm the breath: in on one side, out on the other.",
   "summary": "Alternate-nostril breathing to slow the breath and calm the body after the contest.",
+  "setup": "Everyone seated, back tall.",
+  "energy": {
+    "music": "Soft flute music",
+    "call": "“In… two, three, four. Out… two, three, four, five, six.”"
+  },
   "focus": [
     "breathing",
     "relaxation",
@@ -12,6 +18,7 @@
   "levels": {
     "active": {
       "title": "Breath, then standing stretches",
+      "art": "noseBreath",
       "steps": [
         "Seated: close the right nostril with the thumb, breathe in through the left; close the left, breathe out through the right. Then the other way.",
         "Breathe slowly, about four counts in and six out. Never hold the breath.",
@@ -21,6 +28,7 @@
     },
     "steady": {
       "title": "Breath, then chair stretches",
+      "art": "noseBreath",
       "steps": [
         "Seated alternate-nostril breathing as for Active, four in and six out.",
         "Standing holding the chair: calf stretch, one foot back, heel down.",
@@ -30,6 +38,7 @@
     },
     "gentle": {
       "title": "Breath, then seated stretches",
+      "art": "noseBreath",
       "steps": [
         "Alternate-nostril breathing, or simply breathe in and out through the nose slowly if the hand position is tiring.",
         "Seated: neck turns, shoulder stretch across the chest.",

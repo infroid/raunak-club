@@ -77,7 +77,7 @@ playbook/            how to run the club: programme design, session runbook, the
 
 **Contest scoring with mixed levels:** each level has its own `score` line set so every level can earn the same points, and teams are drawn level by level.
 
-Other plan edits: retime batches in `batches` at the top of `assets/plan.js`; plan the next month by adding lines to `days` and updating `phases` and `weeks`. `assets/figures.js` draws the exercise pictures; a version points to one with `art`.
+Other plan edits: retime batches in `batches` at the top of `assets/plan.js`; plan the next month by adding lines to `days` and updating `phases` and `weeks`. `assets/figures.js` draws the exercise pictures as moving SVG figures (they loop like GIFs, stay sharp and weigh almost nothing); a version points to one with `art`. Matching GIF files for WhatsApp live in `assets/gif/`; after adding or changing a picture, regenerate them with `node scripts/make-gifs.js` (needs Playwright and Python with Pillow).
 
 ## Changing the numbers
 
