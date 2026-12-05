@@ -30,6 +30,6 @@ assets/plan.js     ──┤   (which game on which morning)
 
 Never edit the generated files by hand. Change the source files, run `node scripts/build.js`, and everything updates together.
 
-## Internal only
+## For partners and staff
 
-This folder is published with the code, but it is not linked from the website and is not marketing. Everything public-facing follows the marketing rules: positive wording, no mention of medical staff, first-aid or CPR staff, or hospitals.
+This folder is shown on the website's partner handbook page (for partners and staff, not marketing). Everything public-facing follows the marketing rules: positive wording, no mention of medical staff, first-aid or CPR staff, or hospitals.
