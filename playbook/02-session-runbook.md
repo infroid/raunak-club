@@ -85,16 +85,14 @@ If it settles within five minutes, they rest and watch; no more exercise today. 
 
 Check the AQI (SAMEER app or any weather app) at 7:30 and post it in the members' WhatsApp group with the plan.
 
-## 7. Emergency steps (internal only, never in marketing)
+## 7. Emergency: the first minute (internal only, never in marketing)
 
-1. **Stay calm. One person leads:** the leader takes charge; everyone else listens.
-2. **Assistant 1 stays with the member.** If they have fallen and have pain in the hip, neck or head, **do not lift them**; keep them still and warm. If they can get up without pain, help them onto a chair slowly.
-3. **Call 112** for anything serious: chest pain that does not settle, collapse, a suspected fracture, slurred speech or a drooping face, difficulty breathing. Give the society name, tower, the clubhouse location and the gate to use.
-4. **Assistant 2** calls society security to open the gate and guide the ambulance, then calls the member's family contact from the emergency folder.
-5. **Leader** moves the other members to sit at the far side and keeps the room calm.
-6. **Afterwards:** write the incident log the same day (time, what happened, what was done, who was called). Inform the owner within the hour.
+1. **Leader takes charge.** Everyone else listens.
+2. **Assistant 1 stays with the member.** After a fall with pain in the hip, neck or head, do not lift them; keep them still and warm.
+3. **Call 112** for anything serious (chest pain that doesn't settle, collapse, suspected fracture, slurred speech or a drooping face, trouble breathing). Give the society, tower, clubhouse and gate.
+4. **Assistant 2** calls security to guide the ambulance, then the member's family contact.
 
-The leader and both assistants should complete a basic first-aid course before the trial week. This is for the team's competence; it is not mentioned in any marketing.
+Everything after the first minute (full emergency procedure, incident log, insurance) is in [ops/09-safety-and-emergencies.md](../ops/09-safety-and-emergencies.md), which is the master.
 
 ## 8. After the session (10:00 to 10:20)
 

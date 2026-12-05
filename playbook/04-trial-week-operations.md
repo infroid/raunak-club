@@ -8,7 +8,7 @@ Prices, offers and dates are as on the website (`pricing.html`). Don't quote any
 
 | Date | Task | Owner |
 | --- | --- | --- |
-| By Thu 10 Dec | Order kit (section 4) | Aman |
+| By Thu 10 Dec | Order kit ([ops/10-equipment.md](../ops/10-equipment.md)) | Aman |
 | By Sat 12 Dec | Print: consent and health forms, emergency cards, numbers cards, day sheets (trial week), ribbons and 3 draw bags | Aman |
 | By Sun 13 Dec | Leader and both assistants walk through the runbook and rehearse the trial games at all three levels, and complete a basic first-aid course | Team |
 | Tue 15 Dec | Launch and enrolment day. Every sign-up: fitness check on the spot (phone or paper), consent form signed, batch chosen | Team |
@@ -43,26 +43,9 @@ Full details are on the printed day sheets. What matters for running the week:
 
 **Enrol desk:** a table at the side during gupshup (no selling during games). One assistant, the pricing sheet, a UPI QR and a receipt book. Never pressure anyone.
 
-## 4. Kit to buy (for 2 batches of 20)
+## 4. Kit to buy
 
-Costs are estimates except where marked verified. Check the activity kit lists on the day sheets before ordering.
-
-| Item | Qty | Approx. cost |
-| --- | --- | --- |
-| Digital hand-grip meter (90 kg) | 1 | ₹2,400 (verified, Flipkart, 5 Dec) |
-| Resistance bands, light and medium | 20 | ₹3,000 |
-| Balloons (good quality, plus spares) | 200 | ₹600 |
-| Bean bags | 24 | ₹1,200 |
-| Soft fabric balls, 2 colours, plus a white jack | 14 | ₹1,000 |
-| Plastic cups (pithu, cup stack) | 100 | ₹300 |
-| Foam dandiya sticks | 40 | ₹1,200 |
-| Masking tape (floor grids), chalk | 6 rolls | ₹400 |
-| Ribbons in 4 colours, 3 cloth draw bags | 1 set | ₹500 |
-| Bluetooth speaker | 1 | ₹2,500 |
-| First-aid kit | 1 | ₹1,000 |
-| Whistle, stopwatch, clipboards, star stickers, chart paper | 1 set | ₹800 |
-| Printing: forms, cards, day sheets | 1 lot | ₹1,500 |
-| **Total** | | **about ₹16,400** |
+The itemised list and costs are in [ops/10-equipment.md](../ops/10-equipment.md), the single source for kit. Activity-specific kit for each morning is on the day sheets. The four checks need one digital hand-grip meter (about ₹2,400, Flipkart, checked 5 Dec 2026).
 
 Chairs come from the clubhouse; check there are 20 sturdy chairs without wheels, at least 6 with arms.
 
