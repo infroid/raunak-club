@@ -15,7 +15,7 @@ flowchart LR
 ```
 
 1. **Intake:** screening questions, consent form, physio-confirmed level ([04](04-member-intake.md)).
-2. **Door check:** "How are you today?" ([07](07-daily-session.md)).
+2. **Door check:** "How are you today?" (`playbook/02-session-runbook.md`).
 3. **Play:** every game at three levels; a chair within reach; Gentle players have an assistant beside them; no floor work unless allowed.
 4. **Watch:** talk test, stop signs, rest whenever wanted.
 5. **Learn:** every near-miss logged and reviewed weekly.

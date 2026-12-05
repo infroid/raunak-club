@@ -10,7 +10,7 @@ Not in this repository. Access: the organiser and one deputy (edit), the leader 
 | --- | --- |
 | Members | ID (RC-SA-001), name, flat, mobile, batch, plan, start, end, founding seat, level (strength / balance / overall), form on file (Y/N), photo consent (all / WhatsApp / none), family-results consent + contact, emergency contacts, status (active / paused / left) |
 | Attendance | Date × member, P / A / L (late) / X (excused, paused) |
-| Tests | Member, date, chair stand (30 s), 4-stage balance (highest stage held 10 s), Timed Up and Go (seconds), level after test, physio initials |
+| Tests | Member, date, each check in `playbook/03-numbers-protocol.md`, level after the check, who tested |
 | Payments | Receipt no., date, member, plan, amount, method, ref, GST (if any), refund (if any) |
 | Incidents | Link to the incident log entries ([09](09-safety-and-emergencies.md)) |
 
@@ -33,30 +33,7 @@ Health details stay on the signed paper form and its scan; the sheet holds only 
 
 ## Progress tests
 
-Three short tests, all from the US CDC's STEADI fall-prevention toolkit **[V]** (the sources list in `activities/sources.json` uses STEADI), done by the leader with the physio present:
-
-| Test | How | What it shows |
-| --- | --- | --- |
-| 30-second chair stand | Arms crossed, seat about 43 cm, count full stands in 30 s (Gentle: with hands, note it) | Leg strength |
-| 4-stage balance | Feet together → semi-tandem → tandem → one leg, 10 s each; record the highest held | Balance, fall risk |
-| Timed Up and Go | Stand from a chair, walk 3 m, turn, walk back, sit; time it | Mobility |
-
-**Schedule [A]** (matches the January plan's weeks 1 and 5):
-
-| When | Test | Purpose |
-| --- | --- | --- |
-| Week 1 (1 to 2 Jan) | Starting numbers | Baseline; physio explains them on 2 Jan |
-| Week 5 (25 to 30 Jan) | Check-in | Early win; adjust levels |
-| Week 12 to 13 (end of March) | Full retest | The 12-week result for members and families |
-| Every 12 weeks after | Retest | Keeps the goal alive |
-
-The chair-stand test is also the **Chair-rise count** contest in the programme, so members practise it as a game.
-
-## Showing progress to members
-
-- **Personal card:** each member's starting numbers, check-in and 12-week numbers, written by hand on their level card's back. People keep it.
-- **Personal bests board:** names (with consent) and "new best" stickers, never a ranking of slow vs fast.
-- **One-line message after each test:** "Your chair stands went from 9 to 12. That is the strength you use for stairs."
+The checks, the exact words to say, the numbers card and how to read the numbers are in `playbook/03-numbers-protocol.md` (PR #12). Record every result in the Tests tab above, and follow the playbook's schedule.
 
 **Rule:** compare a member only with their own earlier numbers. Never compare members with each other.
 
@@ -66,9 +43,7 @@ The chair-stand test is also the **Chair-rise count** contest in the programme, 
 >
 > [Member] has completed 12 weeks at Raunak Club.
 > - Attendance: [__] of [__] mornings
-> - Leg strength (chair stands in 30 seconds): [start] → [now]
-> - Balance (4-stage test): [start] → [now]
-> - Walking test (Timed Up and Go): [start] s → [now] s
+> - Each check from the numbers card: [check]: [start] → [now]
 > - Level now: [Active / Steady / Gentle]
 >
 > A note from the leader: [one specific, warm line]

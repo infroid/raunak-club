@@ -36,19 +36,9 @@ Anyone with a "not eligible" screening answer does not play. Anyone with a "phys
 
 4. The evening before each day, the leader checks the list: who is coming, who still needs a form or a level.
 
-## The seven mornings (from `assets/plan.js`, verified 5 Dec)
+## The seven mornings
 
-| Day | Label | Warm-up | Team contest | Breathe and stretch | Gyan of the day | Fun round |
-| --- | --- | --- | --- | --- | --- | --- |
-| Fri 25 | Christmas open house | Name and a move | Balloon volleyball | Laughter yoga | How the club works, and what January holds | Antakshari |
-| Sat 26 | | Keep it up | Target toss | Smell the rose, blow the candle | Phone: spotting a scam call | Tambola |
-| Sun 27 | Family Sunday | Pass the parcel | Pass-it-on relay | Laughter yoga | For families: what the club does | Grandparents vs grandchildren quiz |
-| Mon 28 | | Musical march | Bottle beat battle | Anulom vilom | What your two BP numbers mean | Finish the proverb |
-| Tue 29 | | Mirror me | Statue | Humming-bee breath | Meet the physiotherapist | Memory tray |
-| Wed 30 | | Dupatta waves | Dance-off | Guided relaxation | Fall-proofing your bathroom | Name the film from the song |
-| Thu 31 | Year-end mela | Clap on threes | Year-end mela | Long stretch | Batch timings announced, level cards | Group photo |
-
-Every activity has Active, Steady and Gentle versions in `activities/`. This week's 21 activities are checked against the 10-point checklist by **Thu 24 Dec** ([14](14-programme-quality.md)). Nobody is tested in the trial week; the games are chosen to be easy to join.
+Day-by-day run sheet, entry rules and the leader's sheets: `playbook/04-trial-week-operations.md` and `playbook/day-sheets-trial-week.md` (PR #12). This section covers bookings, conversion and the go / no-go decision.
 
 ## Making it worth paying for (the elder who "doesn't need a club")
 

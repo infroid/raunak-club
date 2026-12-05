@@ -36,6 +36,8 @@ flowchart LR
 
 ## Contents
 
+**Business operations live here; session-level content lives in `playbook/`** (programme design, the session runbook, the numbers checks, trial-week day sheets, the safety review; PR #12). Where they overlap, this manual links to the playbook. Emergencies, incidents and insurance: [09](09-safety-and-emergencies.md) is the master.
+
 Pilot-critical sections come first. Ranked by whether they help 15 December enrolment and the trial week.
 
 | # | Section | Needed by | Priority |

@@ -33,7 +33,7 @@ The single list of what must be true, and by when, for enrolment day (Tue 15 Dec
 
 | # | Task | Owner | Due | Section |
 | --- | --- | --- | --- | --- |
-| P1-1 | January plan checked against the 10-point activity checklist and variety rules | Claude + Aman | Wed 30 Dec | [14](14-programme-quality.md) |
+| P1-1 | January plan passes the playbook safety review and variety rules | Claude + Aman | Wed 30 Dec | [14](14-programme-quality.md) |
 | P1-2 | Batch timings and level cards handed out | Leader | Thu 31 Dec | [06](06-trial-week.md) |
 | P1-3 | Starting tests recorded for every paid member | Leader (+ physio if available) | Sat 2 Jan | [08](08-attendance-and-progress.md) |
 | P1-4 | Go/no-go for January: at least 10 paid in a batch by 31 Dec (else merge batches) | Aman | Thu 31 Dec | [12](12-finances.md) |
