@@ -382,7 +382,9 @@ const FIG = (() => {
     return `<svg viewBox="0 0 200 132" role="img" aria-label="${f.label}" class="fig">` +
       `<line x1="14" y1="121" x2="186" y2="121" stroke="${PROP}" stroke-width="2"/>` + props + `</svg>`;
   }
-  const api = (key) => render(key, false);
+  // People who ask their phone for less motion get the still picture everywhere.
+  const calm = () => typeof window !== "undefined" && window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const api = (key) => render(key, calm());
   api.still = (key) => render(key, true);
   api.label = (key) => (ART[key] ? ART[key].label : "");
   api.keys = () => Object.keys(ART);

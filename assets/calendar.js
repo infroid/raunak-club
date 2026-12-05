@@ -176,7 +176,6 @@
       </div>`;
 
     document.querySelectorAll("#day [data-go]").forEach((b) => b.addEventListener("click", () => select(b.dataset.go, true)));
-    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelectorAll("#day svg").forEach((s) => s.pauseAnimations && s.pauseAnimations());
 
     document.querySelectorAll(".day-btn").forEach((b) => {
       const on = b.dataset.date === current;
