@@ -219,9 +219,9 @@ const LIBRARY = {
    "steady": "Steady suits you: standing games with a chair or rail at hand, and a seat behind you whenever you want it.",
    "gentle": "Gentle suits you: seated and supported versions of every game, with a helper close by. You play in the same teams and earn the same points.",
    "notEligible": "Not quite yet, and that’s fine. Our sessions need you to stand up from a chair on your own and walk comfortably. Start with your own doctor or a physiotherapist, and take this check again in a few weeks. We’d love to welcome you then.",
-   "physioFirst": "One of your answers means our physiotherapist will talk with you before your first morning, to make sure we start you in the right place."
+   "physioFirst": "One of your answers means we will talk with you before your first morning, and we may ask for a note from your doctor, to make sure we start you in the right place."
   },
-  "final": "This check suggests a level; it is not a medical test. Our physiotherapist makes the final assessment when you join. If the physiotherapist finds that you are not yet ready to take part safely, you are welcome to take the check again later and join then."
+  "final": "This check suggests a level; it is not a medical test. We confirm your level with two simple tests when you join. If we find that you are not yet ready to take part safely, you are welcome to take the check again later and join then."
  },
  "focus": {
   "strength": "Strength",
@@ -1103,7 +1103,7 @@ const LIBRARY = {
     "Knee bends: hips back as if sitting, knees over toes, not past them.",
     "Side lifts: toes point forward, body stays upright."
    ],
-   "safety": "Nothing should hurt. Hip or knee replacement? Keep leg lifts small and ask the physiotherapist which moves suit you.",
+   "safety": "Nothing should hurt. Hip or knee replacement? Keep leg lifts small and follow your own doctor’s or physiotherapist’s advice on which moves suit you.",
    "dates": [
     "2027-01-15"
    ]

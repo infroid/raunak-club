@@ -30,7 +30,7 @@ const PLAN = {
   },
 
   weeks: {
-    t: { name: "Free trial week", note: "Seven open mornings. The games are easy to join, nobody is tested, and the physiotherapist helps you find your level." },
+    t: { name: "Free trial week", note: "Seven open mornings. The games are easy to join, nobody is tested, and we help you find your level." },
     1: { name: "Starting line", note: "Teams, umpires and stars are explained, and everyone records two starting numbers." },
     2: { name: "Learn the moves", note: "One new game a day, taught slowly. Legs, balance and arms each get a day." },
     3: { name: "Build the habit", note: "Lohri and Sankranti fall this week, so two mornings are festive." },
@@ -44,11 +44,11 @@ const PLAN = {
     { date: "2026-12-26", phase: "trial", w: "t", open: "Open mic: a song, a poem or a joke", warm: "keep-it-up", game: "target-toss", cool: "rose-and-candle", gyan: "Phone: spotting a scam call (OTP, KYC, ‘digital arrest’)", brain: "Tambola" },
     { date: "2026-12-27", phase: "trial", w: "t", label: "Family Sunday", open: "Welcome to sons, daughters and grandchildren", warm: "pass-the-parcel", game: "pass-it-on", cool: "laughter-yoga", gyan: "For families: what the club does and how members are kept safe", brain: "Quiz: grandparents against grandchildren" },
     { date: "2026-12-28", phase: "trial", w: "t", open: "A short prayer and a thought for the week", warm: "musical-march", game: "bottle-beat", cool: "anulom-vilom", gyan: "Health: what your two BP numbers mean", brain: "Finish the proverb" },
-    { date: "2026-12-29", phase: "trial", w: "t", open: "A bhajan line", warm: "mirror-me", game: "statue", cool: "humming-bee", gyan: "Meet the physiotherapist: is Active, Steady or Gentle right for you?", brain: "Memory tray: fifteen objects, thirty seconds" },
+    { date: "2026-12-29", phase: "trial", w: "t", open: "A bhajan line", warm: "mirror-me", game: "statue", cool: "humming-bee", gyan: "Active, Steady or Gentle: which is right for you?", brain: "Memory tray: fifteen objects, thirty seconds" },
     { date: "2026-12-30", phase: "trial", w: "t", open: "A gratitude round", warm: "dupatta-waves", game: "dance-off", cool: "guided-relaxation", gyan: "Health: fall-proofing your bathroom", brain: "Name the film from the song" },
     { date: "2026-12-31", phase: "trial", w: "t", label: "Year-end mela", open: "The year in one sentence, from everyone", warm: "clap-on-threes", game: "year-end-mela", cool: "long-stretch", gyan: "Batch timings for January are announced, and level cards handed out", brain: "Group photograph and New Year wishes" },
     { date: "2027-01-01", phase: "jan", w: 1, label: "New Year’s Day", open: "New Year wishes and a short prayer", warm: "name-and-move", game: "chair-rise", cool: "rose-and-candle", gyan: "How teams, umpires and stars work", brain: "Two truths about me" },
-    { date: "2027-01-02", phase: "jan", w: 1, open: "Open mic: a song, a poem or a joke", warm: "keep-it-up", game: "statue", cool: "laughter-yoga", gyan: "Physiotherapist’s visit: your starting numbers explained", brain: "Antakshari, first round" },
+    { date: "2027-01-02", phase: "jan", w: 1, open: "Open mic: a song, a poem or a joke", warm: "keep-it-up", game: "statue", cool: "laughter-yoga", gyan: "Your starting numbers explained", brain: "Antakshari, first round" },
     { date: "2027-01-04", phase: "jan", w: 2, open: "A short prayer and a thought for the week", warm: "musical-march", game: "tip-toe-wave", cool: "anulom-vilom", gyan: "Health: what your two BP numbers mean", brain: "Word chain: cities of India" },
     { date: "2027-01-05", phase: "jan", w: 2, open: "A bhajan line", warm: "mirror-me", game: "tightrope-walk", cool: "humming-bee", gyan: "Phone: spotting a scam call (OTP, KYC, ‘digital arrest’)", brain: "Finish the proverb" },
     { date: "2027-01-06", phase: "jan", w: 2, open: "A gratitude round", warm: "joint-roll", game: "bottle-beat", cool: "rose-and-candle", gyan: "Health: why knees ache in the cold, and what helps", brain: "Memory tray: fifteen objects, thirty seconds" },
