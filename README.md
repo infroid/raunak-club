@@ -91,3 +91,7 @@ Every cost, the list price, the batch size, the royalty rate and the collection 
 4. The site promises a physiotherapist who confirms each member's level, and a leader with two helpers. Have them in place before the trial week. By decision, the site makes no claims about medical staff, CPR or first-aid certification, or nearby hospitals.
 5. Have a physiotherapist review the activities in `activities/` (all three levels) before the first session.
 6. Add a privacy policy before collecting health information.
+
+## Operations manual (internal)
+
+`ops/` holds the step-by-step manual for running a club (intake, enrolment, daily run sheet, safety, finances, franchise). It is not linked from the site. Start with `ops/README.md`.

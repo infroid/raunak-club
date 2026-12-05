@@ -207,7 +207,7 @@ Hip strength for a steady walk and upper-back strength for good posture. Focus: 
 | Active | Standing stations. Station one: small knee bends holding the chair, as if about to sit, hips back. Station two: lift one leg out to the side and lower, holding the chair, body upright. Station three: pull a medium band apart at chest height. One minute at each, moving on the whistle. *Two rounds.* | ☐ OK  ☐ Change  ☐ Remove | |
 | Steady | Supported stations. Station one: very small knee bends with both hands on the chair. Station two: side leg lifts with both hands on the chair, a small lift only. Station three: seated band pull-apart with a light band. One minute at each, sitting to rest as you need. *Two rounds.* | ☐ OK  ☐ Change  ☐ Remove | |
 | Gentle | Seated stations. Station one: straighten one knee and hold for five counts. Alternate. Station two: band round your knees, press them apart and hold for three counts. Station three: pull a light band apart at chest height. One minute at each, staying in your chair. *Two rounds.* | ☐ OK  ☐ Change  ☐ Remove | |
-| Safety note | Nothing should hurt. Hip or knee replacement? Keep leg lifts small and ask the physiotherapist which moves suit you. | ☐ OK  ☐ Change  ☐ Remove | |
+| Safety note | Nothing should hurt. Hip or knee replacement? Keep leg lifts small and follow your own doctor’s or physiotherapist’s advice on which moves suit you. | ☐ OK  ☐ Change  ☐ Remove | |
 
 #### Housie moves (in plan)
 
