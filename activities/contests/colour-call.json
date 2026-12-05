@@ -58,7 +58,7 @@
       ],
       "show": [
         "chairSide|Hand on the chair",
-        "clapStand|Yellow means clap twice",
+        "clapStill|Yellow means clap twice",
         "colourStep|Step on, step back",
         "rest|Sit a round any time"
       ],

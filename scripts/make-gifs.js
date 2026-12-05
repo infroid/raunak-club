@@ -2,8 +2,8 @@
 
      node scripts/make-gifs.js            everything
      node scripts/make-gifs.js singles    only the one-move GIFs (assets/gif/<picture>.gif)
-     node scripts/make-gifs.js steps      only the step-by-step GIFs (assets/gif/steps/*.gif)
-     node scripts/make-gifs.js steps chair-rise   only the step-by-step GIFs whose name starts with "chair-rise"
+     node scripts/make-gifs.js steps      only the step-by-step GIFs that are missing or out of date (assets/gif/steps/*.gif)
+     node scripts/make-gifs.js steps chair-rise   remake the step-by-step GIFs whose name starts with "chair-rise"
 
    A step-by-step GIF plays every step of one activity level in order: the moving picture, then
    "Step 2 of 4" and the step in words, so a new leader can run it without anyone explaining.
@@ -26,37 +26,22 @@ const [what = "all", only = ""] = process.argv.slice(2);
 const readJSON = (f) => JSON.parse(fs.readFileSync(path.join(A, f), "utf8"));
 const LV = { active: "Active", steady: "Steady", gentle: "Gentle" };
 const LVC = { active: "#2e7d4f", steady: "#f2a900", gentle: "#1f6f8b" };
-const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 const FPS = 6;
 
 /* ---- What to make ---- */
+const { boards: listBoards, fingerprint, readManifest, MANIFEST } = require("./step-boards.js");
 const activities = [];
 for (const type of ["warmups", "contests", "cooldowns"]) {
   for (const f of fs.readdirSync(path.join(A, type)).filter((x) => x.endsWith(".json")).sort()) {
-    activities.push({ id: f.replace(/\.json$/, ""), ...JSON.parse(fs.readFileSync(path.join(A, type, f), "utf8")) });
+    activities.push(JSON.parse(fs.readFileSync(path.join(A, type, f), "utf8")));
   }
 }
 const five = readJSON("daily-five.json");
-const brain = readJSON("brain-games.json").games;
-const morning = readJSON("morning.json");
-
-const boards = [];
-for (const a of activities) {
-  for (const lv of Object.keys(LV)) {
-    const v = a.levels[lv];
-    boards.push({ file: `${a.id}-${lv}`, title: a.name, sub: v.title, lv, steps: v.steps, show: v.show });
-  }
-}
-for (const lv of Object.keys(LV)) {
-  boards.push({ file: `daily-five-${lv}`, title: "Daily Five", sub: "Five moves, every morning", lv,
-    steps: five.moves.map((m) => `${m.name}. ${m.levels[lv]}`), show: five.moves.map((m) => m.show[lv]) });
-}
-for (const [name, g] of Object.entries(brain)) boards.push({ file: `brain-${slug(name)}`, title: name, sub: "Brain game", steps: g.how, show: g.show });
-for (const k of ["start", "break"]) {
-  const m = morning[k];
-  boards.push({ file: `morning-${k}`, title: m.name, sub: "Every morning", steps: m.how.map((t) => t.replace("{teams}", "2 to 4")), show: m.show });
-}
+const boards = listBoards();
+const manifest = readManifest();
+// "steps" alone remakes only GIFs that are missing or out of date; "steps <prefix>" remakes those named.
+const wanted = (b) => (only ? b.file.startsWith(only) : manifest[b.file] !== fingerprint(b) || !fs.existsSync(path.join(OUT, "steps", `${b.file}.gif`)));
 const singles = [...new Set([
   ...activities.flatMap((a) => Object.values(a.levels).map((v) => v.art)),
   ...five.moves.map((m) => m.art),
@@ -74,7 +59,8 @@ const CSS = `<style>${face("Lexend", "Lexend-400.ttf", 400)}${face("Lexend", "Le
   .hd span{font-size:13px;color:#ffd36b}
   .lv{display:inline-block;border-radius:9px;padding:0 7px;margin-right:6px;color:#fff;font-weight:600}
   .pic{background:#dcebdd;line-height:0}
-  .pic svg{width:360px;height:auto}
+  .pic{height:284px;display:flex;align-items:flex-end;justify-content:center}
+  .pic svg{width:360px;height:284px}
   .tx{padding:9px 14px;height:104px;font-size:15px;line-height:1.35;overflow:hidden}
   .tx.small{font-size:13.5px}
   .n{display:inline-block;background:#b8245e;color:#fff;border-radius:10px;padding:0 9px;font-weight:600;margin-right:4px}
@@ -117,7 +103,7 @@ const durOf = (svg) => Math.max(...[...svg.matchAll(/dur="([\d.]+)s"/g)].map((m)
   }
 
   if (what === "all" || what === "steps") {
-    for (const b of boards.filter((x) => x.file.startsWith(only))) {
+    for (const b of boards.filter(wanted)) {
       const dir = path.join(TMP, "steps", b.file);
       fs.mkdirSync(dir, { recursive: true });
       let k = 0;
@@ -131,6 +117,7 @@ const durOf = (svg) => Math.max(...[...svg.matchAll(/dur="([\d.]+)s"/g)].map((m)
         k += await grab(page, `${head}<div class="pic">${svg}</div>${tx}${dots}`, dir, k, secs);
       }
       jobs.push({ dir, out: path.join(OUT, "steps", `${b.file}.gif`), ms: Math.round(1000 / FPS) });
+      manifest[b.file] = fingerprint(b);
     }
   }
   await browser.close();
@@ -154,5 +141,9 @@ for job in json.load(open(sys.argv[1])):
     out[0].save(job["out"], save_all=True, append_images=out[1:], duration=job["ms"], loop=0, optimize=True, disposal=1)
 `, list], { stdio: "inherit" });
   fs.rmSync(TMP, { recursive: true, force: true });
+  if (what === "all" || what === "steps") {
+    const keep = Object.fromEntries(boards.map((b) => [b.file, manifest[b.file]]).filter(([, v]) => v));
+    fs.writeFileSync(MANIFEST, JSON.stringify(keep, null, 1) + "\n");
+  }
   console.log(`Wrote ${jobs.length} GIFs to assets/gif/.`);
 })();

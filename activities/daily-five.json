@@ -34,7 +34,7 @@
       "name": "Balance hold",
       "why": "Standing steady on a moving bus, in a queue or while dressing.",
       "art": "tandemHold",
-      "show": { "active": "tandemHold|Heel to toe, then 1 leg", "steady": "tandemHold|Half-step, fingertips", "gentle": "assist|Feet together, helper" },
+      "show": { "active": "tandemHold|Heel to toe, then 1 leg", "steady": "halfStep|Half-step, fingertips", "gentle": "assist|Feet together, helper" },
       "levels": {
         "active": "Heel-to-toe stand, then try one leg. Hand hovering over the chair.",
         "steady": "Half-step stand (heel beside the other big toe), fingertips on the chair.",

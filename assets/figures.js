@@ -186,7 +186,7 @@ const FIG = (() => {
       standS(70, { a1: [[80, 54], [92, 58]] }),
       { view: "side", hip: [96, 64], neck: [100, 32], a1: [[108, 44], [118, 46]], a2: [[98, 48], [96, 64]], l1: [[108, 82], [108, 102]], l2: [[94, 86], [100, 104]] },
     ], `<path d="M60 121h40v-14h30v-14h30v-14h26" fill="none" stroke="${PROP}" stroke-width="4"/>` + line([70, 46], [186, 20], PROP, 4), "", 3),
-    slowSit: P("Sitting down slowly, taking three counts", [standUp, leanPose, sitPose(82)], chair(70), pulse(140, 40, "1… 2… 3…", 4), 4),
+    slowSit: P("Sitting down slowly, taking four counts", [standUp, leanPose, sitPose(82)], chair(70), pulse(88, 14, "1… 2… 3… 4…", 4), 4),
 
     /* Balance */
     oneLeg: P("Standing on one leg, one hand near the chair", [
@@ -448,7 +448,7 @@ const FIG = (() => {
     leaderCall: P("The leader calls; everyone answers", [standF(150, { a1: [[138, 50], [130, 34]] }), standF(150, { a1: [[138, 52], [132, 40]] })], "",
       mini([standF(100, armsUpF(100, 30)), standF(100)], 30, 1.6) + mini([standF(100), standF(100, armsUpF(100, 30))], 72, 1.6) + seq(90, 24, ["Ready?", "Yes!"], 1.6, HOT, 14) + tag(150, 22, "Leader"), 1.6),
     copy: P("Everyone copies the move ten times", [standF(100, armsUpF(100, 30)), standF(100)], "",
-      mini([standF(100, armsUpF(100, 30)), standF(100)], 40, 2.4) + mini([standF(100, armsUpF(100, 30)), standF(100)], 160, 2.4) + seq(150, 28, ["× 1", "× 2", "… × 10"], 7.2, HOT, 14), 2.4),
+      mini([standF(100, armsUpF(100, 30)), standF(100)], 40, 2.4) + mini([standF(100, armsUpF(100, 30)), standF(100)], 160, 2.4) + seq(136, 28, ["× 1", "× 2", "… × 10"], 7.2, HOT, 14), 2.4),
     guess: P("Your team guesses together", [standF(60, armsUpF(60, 30)), standF(60, { a1: [[48, 56], [56, 64]], a2: [[72, 56], [64, 64]] })], "",
       mini([sitF(100), sitF(100)], 120, 2.4) + mini([sitF(100), sitF(100)], 165, 2.4) + seq(118, 34, ["?", "??", "Dough!"], 4.8, HOT, 18), 2.4),
     slip: P("Pick a slip from the bowl", [standS(80, { a1: [[90, 74], [106, 92]] }), standS(80, { a1: [[90, 60], [100, 48]] })], `<path d="M100 98h40q-3 18-20 18t-20-18z" fill="${SUN}"/>`,
@@ -467,7 +467,7 @@ const FIG = (() => {
     station: P("Walk to the next station on the whistle", walk(90), chair(20) + wall(186),
       arrow([116, 100], [160, 100], SKY) + pulse(124, 84, "Next!", 1.6), 1.6),
     music: P("When the music stops, freeze!", [...marchS(96), standF(96, { a1: [[82, 52], [70, 40]], a2: [[110, 52], [122, 40]] }), standF(96, { a1: [[82, 52], [70, 40]], a2: [[110, 52], [122, 40]] })], "",
-      seq(140, 34, ["♪ ♪", "♪ ♪", "Freeze!", "Freeze!"], 4, HOT, 18), 4),
+      seq(122, 30, ["♪ ♪", "♪ ♪", "Freeze!", "Freeze!"], 4, HOT, 16), 4),
     sing: P("Sing together while you move", marchS(96), "", note(140, 34) + note(40, 44, 0.6) + note(160, 60, 1.1) + bubble(118, 6, "La la la"), 1.4),
     ribbon: P("Pick a ribbon: its colour is your team", [standS(80, { a1: [[90, 74], [104, 96]] }), standS(80, { a1: [[90, 54], [98, 36]] })], `<path d="M96 100h34l-4 20h-26z" fill="${PROP}"/>`,
       `<g><rect x="96" y="32" width="5" height="22" fill="${SUN}"><animate attributeName="y" values="96;30;96" dur="2.4s" repeatCount="indefinite"/></rect></g>`, 2.4),
@@ -553,12 +553,71 @@ const FIG = (() => {
     belly: P("Hands on the belly, slow breaths", [sitF(100, { a1: [[88, 74], [98, 80]], a2: [[112, 74], [102, 80]] }), sitF(100, { neck: [100, 52], a1: [[86, 74], [97, 80]], a2: [[114, 74], [103, 80]] })], chairF(100), breath(150, 50, 4), 4),
     laughWalk: P("Walk round and greet people with a laugh", walk(80), "", figAt([standF(160, { a1: [[148, 48], [140, 34]] }), standF(160, { a1: [[148, 48], [144, 32]] })], 1.4, { col: SKY }) + pulse(100, 22, "Ha ha!", 1.4), 1.4),
     stepStretch: P("Heel on a low step, lean forward", [standS(80, { l1: [[94, 96], [110, 104]], foot1: [114, 98] }), standS(82, { neck: [90, 48], l1: [[96, 96], [110, 104]], foot1: [114, 98] })], step(100, 40), "", 4),
+
+    /* ---------- Variants so every picture matches its step exactly ---------- */
+    swapSeat: P("Seated, change to the other leg", [sitS(78, { l1: [[102, 88], [124, 90]], foot1: [128, 83] }), sitS(78), sitS(78, { l2: [[100, 89], [122, 91]], foot2: [126, 84] }), sitS(78)], chair(68),
+      `<path d="M120 30q20-14 40 0" fill="none" stroke="${SKY}" stroke-width="3"/>` + arrow([154, 26], [160, 30], SKY), 4),
+    swapChair: P("Holding the chair, change to the other foot", [
+      standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]], l2: [[110, 94], [108, 106]] }), standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]] }),
+      standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]], l1: [[90, 94], [92, 106]] }), standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]] }),
+    ], rail(80, 120, 68), `<path d="M70 22q30-16 60 0" fill="none" stroke="${SKY}" stroke-width="3"/>` + arrow([124, 18], [130, 22], SKY), 4),
+    clockHold: P("Both hands on the chair, tap a foot round the clock", [
+      standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]], l2: [[106, 98], [112, 118]] }),
+      standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]], l2: [[112, 96], [128, 112]] }),
+      standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]], l2: [[108, 96], [116, 106]] }),
+    ], rail(80, 120, 68) + ring(104), "", 3),
+    balloonFoot: P("Seated, tapping the balloon with a foot", [sitS(70), sitS(70, { l1: [[94, 86], [118, 76]], foot1: [124, 70] })], chair(60), mover([[132, 96], [140, 50]], 2.4, "ball", HOT, 10), 2.4),
+    clapStill: P("Feet still at the chair, clap twice", [standS(96, { a1: [[104, 56], [112, 50]], a2: [[102, 58], [110, 52]] }), standS(96, { a1: [[104, 56], [116, 48]], a2: [[102, 58], [108, 56]] })], chair(124), pulse(130, 30, "Clap! Clap!", 1), 1),
+    sidePass: P("Feet still, turn at the waist and pass the ball to the side", [
+      standF(100, { a1: [[88, 60], [96, 66]], a2: [[112, 60], [104, 66]] }), standF(100, { neck: [96, 44], a1: [[84, 58], [70, 64]], a2: [[98, 60], [80, 66]] }),
+    ], "", mover([[100, 62], [70, 60]], 2.4, "ball", HOT, 8) + mini([standF(100), standF(100, { a2: [[112, 60], [126, 64]] })], 34, 2.4, { flip: true }), 2.4),
+    dandiyaSeat: P("Seated partners tapping dandiya sticks", [sitS(56, { a1: [[64, 66], [80, 56]] }), sitS(56, { a1: [[64, 68], [86, 66]] })], chair(46),
+      figAt([sitS(56, { a1: [[64, 66], [80, 56]] }), sitS(56, { a1: [[64, 68], [86, 66]] })], 1.6, { flip: true }) + flip(chair(46)) + `<g stroke="${SUN}" stroke-width="4" stroke-linecap="round"><line x1="82" y1="54" x2="96" y2="46"/><line x1="118" y1="54" x2="104" y2="46"/></g>` + note(96, 28), 1.6),
+    armChair: P("One hand on the chair, circle the free arm", [
+      standS(96, { a1: [[108, 58], [123, 61]], a2: [[90, 48], [86, 32]] }), standS(96, { a1: [[108, 58], [123, 61]], a2: [[82, 54], [66, 52]] }), standS(96, { a1: [[108, 58], [123, 61]], a2: [[92, 62], [90, 78]] }),
+    ], chair(124), `<circle cx="84" cy="52" r="20" fill="none" stroke="${SKY}" stroke-width="2" stroke-dasharray="4 3"/>`, 3),
+    cupStack3: per([standS(80, { a1: [[90, 62], [106, 72]], a2: [[88, 64], [104, 74]] }), standS(80, { a1: [[92, 58], [112, 60]], a2: [[90, 60], [110, 62]] })],
+      (p) => P("Stacking three cups, two and one, at a table", p, table(96, 170) + cups(140, 84, 2), mover(hand(p).map(([x, y]) => [x + 4, y - 4]), 2.4, "box", SKY, 5))),
+    cupStackSeat: per([sitS(70, { a1: [[80, 72], [100, 80]], a2: [[78, 74], [98, 82]] }), sitS(70, { a1: [[82, 68], [104, 70]], a2: [[80, 70], [102, 72]] })],
+      (p) => P("Seated at the table, stacking cups", p, chair(60) + table(96, 170, 88) + cups(140, 88, 2), mover(hand(p).map(([x, y]) => [x + 4, y - 4]), 2.4, "box", SKY, 5))),
+    assistTake: P("An assistant takes the ball to the bucket for you", [
+      standF(70, { a1: [[60, 62], [58, 68]], a2: [[80, 62], [82, 68]] }), standF(70, { a1: [[60, 62], [58, 68]], a2: [[80, 62], [82, 68]] }),
+    ], rail(50, 90, 68) + bucket(176), figAt(walk(110, { a1: [[114, 60], [120, 68]] }), 1.2, { col: SKY }) + mover([[124, 66], [170, 96]], 2.4, "ball", HOT, 6) + tag(112, 22, "Assistant"), 2.4),
+    bandCurlSeat: P("Seated on the band, curling the hands up", [sitS(78, { a1: [[84, 74], [92, 86]] }), sitS(78, { a1: [[86, 72], [96, 58]] })], chair(68),
+      held([[92, 86], [96, 58]], [[80, 90], [80, 90]], 2.4, HOT, 3), 2.4),
+    saluteSeat: P("Seated, salute the flag", [sitS(78, { a1: [[88, 62], [84, 46]] }), sitS(78, { a1: [[88, 62], [84, 46]] })], chair(68),
+      line([158, 30], [158, 120]) + `<path d="M158 32h26v6h-26z" fill="#ff9933"/><path d="M158 38h26v6h-26z" fill="#fff" stroke="#ddd" stroke-width=".5"/><path d="M158 44h26v6h-26z" fill="#138808"/>`, 2.4),
+    stepTap: P("Holding the rail, tap one foot onto the step", [
+      standS(88, { a1: [[98, 56], [116, 62]] }), standS(88, { a1: [[98, 56], [116, 62]], l1: [[100, 92], [104, 104]], foot1: [112, 105] }),
+    ], step(100, 56) + rail(112, 170, 62), "", 1.8),
+    breatheStand: P("Standing, breathe out slowly with every shift", [standF(100), standF(100, { neck: [100, 42] })], "", breath(150, 46, 4), 4),
+    kneeHold: P("Seated, knee straight, toes pulled up, hold", [sitS(78, { l1: [[102, 88], [128, 86]], foot1: [130, 78] }), sitS(78, { l1: [[102, 88], [128, 86]], foot1: [130, 78] })], chair(68),
+      seq(150, 50, ["1", "2", "3", "4", "5"], 5, HOT, 22), 5),
+    halfStep: P("Half-step stand: heel beside the other big toe, hands on the chair", [
+      standS(100, { a1: [[110, 58], [127, 61]], a2: [[108, 60], [127, 64]], l1: [[102, 98], [103, 118]], l2: [[99, 98], [96, 118]], foot1: [111, 119], foot2: [104, 119] }),
+      standS(100, { a1: [[110, 58], [127, 61]], a2: [[108, 60], [127, 64]], l1: [[102, 98], [104, 118]], l2: [[99, 98], [96, 118]], foot1: [112, 119], foot2: [104, 119] }),
+    ], chair(128), "", 3),
+    laughSeat: P("Seated, laughing with your neighbour", [sitF(100, { a1: [[86, 60], [80, 46]], a2: [[114, 60], [120, 46]] }), sitF(100, { a1: [[88, 70], [94, 80]], a2: [[112, 70], [106, 80]] })], chairF(100),
+      pulse(30, 40, "Ha ha!", 1.8) + pulse(140, 40, "Ho ho!", 1.8), 1.8),
+    armsUpSeat: P("Seated, both hands overhead", [sitF(100, { a1: [[88, 70], [92, 84]], a2: [[112, 70], [108, 84]] }), sitF(100, armsUpF(100, 40))], chairF(100), "", 3),
+    copyAll: P("Everyone copies the moves", [standF(100, armsUpF(100, 30)), standF(100)], "",
+      mini([standF(100, armsUpF(100, 30)), standF(100)], 40, 2.4) + mini([standF(100, armsUpF(100, 30)), standF(100)], 160, 2.4), 2.4),
+    copySeat: P("Everyone copies, seated", [sitF(100, armsUpF(100, 40)), sitF(100)], chairF(100),
+      mini([sitF(100, armsUpF(100, 40)), sitF(100)], 36, 2.4) + mini([sitF(100, armsUpF(100, 40)), sitF(100)], 164, 2.4), 2.4),
+    freezeChair: P("Music stops: freeze, both hands on the chair", [
+      standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]], l1: [[94, 90], [92, 106]] }), standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]], l2: [[106, 90], [108, 106]] }),
+      standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]] }), standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]] }),
+    ], rail(80, 120, 68), seq(122, 30, ["♪ ♪", "♪ ♪", "Freeze!", "Freeze!"], 4, HOT, 16), 4),
+    freezeSeat: P("Seated, music stops: freeze", [...seatedMarch, sitS(82), sitS(82)], chair(72), seq(122, 30, ["♪ ♪", "♪ ♪", "Freeze!", "Freeze!"], 4, HOT, 16), 4),
   };
 
   // A key can carry a caption: "swap|Change legs" shows the swap picture with "Change legs" above it.
+  // Split at the first bar only, and look up only the pictures defined here (not object built-ins).
+  const parse = (spec) => { const t = String(spec), i = t.indexOf("|"); return i < 0 ? [t, ""] : [t.slice(0, i), t.slice(i + 1)]; };
+  const art = (key) => (Object.prototype.hasOwnProperty.call(ART, key) ? ART[key] : null);
   function render(spec, still) {
-    const [key, say] = String(spec).split("|");
-    const f = ART[key];
+    const [key, say] = parse(spec);
+    const f = art(key);
     if (!f) return "";
     const body = !f.poses.length ? "" : still ? draw([shapes(f.poses[0])], f.dur) : draw(f.poses.map(shapes), f.dur);
     let props = f.before + body + f.after;
@@ -572,8 +631,8 @@ const FIG = (() => {
   const calm = () => typeof window !== "undefined" && window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const api = (key) => render(key, calm());
   api.still = (key) => render(key, true);
-  api.label = (spec) => { const [key, say] = String(spec).split("|"); return ART[key] ? ART[key].label + (say ? ": " + say : "") : ""; };
-  api.has = (spec) => !!ART[String(spec).split("|")[0]];
+  api.label = (spec) => { const [key, say] = parse(spec); const f = art(key); return f ? f.label + (say ? ": " + say : "") : ""; };
+  api.has = (spec) => !!art(parse(spec)[0]);
   api.keys = () => Object.keys(ART);
   return api;
 })();

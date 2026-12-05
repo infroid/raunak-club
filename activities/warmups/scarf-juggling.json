@@ -62,7 +62,7 @@
         "Try two scarves when one feels easy."
       ],
       "show": [
-        "sitTall",
+        "sitTall|Sit tall, off chair back",
         "scarfJuggle|Throw and catch",
         "scarfJuggle|Two when one is easy"
       ],

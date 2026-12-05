@@ -57,7 +57,7 @@
       "show": [
         "chairBehind|Hands on the chair backs",
         "sideStepChair|Slide along the row",
-        "assistGive|Assistant takes the ball",
+        "assistTake|Assistant takes the ball",
         "backStep|4 small steps back"
       ],
       "dose": "Three rounds.",

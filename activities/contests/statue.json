@@ -76,7 +76,7 @@
       "show": [
         "assist|Both hands, helper by you",
         "feetTogether|Feet together, tall",
-        "tandemHold|Half a step forward",
+        "halfStep|Half a step forward",
         "swap|Change the front foot"
       ],
       "dose": "Three holds in each position.",

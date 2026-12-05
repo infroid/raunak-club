@@ -23,13 +23,12 @@ const gyan = readJSON("gyan.json").topics;
 const brainGames = readJSON("brain-games.json").games;
 const morning = readJSON("morning.json");
 const brainFor = (text) => Object.keys(brainGames).find((k) => text.startsWith(k));
-const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 // Every step needs its own moving picture: "show" lists one per step, optionally with a short caption ("swap|Change legs").
 function checkShow(where, steps, show) {
   if (!Array.isArray(show) || !Array.isArray(steps) || show.length !== steps.length) return fail(where, `"show" must give one picture for each step (${(steps || []).length})`);
   show.forEach((k, i) => {
     if (!FIG.has(k)) fail(where, `step ${i + 1}: picture "${k}" does not exist in assets/figures.js`);
-    const cap = String(k).split("|")[1];
+    const t = String(k), bar = t.indexOf("|"), cap = bar < 0 ? undefined : t.slice(bar + 1);
     if (cap !== undefined && (!cap.trim() || cap.length > 25)) fail(where, `step ${i + 1}: caption must be 1 to 25 characters`);
   });
 }
@@ -87,7 +86,6 @@ for (const type of Object.keys(tags.types)) {
       if (!isTextList(v.steps, 2) || v.steps.length > 6) fail(w, `"steps" must list 2 to 6 steps`);
       if (v.art !== undefined && !FIG(v.art)) fail(w, `picture "${v.art}" does not exist in assets/figures.js`);
       checkShow(w, v.steps, v.show);
-      if (!fs.existsSync(path.join(ROOT, "assets", "gif", "steps", `${id}-${lv}.gif`))) fail(w, `no step-by-step GIF; run node scripts/make-gifs.js`);
       ["score", "harder"].forEach((k) => { if (v[k] !== undefined && !isText(v[k])) fail(w, `"${k}" must be text`); });
       if (type === "contests" && !v.art) fail(w, `contests need a picture ("art")`);
       if (v.art && !fs.existsSync(path.join(ROOT, "assets", "gif", `${v.art}.gif`))) fail(w, `no GIF for picture "${v.art}"; run node scripts/make-gifs.js`);
@@ -108,7 +106,6 @@ for (const type of Object.keys(tags.types)) {
     LEVEL_IDS.forEach((lv) => { if (!isText((m.levels || {})[lv])) fail(where, `move "${m.id}" is missing the ${lv} version`); });
     LEVEL_IDS.forEach((lv) => checkShow(`${where}, move "${m.id}" ${lv}`, [m.levels && m.levels[lv]], [(m.show || {})[lv]]));
   });
-  LEVEL_IDS.forEach((lv) => { if (!fs.existsSync(path.join(ROOT, "assets", "gif", "steps", `daily-five-${lv}.gif`))) fail(where, `no step-by-step GIF for ${lv}; run node scripts/make-gifs.js`); });
   Object.entries(dailyFive.stages || {}).forEach(([id, st]) => {
     if (!isText(st.name) || !isText(st.plain)) fail(where, `stage "${id}" needs a name and plain words`);
     LEVEL_IDS.forEach((lv) => { if (!isText((st.dose || {})[lv])) fail(where, `stage "${id}" is missing the ${lv} dose`); });
@@ -119,14 +116,12 @@ for (const type of Object.keys(tags.types)) {
 Object.entries(brainGames).forEach(([name, g]) => {
   const where = `activities/brain-games.json, ${name}`;
   checkShow(where, g.how, g.show);
-  if (!fs.existsSync(path.join(ROOT, "assets", "gif", "steps", `brain-${slug(name)}.gif`))) fail(where, `no step-by-step GIF; run node scripts/make-gifs.js`);
 });
 
 ["start", "break"].forEach((k) => {
   const where = `activities/morning.json, ${k}`;
   if (!morning[k] || !isText(morning[k].name)) return fail(where, "needs a name");
   checkShow(where, morning[k].how, morning[k].show);
-  if (!fs.existsSync(path.join(ROOT, "assets", "gif", "steps", `morning-${k}.gif`))) fail(where, `no step-by-step GIF; run node scripts/make-gifs.js`);
 });
 
 /* ---- Check the gyan topics ---- */
@@ -227,6 +222,14 @@ PLAN.batches.forEach((b) => { if (!/^\d{2}:\d{2}$/.test(b.start)) fail(`assets/p
   [...LEVEL_IDS, ...outcomes].filter((k) => !isText((assessment.results || {})[k])).forEach((k) => fail(where, `missing result text for "${k}"`));
   if (!isText(assessment.final)) fail(where, `"final" must be text`);
   delete assessment.$comment;
+})();
+
+/* ---- Every step-by-step GIF exists and shows the current steps and pictures ---- */
+(() => {
+  const SB = require("./step-boards.js");
+  const manifest = SB.readManifest();
+  const stale = SB.boards().filter((b) => !fs.existsSync(path.join(ROOT, "assets", "gif", "steps", `${b.file}.gif`)) || manifest[b.file] !== SB.fingerprint(b));
+  if (stale.length) fail("assets/gif/steps", `${stale.length} step-by-step GIF(s) missing or out of date (${stale.slice(0, 5).map((b) => b.file).join(", ")}${stale.length > 5 ? ", …" : ""}); run node scripts/make-gifs.js steps`);
 })();
 
 if (errors.length) {

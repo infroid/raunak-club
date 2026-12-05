@@ -383,7 +383,7 @@ const LIBRARY = {
      "show": [
       "sitTall|Front row, by the net",
       "balloonSeat|Tap it over",
-      "balloonSeat|Foot tap: bonus point",
+      "balloonFoot|Foot tap: bonus point",
       "assistGive|Assistants fetch balloons"
      ],
      "dose": "Three games of four minutes."
@@ -648,9 +648,9 @@ const LIBRARY = {
      ],
      "show": [
       "chairBehind|Both hands on the chair",
-      "clockStand|Tap 12 o’clock",
-      "clockStand|Tap 3; skip 6",
-      "swap|Change feet: 12 and 9"
+      "clockHold|Tap 12 o’clock",
+      "clockHold|Tap 3; skip 6",
+      "swapChair|Change feet: 12 and 9"
      ],
      "dose": "Five rounds with each foot.",
      "harder": "Add 6 o’clock with an assistant behind you."
@@ -668,7 +668,7 @@ const LIBRARY = {
       "clockSeat|Clock under your feet",
       "clockSeat|Tap 12 o’clock",
       "clockSeat|Tap 3, then further",
-      "swap|Change feet: 12 and 9"
+      "swapSeat|Change feet: 12 and 9"
      ],
      "dose": "Five rounds with each foot."
     }
@@ -741,7 +741,7 @@ const LIBRARY = {
      ],
      "show": [
       "chairSide|Hand on the chair",
-      "clapStand|Yellow means clap twice",
+      "clapStill|Yellow means clap twice",
       "colourStep|Step on, step back",
       "rest|Sit a round any time"
      ],
@@ -838,7 +838,7 @@ const LIBRARY = {
      "show": [
       "chairBehind|Hands on the chair backs",
       "sideStepChair|Slide along the row",
-      "assistGive|Assistant takes the ball",
+      "assistTake|Assistant takes the ball",
       "backStep|4 small steps back"
      ],
      "dose": "Three rounds.",
@@ -931,10 +931,10 @@ const LIBRARY = {
       "Do it twice, to match the time of a six-cup build."
      ],
      "show": [
-      "cupStack|Hip touching the table",
-      "cupStack|Build 2 and 1",
-      "cupStack|Take it down",
-      "cupStack|Do it twice"
+      "cupStack3|Hip touching the table",
+      "cupStack3|Build 2 and 1",
+      "cupStack3|Take it down",
+      "cupStack3|Do it twice"
      ],
      "dose": "Three rounds.",
      "score": "Two three-cup pyramids match one six-cup pyramid."
@@ -950,9 +950,9 @@ const LIBRARY = {
      ],
      "show": [
       "write|Sit close to the table",
-      "cupStack|Build 2 and 1",
-      "cupStack|Take it down",
-      "cupStack|Do it twice"
+      "cupStackSeat|Build 2 and 1",
+      "cupStackSeat|Take it down",
+      "cupStackSeat|Do it twice"
      ],
      "dose": "Three rounds.",
      "score": "Two three-cup pyramids match one six-cup pyramid."
@@ -1135,7 +1135,7 @@ const LIBRARY = {
      ],
      "show": [
       "pairsSeat|Sit facing a partner",
-      "dandiya|Tap sticks at chest",
+      "dandiyaSeat|Tap sticks at chest",
       "toeTapSeat|Foot tap on 3 and 4",
       "pairsSeat|Standing players move"
      ],
@@ -1303,7 +1303,7 @@ const LIBRARY = {
      "show": [
       "balloonStand|Event 1: at a chair",
       "tossStand|Event 2: closer line",
-      "relayStand|Event 3: side passes",
+      "sidePass|Event 3: side passes",
       "rest|Sit; points still count"
      ],
      "dose": "Ten minutes for each event."
@@ -1481,7 +1481,7 @@ const LIBRARY = {
      ],
      "show": [
       "chairSide|Hand on the chair",
-      "armCircles|Free arm, then swap",
+      "armChair|Free arm, then swap",
       "heelRaise|March, heels, side step",
       "sitTall|Sit for any number"
      ],
@@ -1498,7 +1498,7 @@ const LIBRARY = {
       "Clap moves: clap and tap your knees."
      ],
      "show": [
-      "sitTall",
+      "sitTall|Sit tall, off chair back",
       "punch|Reach, punch or circle",
       "seatedMarch|March, taps, knee lifts",
       "clapKnees|Clap, tap your knees"
@@ -1828,7 +1828,7 @@ const LIBRARY = {
      "show": [
       "chairFront|Feet wide",
       "relayStand|Overhead to the back",
-      "twist|Next race: to the side",
+      "sidePass|Next race: to the side",
       "feetWide|Feet still, turn waist"
      ],
      "dose": "Three races."
@@ -1845,7 +1845,7 @@ const LIBRARY = {
      "show": [
       "chairFront|Feet wide",
       "relayStand|Pass at chest height",
-      "twist|Side pass, no overhead",
+      "sidePass|Side pass, no overhead",
       "relaySeat|Sit any time"
      ],
      "dose": "Three races."
@@ -1860,7 +1860,7 @@ const LIBRARY = {
       "An assistant carries the ball back to the front."
      ],
      "show": [
-      "sitTall",
+      "sitTall|Sit tall at the front",
       "relaySeat|Overhead, or to the side",
       "twist|Turn slowly at the waist",
       "assistGive|Assistant brings it back"
@@ -1933,7 +1933,7 @@ const LIBRARY = {
      "show": [
       "bandPullStand|Pull apart × 10",
       "bandRowSeat|Seated row × 10",
-      "bandCurl|Seated curl × 10",
+      "bandCurlSeat|Seated curl × 10",
       "rest|Rest between each"
      ],
      "dose": "Two rounds of all three."
@@ -1950,7 +1950,7 @@ const LIBRARY = {
      "show": [
       "bandPullSeat|Pull apart × 8",
       "bandRowSeat|Row × 8",
-      "bottleSeat|Curl one hand × 8",
+      "bandCurlSeat|Curl one hand × 8",
       "rest|Rest between each"
      ],
      "dose": "Two rounds of all three."
@@ -2042,7 +2042,7 @@ const LIBRARY = {
      ],
      "show": [
       "tossSeat|Near line, seated",
-      "cupStack|Build the bottom row",
+      "cupStackSeat|Build the bottom row",
       "assistGive|Team-mates pass cups",
       "count|Count the cups aloud"
      ],
@@ -2136,7 +2136,7 @@ const LIBRARY = {
       "sitTall|Sit in your team’s row",
       "seatedMarch|March your feet",
       "twist|Halt; eyes right",
-      "salute|Salute the flag"
+      "saluteSeat|Salute the flag"
      ],
      "dose": "Three rehearsals, then one judged march-past."
     }
@@ -2319,7 +2319,7 @@ const LIBRARY = {
      "show": [
       "sitTall|Hold the seat sides",
       "kneeExt|Straighten one knee",
-      "hold|Hold 5, toes up",
+      "kneeHold|Hold 5, toes up",
       "kneeExt|Lower over 3 counts"
      ],
      "dose": "Two sets of eight on each leg.",
@@ -2489,7 +2489,7 @@ const LIBRARY = {
       "Rest seated after each set."
      ],
      "show": [
-      "assist|Rail, or a helper",
+      "assist|Rail; helper if needed",
       "stairs|Up with the strong leg",
       "stairs|Down with the weak leg",
       "rest|Rest seated each set"
@@ -2511,7 +2511,7 @@ const LIBRARY = {
       "sitTall|Hold the seat sides",
       "seatedMarch|One knee, then other",
       "seatedMarch|30 s on, 30 s rest",
-      "stepUp|Steady? Tap the step"
+      "stepTap|Steady? Tap the step"
      ],
      "dose": "Three rounds of thirty seconds.",
      "score": "Thirty seconds of unbroken marching adds ten metres."
@@ -2702,7 +2702,7 @@ const LIBRARY = {
       "seatedMarch|Station 1: march",
       "kneeExt|Station 2: knee hold",
       "punch|Station 3: punches",
-      "sing|Stay seated; music"
+      "danceSeat|Stay seated; music"
      ],
      "dose": "Two rounds, with a minute’s rest after each station."
     }
@@ -2793,7 +2793,7 @@ const LIBRARY = {
      "show": [
       "assist|Both hands, helper by you",
       "feetTogether|Feet together, tall",
-      "tandemHold|Half a step forward",
+      "halfStep|Half a step forward",
       "swap|Change the front foot"
      ],
      "dose": "Three holds in each position.",
@@ -2854,7 +2854,7 @@ const LIBRARY = {
       "feetWide|Feet wide, knees soft",
       "taiChiStand|Shift right, hands float",
       "taiChiStand|Shift left, swap hands",
-      "breatheSeat|Breathe out each shift"
+      "breatheStand|Breathe out each shift"
      ],
      "dose": "Two rounds of five minutes.",
      "harder": "Add a slow side step with each shift."
@@ -3257,7 +3257,7 @@ const LIBRARY = {
       "kneeExt|Straighten one knee",
       "letters|Write A to J",
       "letters|Say a name for each",
-      "swap|Change legs"
+      "swapSeat|Change legs"
      ],
      "dose": "Two rounds on each leg.",
      "score": "Every five letters drawn and named scores two."
@@ -3518,7 +3518,7 @@ const LIBRARY = {
      ],
      "show": [
       "charades|Act it seated",
-      "copy|Copy it × 10"
+      "copySeat|Copy it × 10"
      ],
      "dose": "One turn each, about ten minutes."
     }
@@ -3595,7 +3595,7 @@ const LIBRARY = {
       "Clap on every line ending."
      ],
      "show": [
-      "sitTall",
+      "sitTall|Sit tall, off chair back",
       "seatedMarch|Knees up, arms swing",
       "clapKnees|Clap on each line end"
      ],
@@ -3828,7 +3828,7 @@ const LIBRARY = {
      "show": [
       "danceSeat|Seated circles",
       "swap|Change hands every 8",
-      "taiChiSeat|Both hands overhead"
+      "armsUpSeat|Both hands overhead"
      ],
      "dose": "Ten minutes."
     }
@@ -3875,7 +3875,7 @@ const LIBRARY = {
      "show": [
       "neck|Slow neck turns",
       "shoulders|Shoulders, wrists, hips",
-      "ankles|Knee bends, ankle circles"
+      "kneeBend|Knee bends, ankle circles"
      ],
      "dose": "Five of each, about ten minutes."
     },
@@ -3890,7 +3890,7 @@ const LIBRARY = {
      "show": [
       "neck|Neck, shoulders, wrists",
       "chairBehind|Small hip circles",
-      "ankles|Seated ankle circles"
+      "footCircle|Seated ankle circles"
      ],
      "dose": "Five of each."
     },
@@ -3905,7 +3905,7 @@ const LIBRARY = {
      "show": [
       "neck|Neck, shoulders, wrists",
       "seatedMarch|Knee lifts in turn",
-      "ankles|Ankles, toe scrunch"
+      "footCircle|Ankles, toe scrunch"
      ],
      "dose": "Five of each."
     }
@@ -4124,7 +4124,7 @@ const LIBRARY = {
      "show": [
       "chairSide|One hand on the chair",
       "marchStand|Comfortable knee height",
-      "music|Freeze, hands on chair"
+      "freezeChair|Freeze, hands on chair"
      ],
      "dose": "Two songs, sitting for a verse if you need to."
     },
@@ -4137,9 +4137,9 @@ const LIBRARY = {
       "Freeze when the music stops."
      ],
      "show": [
-      "sitTall",
+      "sitTall|Sit tall, off chair back",
       "seatedMarch|Knees up, arms swing",
-      "music|Music stops: freeze!"
+      "freezeSeat|Music stops: freeze!"
      ],
      "dose": "Two songs."
     }
@@ -4187,7 +4187,7 @@ const LIBRARY = {
      "show": [
       "circle|Stand in a circle",
       "wave|Your name and a move",
-      "copy|Everyone repeats them all"
+      "copyAll|Everyone repeats them all"
      ],
      "dose": "Ten minutes, about two rounds of the circle."
     },
@@ -4202,7 +4202,7 @@ const LIBRARY = {
      "show": [
       "chairSide|Hand on the chair back",
       "wave|Name and a small move",
-      "copy|Repeat; sit if you like"
+      "copyAll|Repeat; sit if you like"
      ],
      "dose": "Ten minutes."
     },
@@ -4217,7 +4217,7 @@ const LIBRARY = {
      "show": [
       "sitTall|Sit tall in the circle",
       "danceSeat|Name and a seated move",
-      "copy|Everyone copies"
+      "copySeat|Everyone copies"
      ],
      "dose": "Ten minutes."
     }
@@ -4265,7 +4265,7 @@ const LIBRARY = {
      "show": [
       "parcel|Pass it to the music",
       "armCircles|Music stops: lead 5",
-      "copy|Everyone copies, standing"
+      "copyAll|Everyone copies × 5"
      ],
      "dose": "Ten minutes."
     },
@@ -4280,7 +4280,7 @@ const LIBRARY = {
      "show": [
       "parcel|Pass it to the music",
       "armCircles|Lead 5 arm circles",
-      "copy|Copy, standing or seated"
+      "copyAll|Copy, standing or seated"
      ],
      "dose": "Ten minutes."
     },
@@ -4295,7 +4295,7 @@ const LIBRARY = {
      "show": [
       "parcel|Pass it seated",
       "shoulders|Lead 5 shoulder rolls",
-      "copy|Everyone copies, seated"
+      "copySeat|Everyone copies × 5"
      ],
      "dose": "Ten minutes."
     }
@@ -4374,7 +4374,7 @@ const LIBRARY = {
       "Try two scarves when one feels easy."
      ],
      "show": [
-      "sitTall",
+      "sitTall|Sit tall, off chair back",
       "scarfJuggle|Throw and catch",
       "scarfJuggle|Two when one is easy"
      ],
@@ -4682,7 +4682,7 @@ const LIBRARY = {
      ],
      "show": [
       "clapKnees|Ho ho, ha ha ha!",
-      "laugh|Laugh with your neighbour",
+      "laughSeat|Laugh with your neighbour",
       "belly|Hands on belly, breathe"
      ],
      "dose": "Two minutes of laughter, two of breathing."
@@ -4984,7 +4984,7 @@ const LIBRARY = {
     "art": "tandemHold",
     "show": {
      "active": "tandemHold|Heel to toe, then 1 leg",
-     "steady": "tandemHold|Half-step, fingertips",
+     "steady": "halfStep|Half-step, fingertips",
      "gentle": "assist|Feet together, helper"
     },
     "levels": {

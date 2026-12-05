@@ -72,7 +72,7 @@
       "show": [
         "sitTall|Front row, by the net",
         "balloonSeat|Tap it over",
-        "balloonSeat|Foot tap: bonus point",
+        "balloonFoot|Foot tap: bonus point",
         "assistGive|Assistants fetch balloons"
       ],
       "dose": "Three games of four minutes."

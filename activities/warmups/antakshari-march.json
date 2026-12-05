@@ -59,7 +59,7 @@
         "Clap on every line ending."
       ],
       "show": [
-        "sitTall",
+        "sitTall|Sit tall, off chair back",
         "seatedMarch|Knees up, arms swing",
         "clapKnees|Clap on each line end"
       ],

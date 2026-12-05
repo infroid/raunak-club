@@ -28,7 +28,7 @@
       "show": [
         "neck|Slow neck turns",
         "shoulders|Shoulders, wrists, hips",
-        "ankles|Knee bends, ankle circles"
+        "kneeBend|Knee bends, ankle circles"
       ],
       "dose": "Five of each, about ten minutes."
     },
@@ -43,7 +43,7 @@
       "show": [
         "neck|Neck, shoulders, wrists",
         "chairBehind|Small hip circles",
-        "ankles|Seated ankle circles"
+        "footCircle|Seated ankle circles"
       ],
       "dose": "Five of each."
     },
@@ -58,7 +58,7 @@
       "show": [
         "neck|Neck, shoulders, wrists",
         "seatedMarch|Knee lifts in turn",
-        "ankles|Ankles, toe scrunch"
+        "footCircle|Ankles, toe scrunch"
       ],
       "dose": "Five of each."
     }

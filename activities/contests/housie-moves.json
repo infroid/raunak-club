@@ -57,7 +57,7 @@
       ],
       "show": [
         "chairSide|Hand on the chair",
-        "armCircles|Free arm, then swap",
+        "armChair|Free arm, then swap",
         "heelRaise|March, heels, side step",
         "sitTall|Sit for any number"
       ],
@@ -74,7 +74,7 @@
         "Clap moves: clap and tap your knees."
       ],
       "show": [
-        "sitTall",
+        "sitTall|Sit tall, off chair back",
         "punch|Reach, punch or circle",
         "seatedMarch|March, taps, knee lifts",
         "clapKnees|Clap, tap your knees"

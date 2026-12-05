@@ -75,7 +75,7 @@
       "show": [
         "sitTall|Hold the seat sides",
         "kneeExt|Straighten one knee",
-        "hold|Hold 5, toes up",
+        "kneeHold|Hold 5, toes up",
         "kneeExt|Lower over 3 counts"
       ],
       "dose": "Two sets of eight on each leg.",

@@ -56,7 +56,7 @@
         "Rest seated after each set."
       ],
       "show": [
-        "assist|Rail, or a helper",
+        "assist|Rail; helper if needed",
         "stairs|Up with the strong leg",
         "stairs|Down with the weak leg",
         "rest|Rest seated each set"
@@ -78,7 +78,7 @@
         "sitTall|Hold the seat sides",
         "seatedMarch|One knee, then other",
         "seatedMarch|30 s on, 30 s rest",
-        "stepUp|Steady? Tap the step"
+        "stepTap|Steady? Tap the step"
       ],
       "dose": "Three rounds of thirty seconds.",
       "score": "Thirty seconds of unbroken marching adds ten metres."

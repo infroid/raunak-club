@@ -75,7 +75,7 @@
         "seatedMarch|Station 1: march",
         "kneeExt|Station 2: knee hold",
         "punch|Station 3: punches",
-        "sing|Stay seated; music"
+        "danceSeat|Stay seated; music"
       ],
       "dose": "Two rounds, with a minute’s rest after each station."
     }

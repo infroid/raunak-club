@@ -57,7 +57,7 @@
       ],
       "show": [
         "clapKnees|Ho ho, ha ha ha!",
-        "laugh|Laugh with your neighbour",
+        "laughSeat|Laugh with your neighbour",
         "belly|Hands on belly, breathe"
       ],
       "dose": "Two minutes of laughter, two of breathing."

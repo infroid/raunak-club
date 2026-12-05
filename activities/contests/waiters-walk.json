@@ -76,7 +76,7 @@
         "kneeExt|Straighten one knee",
         "letters|Write A to J",
         "letters|Say a name for each",
-        "swap|Change legs"
+        "swapSeat|Change legs"
       ],
       "dose": "Two rounds on each leg.",
       "score": "Every five letters drawn and named scores two."

@@ -55,10 +55,10 @@
         "Do it twice, to match the time of a six-cup build."
       ],
       "show": [
-        "cupStack|Hip touching the table",
-        "cupStack|Build 2 and 1",
-        "cupStack|Take it down",
-        "cupStack|Do it twice"
+        "cupStack3|Hip touching the table",
+        "cupStack3|Build 2 and 1",
+        "cupStack3|Take it down",
+        "cupStack3|Do it twice"
       ],
       "dose": "Three rounds.",
       "score": "Two three-cup pyramids match one six-cup pyramid."
@@ -74,9 +74,9 @@
       ],
       "show": [
         "write|Sit close to the table",
-        "cupStack|Build 2 and 1",
-        "cupStack|Take it down",
-        "cupStack|Do it twice"
+        "cupStackSeat|Build 2 and 1",
+        "cupStackSeat|Take it down",
+        "cupStackSeat|Do it twice"
       ],
       "dose": "Three rounds.",
       "score": "Two three-cup pyramids match one six-cup pyramid."

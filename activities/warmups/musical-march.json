@@ -47,7 +47,7 @@
       "show": [
         "chairSide|One hand on the chair",
         "marchStand|Comfortable knee height",
-        "music|Freeze, hands on chair"
+        "freezeChair|Freeze, hands on chair"
       ],
       "dose": "Two songs, sitting for a verse if you need to."
     },
@@ -60,9 +60,9 @@
         "Freeze when the music stops."
       ],
       "show": [
-        "sitTall",
+        "sitTall|Sit tall, off chair back",
         "seatedMarch|Knees up, arms swing",
-        "music|Music stops: freeze!"
+        "freezeSeat|Music stops: freeze!"
       ],
       "dose": "Two songs."
     }

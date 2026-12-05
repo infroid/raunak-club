@@ -53,7 +53,7 @@
       "show": [
         "bandPullStand|Pull apart × 10",
         "bandRowSeat|Seated row × 10",
-        "bandCurl|Seated curl × 10",
+        "bandCurlSeat|Seated curl × 10",
         "rest|Rest between each"
       ],
       "dose": "Two rounds of all three."
@@ -70,7 +70,7 @@
       "show": [
         "bandPullSeat|Pull apart × 8",
         "bandRowSeat|Row × 8",
-        "bottleSeat|Curl one hand × 8",
+        "bandCurlSeat|Curl one hand × 8",
         "rest|Rest between each"
       ],
       "dose": "Two rounds of all three."

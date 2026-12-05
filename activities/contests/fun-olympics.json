@@ -56,7 +56,7 @@
       "show": [
         "balloonStand|Event 1: at a chair",
         "tossStand|Event 2: closer line",
-        "relayStand|Event 3: side passes",
+        "sidePass|Event 3: side passes",
         "rest|Sit; points still count"
       ],
       "dose": "Ten minutes for each event."

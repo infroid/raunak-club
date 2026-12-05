@@ -59,7 +59,7 @@
       "show": [
         "danceSeat|Seated circles",
         "swap|Change hands every 8",
-        "taiChiSeat|Both hands overhead"
+        "armsUpSeat|Both hands overhead"
       ],
       "dose": "Ten minutes."
     }

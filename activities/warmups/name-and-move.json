@@ -29,7 +29,7 @@
       "show": [
         "circle|Stand in a circle",
         "wave|Your name and a move",
-        "copy|Everyone repeats them all"
+        "copyAll|Everyone repeats them all"
       ],
       "dose": "Ten minutes, about two rounds of the circle."
     },
@@ -44,7 +44,7 @@
       "show": [
         "chairSide|Hand on the chair back",
         "wave|Name and a small move",
-        "copy|Repeat; sit if you like"
+        "copyAll|Repeat; sit if you like"
       ],
       "dose": "Ten minutes."
     },
@@ -59,7 +59,7 @@
       "show": [
         "sitTall|Sit tall in the circle",
         "danceSeat|Name and a seated move",
-        "copy|Everyone copies"
+        "copySeat|Everyone copies"
       ],
       "dose": "Ten minutes."
     }

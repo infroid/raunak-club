@@ -30,7 +30,7 @@
       "show": [
         "parcel|Pass it to the music",
         "armCircles|Music stops: lead 5",
-        "copy|Everyone copies, standing"
+        "copyAll|Everyone copies × 5"
       ],
       "dose": "Ten minutes."
     },
@@ -45,7 +45,7 @@
       "show": [
         "parcel|Pass it to the music",
         "armCircles|Lead 5 arm circles",
-        "copy|Copy, standing or seated"
+        "copyAll|Copy, standing or seated"
       ],
       "dose": "Ten minutes."
     },
@@ -60,7 +60,7 @@
       "show": [
         "parcel|Pass it seated",
         "shoulders|Lead 5 shoulder rolls",
-        "copy|Everyone copies, seated"
+        "copySeat|Everyone copies × 5"
       ],
       "dose": "Ten minutes."
     }

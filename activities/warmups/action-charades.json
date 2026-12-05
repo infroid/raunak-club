@@ -58,7 +58,7 @@
       ],
       "show": [
         "charades|Act it seated",
-        "copy|Copy it × 10"
+        "copySeat|Copy it × 10"
       ],
       "dose": "One turn each, about ten minutes."
     }

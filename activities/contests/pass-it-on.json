@@ -36,7 +36,7 @@
       "show": [
         "chairFront|Feet wide",
         "relayStand|Overhead to the back",
-        "twist|Next race: to the side",
+        "sidePass|Next race: to the side",
         "feetWide|Feet still, turn waist"
       ],
       "dose": "Three races."
@@ -53,7 +53,7 @@
       "show": [
         "chairFront|Feet wide",
         "relayStand|Pass at chest height",
-        "twist|Side pass, no overhead",
+        "sidePass|Side pass, no overhead",
         "relaySeat|Sit any time"
       ],
       "dose": "Three races."
@@ -68,7 +68,7 @@
         "An assistant carries the ball back to the front."
       ],
       "show": [
-        "sitTall",
+        "sitTall|Sit tall at the front",
         "relaySeat|Overhead, or to the side",
         "twist|Turn slowly at the waist",
         "assistGive|Assistant brings it back"

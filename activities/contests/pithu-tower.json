@@ -74,7 +74,7 @@
       ],
       "show": [
         "tossSeat|Near line, seated",
-        "cupStack|Build the bottom row",
+        "cupStackSeat|Build the bottom row",
         "assistGive|Team-mates pass cups",
         "count|Count the cups aloud"
       ],

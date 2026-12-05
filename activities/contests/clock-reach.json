@@ -55,9 +55,9 @@
       ],
       "show": [
         "chairBehind|Both hands on the chair",
-        "clockStand|Tap 12 o’clock",
-        "clockStand|Tap 3; skip 6",
-        "swap|Change feet: 12 and 9"
+        "clockHold|Tap 12 o’clock",
+        "clockHold|Tap 3; skip 6",
+        "swapChair|Change feet: 12 and 9"
       ],
       "dose": "Five rounds with each foot.",
       "harder": "Add 6 o’clock with an assistant behind you."
@@ -75,7 +75,7 @@
         "clockSeat|Clock under your feet",
         "clockSeat|Tap 12 o’clock",
         "clockSeat|Tap 3, then further",
-        "swap|Change feet: 12 and 9"
+        "swapSeat|Change feet: 12 and 9"
       ],
       "dose": "Five rounds with each foot."
     }
