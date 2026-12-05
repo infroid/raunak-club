@@ -46,7 +46,7 @@ flowchart TD
   E --> H[Notice-board copy + RWA WhatsApp post]
 ```
 
-1. **Informal chat.** Meet the president or secretary. Say what it is in one line: "a daily morning activity club for residents aged 50 and above, run in our clubhouse, designed with a physiotherapist."
+1. **Informal chat.** Meet the president or secretary. Say what it is in one line: "a daily morning activity club for residents aged 50 and above, run in our clubhouse, built on proven exercises for older adults."
 2. **Send the one-page proposal** (template below).
 3. **Present at the RWA meeting.** Bring the pamphlet. Answer three worries every RWA has: noise and timing, liability, and "is this a business using our hall?". Answers: quiet hours only (8:00 to 12:00); members sign a consent form and the club carries public liability insurance; residents get a service at their door, and the club can offer one free seat per batch for a resident in need, chosen by the RWA.
 4. **Get it signed.** Use the permission letter template below. A WhatsApp "OK" is not enough.
@@ -58,7 +58,7 @@ flowchart TD
 
 > **Raunak Club: a daily morning club for residents aged 50 and above**
 >
-> **What:** 90 minutes each morning, Monday to Saturday: a warm-up game, a team contest, breathing and stretching, and a short talk on health or phone skills. Every activity comes in three levels and is designed with a physiotherapist.
+> **What:** 90 minutes each morning, Monday to Saturday: a warm-up game, a team contest, breathing and stretching, and a short talk on health or phone skills. Every activity is built on proven exercises for older adults and comes in three levels.
 >
 > **Where and when:** the clubhouse, [8:00 to 12:00], Monday to Saturday. Two batches at most, 20 residents each.
 >

@@ -5,7 +5,7 @@ Goal: enough residents and families hear about the club, trust it, and come on e
 ## Rules for every word we publish [D]
 
 1. Positive only: fun, progress, friends, routine. No warnings or "we stop when your body says stop".
-2. Never mention medical professionals on site, CPR or first-aid staff, health kits, or nearby hospitals. "Designed by a physiotherapist" and "our physiotherapist confirms your level" are fine.
+2. Never mention medical professionals on site, CPR or first-aid staff, health kits, or nearby hospitals. Until a physiotherapist is engaged, say "proven exercises for older adults" and "we confirm your level with two simple tests". Don't say "designed by a physiotherapist" or "a physiotherapist confirms your level".
 3. Never mention chai, tea or coffee. The 0:45 slot is "Gupshup and rest".
 4. Age wording: "aged 50 and above". Brand: "Raunak Club" (Hindi: रौनक़).
 5. Simple, correct, professional English for an educated Gurugram audience. No slang or broken phrasing.
@@ -53,7 +53,7 @@ Goal: enough residents and families hear about the club, trust it, and come on e
 **A. Launch post (RWA group)**
 
 > Namaste neighbours! Raunak Club is starting in our clubhouse: a daily 90-minute morning club for residents aged 50 and above.
-> Each morning brings a warm-up game, a friendly team contest, breathing and stretching, and a short talk on health or phone skills. Every game comes in three levels, designed by a physiotherapist, so everyone plays at their own pace.
+> Each morning brings a warm-up game, a friendly team contest, breathing and stretching, and a short talk on health or phone skills. Every game is built on proven exercises for older adults and comes in three levels, so everyone plays at their own pace.
 > Enrolment day: Tuesday 15 December, [hall], [hours].
 > Free trial week: 25 to 31 December, open to all.
 > Launch prices are open until 31 December. Details and the fitness check: raunaq-club.infroid.in

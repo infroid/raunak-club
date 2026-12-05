@@ -68,7 +68,7 @@ Pilot-critical sections come first. Ranked by whether they help 15 December enro
 | Club starts | Friday 1 January 2027, Monday to Saturday, 26 mornings a month | [D] |
 | Session | 90 minutes, six parts (see [07](07-daily-session.md)) | [D] |
 | Batches | Early 8:30, Late 10:30, 20 seats each | [A] provisional until 31 Dec |
-| Levels | Active, Steady, Gentle; form suggests, in-person check places, physiotherapist confirms when on site | [D] |
+| Levels | Active, Steady, Gentle; the fitness check suggests a level; we confirm it in person with two simple tests (chair stand, balance); a physiotherapist reviews when on site | [D] |
 | Staff per session | A leader and two assistants, one man and one woman | [D] |
 | Price | ₹3,000 a month; founding (first 10 per batch) ₹2,500; launch offer on 6-month plans ₹2,500 / ₹2,000 | [D] |
 | Refreshments | Drinking water only. No chai, tea or coffee | [D] |
@@ -87,7 +87,7 @@ These need Aman. Each is repeated in the section it affects.
 
 | # | Question | Why it matters | Section |
 | --- | --- | --- | --- |
-| Q1 | Will a physiotherapist be on site on 15 Dec and in the trial week? | Not needed to start (the leader places members), but the site says "our physiotherapist confirms your level when you join", so the physio should confirm levels in the first weeks. | 04 |
+| Q1 | Will a physiotherapist be on site on 15 Dec and in the trial week? | Not needed to start: the leader runs the two tests. PR #10 removes "designed by a physiotherapist" and "a physiotherapist confirms your level" from the site and pamphlets; restore them only once a physio is engaged. | 04 |
 | Q2 | Is the RWA's permission for the clubhouse in writing, with hours and any fee? | Without it, the venue can be withdrawn. | 01, 02 |
 | Q3 | Who receives the money, and is that entity GST-registered? | If Infroid is registered, 5% GST applies to fees and must be on receipts. | 05, 12 |
 | Q5 | Who leads sessions from 1 January: Aman, or a hired leader? | Moves break-even from 12 to 17 members at launch prices. | 03, 12 |

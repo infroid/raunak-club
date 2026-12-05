@@ -40,39 +40,17 @@ flowchart TD
 
 ## Step 2. Health declaration and consent form
 
-One form, two sides of A4, signed by the member (and a family member if the member wants). Draft text below. Written by the team **[D]**; a lawyer's review is optional (₹8,000 is budgeted in the one-time costs if wanted later). Keep the signed paper in a locked file and a scan in the private register.
+**The printable form:** `operations/raunak-club-enrolment-form.pdf` in the project files (two pages; source in `operations/form-source/`). That file is the single source; don't keep a second copy of the text. **[D]** Written by the team; a lawyer's review is optional.
 
-> ### Raunak Club: health declaration and consent
->
-> **About you**
-> Name · Age · Flat and tower · Mobile · Email (optional)
->
-> **Emergency contacts** (two, please)
-> 1. Name · Relationship · Mobile
-> 2. Name · Relationship · Mobile
-> Your family doctor: Name · Mobile
->
-> **Your health.** Please tick any that apply to you. This helps us plan safe mornings. It does not stop you joining.
-> ☐ Heart condition, stent or bypass ☐ Pacemaker ☐ High blood pressure ☐ Diabetes ☐ Asthma or COPD ☐ Osteoporosis (weak bones) ☐ Knee or hip replacement (which, when) ☐ Back or neck problem ☐ Dizziness or vertigo ☐ Epilepsy ☐ Eye surgery in the last 3 months ☐ A fall in the last 12 months ☐ Other: ______
-> Medicines you take regularly (name only): ______
-> Do you take a blood thinner? ☐ Yes ☐ No Insulin? ☐ Yes ☐ No
->
-> **The six screening questions** (copied from the fitness check, answered again here, Yes / No).
->
-> **Taking part**
-> - I understand that Raunak Club sessions involve physical activity, including standing, balance and light strength games, and that any physical activity carries some risk of injury.
-> - I will play at the level the physiotherapist confirms, and I may move to an easier level on any day.
-> - I will stop and tell a staff member if I feel chest pain, dizziness, unusual breathlessness, pain, or unwell in any way.
-> - I will tell the club if my health changes, for example a new diagnosis, an operation or a fall.
-> - I confirm the information above is true to the best of my knowledge.
->
-> **Photos** ☐ Yes, you may take photos and videos that show me, and use them on the club's WhatsApp group, website and pamphlets. ☐ Club WhatsApp group only. ☐ No photos of me, please.
->
-> **Sharing my progress with family** ☐ Yes, you may share my 12-week test results with: Name · Mobile. ☐ No.
->
-> **Your information.** Raunak Club ([legal entity name]) keeps the details on this form to run your sessions safely, contact you and your emergency contacts, and record attendance and test results. Only the organiser, the session leader and the physiotherapist can see your health details. We do not sell or share your information with anyone else. We keep it while you are a member and for one year after you leave, then delete it. You can ask to see, correct or delete your information, or withdraw this consent, by messaging [phone]. Withdrawing consent means we can no longer run sessions for you safely.
->
-> Signature · Date · Signature of family member (optional)
+What it must contain (check after any edit):
+
+- Name, age, flat and tower, mobile; **two emergency contacts**; family doctor
+- Health ticks (heart, BP, diabetes, joint replacement, osteoporosis, dizziness, recent falls or operations) and regular medicines, including blood thinners and insulin
+- The six screening questions from the fitness check
+- Taking part: activity carries some risk; play at the confirmed level; move easier any day; stop and tell staff if unwell; report health changes
+- Photo consent (all uses / club WhatsApp only / none) and consent to share 12-week results with a named family member
+- The data notice (below) and the refund rule ([05](05-enrolment-and-payments.md))
+- Signatures; receipts are issued in Infroid's name **[A]**
 
 **Why the information paragraph.** India's Digital Personal Data Protection Act, 2023 and its Rules (notified November 2025) require a plain notice, purpose-limited use, safeguards and a way to withdraw consent. **[V]** The core obligations apply 18 months after notification (about May 2027) per India Briefing's summary. We follow them from day one because health details are sensitive and it builds trust with families.
 
