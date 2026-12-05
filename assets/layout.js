@@ -14,7 +14,6 @@ const NAV = [
     { href: "franchise.html", label: "Run a club in your society", pages: ["franchise.html"] },
     { href: "franchise.html#earn", label: "What a club could earn" },
     { href: "business-model.html", label: "Business model", pages: ["business-model.html"] },
-    { href: "handbook.html", label: "Partner handbook", pages: ["handbook.html"] },
   ] },
 ];
 const CTA = { href: "join.html", label: "Book a free trial", pages: ["join.html"] };
