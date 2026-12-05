@@ -22,7 +22,7 @@ Everyone plays only after **two things**:
 1. A signed health declaration and consent form ([04](04-member-intake.md)).
 2. A level from the in-person check ([04](04-member-intake.md)), or until then **the self-check level or one easier [D]**. Anyone with no self-check plays **Gentle** on their first morning.
 
-Anyone with a "not eligible" screening answer does not play. Anyone with a "physio first" answer plays Gentle until the physio or leader has spoken with them, and brings a doctor's note if a doctor advised not to exercise.
+Anyone with a "not eligible" screening answer does not play. Anyone with a "physio first" answer **does not play** until the physiotherapist has seen them, or they bring a written note from their own doctor saying they may take part in light exercise. They are welcome to watch and join Gyan of the day.
 
 **Placement in the trial week:** the leader (or the physio when on site) checks 10 to 15 people each morning in a quiet corner while the assistants run the warm-up. Ideally the physio is there on Tue 29. Tuesday 29th's Gyan of the day is "Meet the physiotherapist".
 

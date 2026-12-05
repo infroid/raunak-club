@@ -30,7 +30,9 @@ Goal: one model, every calculation shown, updated whenever an input changes. It 
 - Members 1 to 10: ₹2,000 a month (founding, launch)
 - Members 11 to 20: ₹2,500 a month (launch)
 
-Monthly revenue at launch prices, R(n) = ₹2,000 × min(n, 10) + ₹2,500 × max(0, n − 10)
+Monthly revenue at launch prices, R(n) = ₹2,000 × min(n, 10) + ₹2,500 × max(0, n − 10) − ₹500 × (number of couples)
+
+The table below assumes no couples. **Each couple adds ₹500 to the monthly gap.** Example with 4 couples (₹2,000 less): hired leader needs R ≥ ₹36,388 → 10 + ⌈₹16,388 ÷ ₹2,500⌉ = 10 + 7 = **17**; founder-led needs R ≥ ₹25,888 → 10 + ⌈₹5,888 ÷ ₹2,500⌉ = **13**. Track couples in the register and recheck break-even monthly.
 
 | Paid members | Revenue | Profit, hired leader (R − ₹34,388) | Profit, founder leads (R − ₹23,888) |
 | --- | --- | --- | --- |
@@ -46,7 +48,7 @@ Monthly revenue at launch prices, R(n) = ₹2,000 × min(n, 10) + ₹2,500 × ma
 
 | Prices | Collection | GST | Hired leader | Founder leads |
 | --- | --- | --- | --- | --- |
-| Launch, founding first (pilot reality) | 100% (prepaid) | None | **16** | **12** |
+| Launch, founding first (pilot reality), no couples | 100% (prepaid) | None | **16** | **12** |
 | Launch, founding first | 100% | 5% inside the price | 17 | 13 |
 | Launch, founding first | 90% | None | 18 | 13 |
 | Standard: average ₹2,750 (10 founding + 10 member) | 90% | None | 14 | 10 |

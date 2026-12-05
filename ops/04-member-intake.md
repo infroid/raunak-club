@@ -36,7 +36,7 @@ flowchart TD
 | Doctor says BP or blood sugar not under control | Physio first |
 | Doctor advised not to exercise | Physio first |
 
-**Physio first** means: the physio speaks to the person before their first session and may ask for a note from their own doctor. **[A]** Recommended rule: anyone with "doctor advised not to exercise" brings a doctor's note before playing.
+**Physio first** means: the person does not play until the physiotherapist has seen them, **or** they bring a written note from their own doctor saying they may take part in light exercise **[D]**. The leader does not clear this group alone.
 
 ## Step 2. Health declaration and consent form
 
