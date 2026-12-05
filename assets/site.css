@@ -543,3 +543,34 @@ html { scroll-padding-top: calc(var(--head-h, 0px) + 0.5rem); }
   .nav-drop-menu { display: block; position: static; border: 0; box-shadow: none; padding: 0 0 0 1rem; min-width: 0; background: none; }
   .site-nav .nav-drop-menu a { padding: 0.8rem 0.25rem; }
 }
+
+/* Partner handbook (handbook.html renders ops/ and playbook/ Markdown) */
+.hb { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: clamp(2rem, 4vw, 4rem); align-items: start; }
+.hb-side { position: sticky; top: 5.5rem; max-height: calc(100vh - 6.5rem); overflow-y: auto; font-size: 0.98rem; }
+.hb-picker summary { font: 700 1.1rem var(--display); cursor: pointer; padding: 0.4rem 0; }
+.hb-side ul { list-style: none; margin: 0 0 1rem; padding: 0; }
+.hb-side li { margin: 0; }
+.hb-side a { display: block; padding: 0.35rem 0.5rem; border-radius: 0.4rem; color: var(--ink); text-decoration: none; }
+.hb-side a:hover { background: var(--leaf); }
+.hb-side a[aria-current="page"] { background: var(--marigold); font-weight: 600; }
+.hb-group { font: 700 0.85rem var(--display); text-transform: uppercase; letter-spacing: 0.06em; color: var(--peacock); margin: 1rem 0 0.3rem; }
+.hb-eyebrow { font: 700 0.9rem var(--display); text-transform: uppercase; letter-spacing: 0.06em; color: var(--peacock); margin: 0 0 0.5rem; }
+.hb-body { max-width: 52rem; }
+.hb-body h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); margin: 0 0 1.25rem; }
+.hb-body h2 { font-size: clamp(1.45rem, 2.6vw, 1.85rem); margin: 2.5rem 0 0.75rem; }
+.hb-body h3 { font-size: 1.25rem; margin: 1.75rem 0 0.5rem; }
+.hb-body h4 { font-size: 1.08rem; margin: 1.25rem 0 0.4rem; }
+.hb-body p, .hb-body li { max-width: 44em; }
+.hb-body .table-scroll { margin: 1.25rem 0 1.75rem; }
+.hb-body table { font-size: 0.98rem; }
+.hb-body code { font-size: 0.9em; background: var(--leaf); padding: 0.05em 0.3em; border-radius: 0.25em; overflow-wrap: anywhere; }
+.hb-pre { background: var(--white); border: 1px solid var(--line); border-radius: 0.6rem; padding: 1rem; overflow-x: auto; font-size: 0.9rem; line-height: 1.45; }
+.hb-quote { border-left: 6px solid var(--marigold); background: var(--white); margin: 1.25rem 0; padding: 0.75rem 1.25rem; }
+.hb-quote > :first-child { margin-top: 0.5rem; }
+.hb-pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1.25rem; border-top: 2px solid var(--ink); font-weight: 600; }
+@media (min-width: 60.01rem) { .hb-picker > summary { display: none; } }
+@media (max-width: 60rem) {
+  .hb { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .hb-side { position: static; max-height: none; border: 2px solid var(--ink); border-radius: 0.9rem; padding: 0.4rem 1rem; background: var(--chalk); }
+  .hb-body .table-scroll table { min-width: 34rem; }
+}

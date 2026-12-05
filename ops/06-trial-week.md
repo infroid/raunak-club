@@ -1,17 +1,17 @@
-# 06. Free trial week: Friday 25 to Thursday 31 December 2026
+# 06. Free trial week
 
-Goal: seven mornings that residents enjoy enough to pay by 31 December and tell their neighbours, with no injuries.
+Goal: seven mornings that residents enjoy enough to join and tell their neighbours, with no injuries. The trial week starts ten days after enrolment day (E + 10). Pilot example: Friday 25 to Thursday 31 December 2026.
 
 ## Terms (must match the site)
 
 | Term | Value | Tag |
 | --- | --- | --- |
-| Dates | 25 to 31 December, every day including Sunday | [D] |
+| Dates | Seven days in a row, including Sunday | [D] |
 | Price | Free for everyone | [D] |
 | Seats | 20 per session, per batch | [D] |
 | Priority | Members who have paid get seats first; then by booking order | [D] |
 | Batches | Early 8:30, Late 10:30 | [A] provisional |
-| Launch price ends | 31 December | [D] (PR #10, pending merge) |
+| Launch price ends | The last day of the trial week | [D] (pilot: 31 December) |
 
 **Capacity:** 2 batches × 20 seats × 7 days = 280 seat-mornings. If more than 40 people want the same days, run a waiting list and offer the other batch first.
 
@@ -28,9 +28,9 @@ Anyone with a "not eligible" screening answer does not play. Anyone with a "phys
 
 ## Booking, step by step
 
-1. People book via the website's join form (it opens WhatsApp) or in person on 15 December.
-2. Aman adds them to the **trial sheet**: name, batch, days, paid (Y/N), form (Y/N), level.
-3. By **Wed 23 Dec**, every booked person gets a WhatsApp confirmation:
+1. People book via the website's join form (it opens WhatsApp) or in person on enrolment day.
+2. The organiser adds them to the **trial sheet**: name, batch, days, paid (Y/N), form (Y/N), level.
+3. Two days before the trial week, every booked person gets a WhatsApp confirmation:
 
 > Namaste [name], your seat is confirmed for Raunak Club's free trial week in the [Early, 8:30 / Late, 10:30] batch at the [hall]. Please arrive 5 minutes early in walking shoes, with your water bottle and a small towel. If you haven't filled in the health form yet, please bring it or fill it in at the door. See you on [day]!
 
@@ -38,7 +38,7 @@ Anyone with a "not eligible" screening answer does not play. Anyone with a "phys
 
 ## The seven mornings
 
-Day-by-day run sheet, entry rules and the leader's sheets: `playbook/04-trial-week-operations.md` and `playbook/day-sheets-trial-week.md` (PR #12). This section covers bookings, conversion and the go / no-go decision.
+Day-by-day run sheet, entry rules and the leader's sheets: `playbook/04-trial-week-operations.md` and `playbook/day-sheets-trial-week.md` This section covers bookings, conversion and the go / no-go decision.
 
 ## Making it worth paying for (the elder who "doesn't need a club")
 
@@ -46,28 +46,28 @@ Many members won't care about the social side. Show them value they can count:
 
 - **Day 1:** everyone writes one personal goal on a card ("climb to the 3rd floor without stopping", "get up from the floor to play with my grandson"). The leader reads a few aloud (with permission).
 - **Daily:** the score board, personal bests, and one "fair-play star".
-- **Tue 29:** the physio (or the leader) explains each person's level and **what the 12-week retest will measure** (chair stand, balance). People pay for a measurable plan.
-- **Thu 31:** each person gets their level card and a "your first 12 weeks" slip: start test 1 to 2 Jan, retest end of March.
+- **Day 5:** the physio (or the leader) explains each person's level and **what the 12-week retest will measure** (chair stand, balance). People pay for a measurable plan.
+- **Day 7:** each person gets their level card and a "your first 12 weeks" slip: starting checks in the first two days of the club, retest at week 12.
 
 ## Converting trial members to paid
 
 | When | Action | Who |
 | --- | --- | --- |
-| Sun 27 (Family Sunday) | 10 minutes for families: the plan, levels, 12-week results, prices, launch offer ends 31 Dec. Q&A. | Aman |
-| Mon 28 | WhatsApp to every unpaid trial member: the launch price, how to pay, refund before 1 Jan | Aman |
-| Wed 30 | Personal word with each regular who hasn't paid ("Shall I keep your seat in the Early batch?") | Leader |
-| Thu 31 | Final reminder at the end of the mela; payment desk open for one hour after the session | Aman |
-| Fri 1 Jan | Thank-you note to those who didn't join; standard prices apply; waiting list if a batch is full | Aman |
+| Day 3, ideally a Sunday (Family Sunday) | 10 minutes for families: the plan, levels, 12-week results, prices, when the launch offer ends. Q&A. | Organiser |
+| Day 4 | WhatsApp to every unpaid trial member: the launch price, how to pay, the refund rule | Organiser |
+| Day 6 | Personal word with each regular who hasn't paid ("Shall I keep your seat in the Early batch?") | Leader |
+| Day 7 | Final reminder at the end of the celebration morning; payment desk open for one hour after the session | Organiser |
+| The club's first day | Thank-you note to those who didn't join; standard prices apply; waiting list if a batch is full | Organiser |
 
 Do not pressure. One reminder per channel. Never contact a resident's family about payment unless the resident asked us to.
 
-## Go / no-go for January (Thu 31 Dec, evening)
+## Go / no-go for the first month (last trial day, evening)
 
-| Paid members by 31 Dec | Decision **[A]** (Aman decides) |
+| Paid members by the last trial day | Decision **[A]** (the organiser decides) |
 | --- | --- |
-| 10 or more in a batch | Run that batch from 1 January |
+| 10 or more in a batch | Run that batch from day one |
 | Fewer than 10 in each batch | Merge into one batch at the more popular time; founder-led ([12](12-finances.md)) |
-| Fewer than 6 in total | Run January founder-led as an extended pilot, keep marketing, review on 31 January |
+| Fewer than 6 in total | Run the first month organiser-led as an extended trial, keep marketing, review at the month end |
 
 ## Daily trial-week report (leader, by 13:00)
 

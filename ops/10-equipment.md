@@ -4,7 +4,7 @@ Goal: one standard kit per club that covers every activity in the programme at a
 
 The list is built from the `kit` field of all 53 activity files in `activities/` (checked 5 Dec). Members bring their own water bottle (it doubles as a weight), a small towel and a scarf or dupatta.
 
-**All prices are [A] market estimates** for Gurugram retail and online (Decathlon, Amazon, local sports shops) in December 2026. Get two quotes for anything over ₹2,000 and record the actual price here after buying.
+**All prices are [A] market estimates** from Gurugram retail and online (Decathlon, Amazon, local sports shops) in December 2026. Prices differ by city. Get two quotes for anything over ₹2,000 and record the actual price here after buying.
 
 ## Starter kit (one batch of 20; a second batch shares it)
 

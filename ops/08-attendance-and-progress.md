@@ -4,7 +4,7 @@ Goal: know who comes, notice who stops coming, and **show every member measurabl
 
 ## The register (one private Google Sheet per club)
 
-Not in this repository. Access: the organiser and one deputy (edit), the leader (attendance tab), the physio (tests tab). Turn on two-step login.
+Never in this handbook. Access: the organiser and one deputy (edit), the leader (attendance tab), the physio (tests tab). Turn on two-step login.
 
 | Tab | Columns |
 | --- | --- |
@@ -28,12 +28,12 @@ Health details stay on the signed paper form and its scan; the sheet holds only 
 | --- | --- | --- |
 | 2 sessions missed in a row, no message | Friendly WhatsApp: "We missed you today. All well?" | Leader |
 | 4 in a row | Phone call | Leader |
-| 6 in a row, or attendance under 50% in a month | Call from Aman: anything we can change (batch time, level, a game they dislike)? Offer a pause. | Aman |
+| 6 in a row, or attendance under 50% in a month | Call from the organiser: anything we can change (batch time, level, a game they dislike)? Offer a pause. | Aman |
 | Member says they are unwell or had a fall | Note it; on return, Gentle or physio first ([04](04-member-intake.md)) | Leader |
 
 ## Progress tests
 
-The checks, the exact words to say, the numbers card and how to read the numbers are in `playbook/03-numbers-protocol.md` (PR #12). Record every result in the Tests tab above, and follow the playbook's schedule.
+The checks, the exact words to say, the numbers card and how to read the numbers are in `playbook/03-numbers-protocol.md`. Record every result in the Tests tab above, and follow the playbook's schedule.
 
 **Rule:** compare a member only with their own earlier numbers. Never compare members with each other.
 
@@ -52,15 +52,15 @@ The checks, the exact words to say, the numbers card and how to read the numbers
 
 Don't add interpretations like "lower fall risk". Report the numbers and the leader's note.
 
-## Pilot scorecard (from the business-model page) [D]
+## First-90-days scorecard [D]
 
-Reviewed monthly by Aman; the full review at day 90 (31 March 2027).
+Reviewed monthly by the organiser; the full review at day 90. The same pass marks the pilot uses (pilot: 1 January to 31 March 2027).
 
 | Question | Pass mark |
 | --- | --- |
-| Will enough residents pay? | 13 paying in one batch by end of January; 20 by end of March |
+| Will enough residents pay? | 13 paying in one batch by the end of month 1; 20 by the end of month 3 |
 | Do they keep coming? | Average attendance 70% or more |
 | Do they stay? | 80% still paying in month 3 |
-| Does it work on the body? | 30-second chair-stand count up 20% by end of March (group average) |
+| Does it work on the body? | 30-second chair-stand count up 20% by the end of month 3 (group average) |
 | Is it safe? | No serious incident |
 | Do members bring others? | At least 3 referrals |

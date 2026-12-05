@@ -1,17 +1,19 @@
 # 05. Enrolment day and payments
 
-Goal: on Tuesday 15 December, every interested resident leaves with a clear next step, and every rupee taken has a receipt and a clear refund rule.
+Goal: on enrolment day, every interested resident leaves with a clear next step, and every rupee taken has a receipt and a clear refund rule.
 
-## Prices (must match the website and both pamphlets)
+## Prices
+
+Each club sets its prices with Raunak Club, between ₹2,500 and ₹3,500 a month **[?]**. They must match your society page, pamphlets and posts. The pilot's prices are the worked example below.
 
 | Monthly fee | Founding member (first 10 per batch) | Member | Tag |
 | --- | --- | --- | --- |
-| Launch offer: enrol by 31 December on a 6-month plan or longer | ₹2,000 | ₹2,500 | [D] (PR #10, pending merge) |
-| Standard, month by month | ₹2,500 | ₹3,000 | [D] |
+| Launch offer: enrol by the last trial day on a 6-month plan or longer | ₹2,000 | ₹2,500 | [D] pilot |
+| Standard, month by month | ₹2,500 | ₹3,000 | [D] pilot |
 
 - Couples save ₹500 a month together **[D]**.
 - Pause for up to a month, once a quarter, for travel or illness; the end date moves out by the pause **[D]**.
-- Trial week 25 to 31 December is free for everyone **[D]**.
+- The trial week is free for everyone **[D]**.
 - Each batch has 20 seats; then a waiting list **[D]**.
 
 ### What people actually pay up front
@@ -29,12 +31,12 @@ Goal: on Tuesday 15 December, every interested resident leaves with a clear next
 
 ## GST
 
-- Gym, health club and fitness services: **5% GST since 22 September 2025 [V]** (checked 5 Dec).
+- Gym, health club and fitness services: **5% GST since 22 September 2025 [V]** (checked 5 December 2026).
 - Registration is compulsory above **₹20 lakh** aggregate turnover a year for services **[V]**. "Aggregate" means everything billed under the same PAN, not only the club.
 - One full batch: 20 × ₹3,000 × 12 = ₹7.2 lakh a year, below the threshold on its own.
-- **[?] Q3:** if fees are collected by Infroid and Infroid is already GST-registered (or its other income pushes it past ₹20 lakh), GST applies to every fee.
+- **[?]** If the business that collects fees is already GST-registered (or its other income pushes it past ₹20 lakh), GST applies to every fee. (Pilot: fees go to Infroid; registration to be confirmed.)
 
-**Recommendation:** treat all published prices as **inclusive of GST** (the site never says "+ GST", and changing prices now would break the pamphlets). If GST applies, the club's revenue falls by 4.76%:
+**Recommendation:** treat all published prices as **inclusive of GST** (the website never says "+ GST"). If GST applies, the club's revenue falls by 4.76%:
 
 | Fee paid | Taxable value (fee ÷ 1.05) | GST 5% |
 | --- | --- | --- |
@@ -62,8 +64,8 @@ Every payment gets a receipt, on paper or a PDF on WhatsApp, the same day.
 
 > **Raunak Club** · [Legal entity name, address] · [GSTIN, if registered]
 > Receipt no. **RC-SA-2612-001** (club code, year-month, running number)
-> Date · Member name · Flat and tower · Batch (Early / Late, to be confirmed 31 Dec)
-> Plan: [Launch 6-month / Monthly] · Rate: ₹___ a month · Period: 1 Jan 2027 to 30 Jun 2027
+> Date · Member name · Flat and tower · Batch (confirmed on the last trial day)
+> Plan: [Launch 6-month / Monthly] · Rate: ₹___ a month · Period: [first day] to [last day]
 > Founding seat: F__ (if any)
 > Amount: ₹___ [Taxable value ₹___ + GST 5% ₹___, if registered] · Paid by: UPI / transfer / cheque / cash · Ref: ___
 > Subject to the fitness assessment confirming a level. Refund terms on the back.
@@ -71,7 +73,7 @@ Every payment gets a receipt, on paper or a PDF on WhatsApp, the same day.
 
 ## Refund rules [D]
 
-Decided 5 December. Print them on the back of the receipt and the consent form.
+Raunak Club standard. Print them on the back of the receipt and the consent form.
 
 | Situation | Rule |
 | --- | --- |
@@ -81,30 +83,26 @@ Decided 5 December. Print them on the back of the receipt and the consent form.
 | Monthly plan | No refund. Stop any time before the next month |
 | The club cancels more than 3 sessions in a month | Extra days added at the end of the plan |
 
-## Enrolment day run sheet: Tuesday 15 December
+## Enrolment day run sheet
 
-**[?]** Venue and hours not yet fixed (launch audit, 5 Dec). Proposed: clubhouse open day, **10:00 to 13:00 and 17:00 to 19:00**, so working sons and daughters can come in the evening **[A]**. No pressure to pay on the day: launch prices stay open until 31 December.
+An open day in the clubhouse, **10:00 to 13:00 and 17:00 to 19:00**, so working sons and daughters can come in the evening **[A]**. No pressure to pay on the day: launch prices stay open until the last trial day.
 
 ### Stations
 
-```mermaid
-flowchart LR
-  W[1. Welcome<br/>what the club is,<br/>pamphlet] --> F[2. Fitness check<br/>help with the form]
-  F --> C[3. Consent form<br/>and emergency contacts]
-  C --> P[4. Placement check<br/>10 min, physio or leader]
-  C --> M[5. Payment<br/>and receipt]
-  P --> M
-  M --> T[6. Trial week seat<br/>and WhatsApp group]
-  W -.just curious.-> T
-```
+1. **Welcome:** what the club is, with the pamphlet. People who are just curious can go straight to station 6.
+2. **Fitness check:** help with the form.
+3. **Consent form** and emergency contacts.
+4. **Level check:** 10 minutes, by the physiotherapist if on site, otherwise the leader.
+5. **Payment** and receipt.
+6. **Trial week seat** and the WhatsApp group.
 
 | Station | Who | Kit |
 | --- | --- | --- |
-| 1. Welcome | Aman | Banner, standee, pamphlets (A4 and A5), the morning dial on a board, sample props on a table (bands, balls, bottle) |
+| 1. Welcome | Organiser | Banner, standee, pamphlets (A4 and A5), the morning dial on a board, sample props on a table (bands, balls, bottle) |
 | 2. Fitness check | Female assistant | Printed checks, clipboards, pens, a phone open at `assessment.html` |
 | 3. Consent form | Female assistant | 60 forms, a box file, stapler |
 | 4. Placement check | Physio if on site, else leader; + male assistant | Two sturdy chairs against a wall, stopwatch, masking tape, level cards |
-| 5. Payment | Aman only | Printed UPI QR, receipt book or phone with PDF receipts, cash box, register |
+| 5. Payment | Organiser only | Printed UPI QR, receipt book or phone with PDF receipts, cash box, register |
 | 6. Trial week | Male assistant | Seat list per batch per day, WhatsApp group QR |
 
 ### Timeline
@@ -121,8 +119,8 @@ flowchart LR
 
 ### What to say (and not say)
 
-- **Say:** "Every game comes in three levels, so you play with everyone at your own pace." "Try the free week from 25 December; the launch price stays open until 31 December." "We confirm your level in person when you join."
-- **Don't say:** anything about medical staff, CPR, first aid, health kits or hospitals. Don't promise results ("you'll be off your knee tablets"). Don't promise a batch time before 31 December.
+- **Say:** "Every game comes in three levels, so you play with everyone at your own pace." "Try the free week from [date]; the launch price stays open until [date]." "We confirm your level in person when you join."
+- **Don't say:** anything about medical staff, CPR, first aid, health kits or hospitals. Don't promise results ("you'll be off your knee tablets"). Don't promise a batch time before the last trial day.
 - **If asked "is it safe for me?":** "Let's do the fitness check together, and we will confirm the right level for you in person."
 - **If someone is not eligible:** "Not yet, and that's fine. Let's check again in a few weeks." No payment.
 
@@ -130,4 +128,4 @@ flowchart LR
 
 1. Receipts issued = payments in the bank + cash in the box. Any gap is found the same night.
 2. Register updated: name, plan, amount, receipt no., founding seat, form received (Y/N), level (and "physio confirmed" Y/N).
-3. Count per batch: founding seats left, total paid. Send Aman's summary to the project.
+3. Count per batch: founding seats left, total paid. The organiser sends a short summary to Raunak Club.

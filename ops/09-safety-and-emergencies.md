@@ -1,18 +1,11 @@
-# 09. Safety, incidents and emergencies (internal only)
+# 09. Safety, incidents and emergencies (staff only)
 
-**Internal. Never quote any part of this in marketing, on the website, on pamphlets or in WhatsApp posts to members.** We prepare for emergencies; we do not advertise medical cover.
+**Staff only. Never quote any part of this in marketing, pamphlets, WhatsApp posts or your society page.** We prepare for emergencies; we do not advertise medical cover.
 
 Goal: prevent falls and strain through levels, checks and supervision; and if something goes wrong, every staff member knows their job in the first five minutes.
 
 ## Prevention: the five layers
 
-```mermaid
-flowchart LR
-  A[1. Intake<br/>screening + physio level] --> B[2. Door check<br/>green / amber / red]
-  B --> C[3. Three levels<br/>chairs within reach]
-  C --> D[4. Talk test<br/>and stop signs]
-  D --> E[5. Log every<br/>near-miss and learn]
-```
 
 1. **Intake:** screening questions, consent form, physio-confirmed level ([04](04-member-intake.md)).
 2. **Door check:** "How are you today?" (`playbook/02-session-runbook.md`).
@@ -22,14 +15,14 @@ flowchart LR
 
 ## The emergency card (laminate, put on the wall by the door)
 
-Fill in the blanks in the club's private copy only. **Do not commit the filled-in card to this repository.**
+Fill in the blanks in the club's private copy only. **Never publish the filled-in card.**
 
 > **IF SOMEONE IS SERIOUSLY UNWELL**
 > 1. **Leader:** stay with them. Check: awake? breathing normally?
-> 2. **Assistant (man):** call **112** (national emergency) or **108** (ambulance) **[A] confirm both work from the hall's phones.** Say: "Raunak Club, [hall], [Society], [full address and landmark], Palam Vihar, Gurugram. A [age]-year-old [man/woman] with [chest pain / fall / not responding]." Then call **society security** [number] to open the gate and guide the ambulance.
+> 2. **Assistant (man):** call **112** (national emergency) or **108** (ambulance) **[A] confirm both work from the hall's phones.** Say: "Raunak Club, [hall], [Society], [full address, landmark, area and city]. A [age]-year-old [man/woman] with [chest pain / fall / not responding]." Then call **society security** [number] to open the gate and guide the ambulance.
 > 3. **Assistant (woman):** take the other members out of the room or to the far side; start a calm seated activity; call the member's **emergency contact** from the register.
 > 4. Nearest emergency department: [name, distance, phone]. Private ambulance: [number].
-> 5. Organiser (Aman): [number]. Physio: [number].
+> 5. Organiser: [number]. Physio: [number].
 
 ## What to do, by situation
 
@@ -49,11 +42,11 @@ Staff give first aid **only within their training**. Staff **never give medicine
 
 ## After any incident
 
-1. **Same day:** leader writes the incident log entry (template below). Aman is told within an hour for anything that needed a call or a hospital visit.
-2. **Within 24 hours:** Aman calls the member or family to ask after them.
+1. **Same day:** leader writes the incident log entry (template below). The organiser is told within an hour for anything that needed a call or a hospital visit.
+2. **Within 24 hours:** the organiser calls the member or family to ask after them.
 3. **Insurer:** tell the insurer within the policy's notice period (often 24 to 48 hours **[A]**, check the policy) for anything that could lead to a claim.
 4. **Before they return:** member restarts at Gentle or "physio first".
-5. **Weekly review:** leader and Aman read the log, including near-misses, and change something if a pattern shows (a game, a chair, the floor, staffing).
+5. **Weekly review:** leader and organiser read the log, including near-misses, and change something if a pattern shows (a game, a chair, the floor, staffing).
 
 ## Incident log (one entry per event; private sheet, not this repo)
 

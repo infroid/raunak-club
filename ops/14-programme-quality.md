@@ -1,6 +1,6 @@
 # 14. Activity programme quality: approval, variety, progress
 
-The programme is designed and checked in the **playbook** (PR #12), so there is one source:
+The programme is designed and checked in the **playbook**, so there is one source:
 
 | Need | Where |
 | --- | --- |

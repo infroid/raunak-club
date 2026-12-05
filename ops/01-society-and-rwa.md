@@ -35,16 +35,13 @@ Fill this in before the first meeting. A society needs **14 points or more** out
 
 ## Step 3. RWA approval, step by step
 
-```mermaid
-flowchart TD
-  A[Informal chat with RWA president<br/>or secretary] --> B[Send one-page proposal<br/>on WhatsApp + printed]
-  B --> C[Present at RWA meeting,<br/>10 minutes]
-  C --> D{Agreed?}
-  D -- Yes --> E[Permission letter signed<br/>hall, hours, fee, term]
-  D -- Conditions --> F[Agree changes in writing] --> E
-  D -- No --> G[Ask why. Offer free seats or a<br/>trial month. Try again in 4 weeks]
-  E --> H[Notice-board copy + RWA WhatsApp post]
-```
+1. Informal chat with the RWA president or secretary.
+2. Send the one-page proposal on WhatsApp, and on paper.
+3. Present at the RWA meeting (10 minutes).
+4. **Agreed?**
+   - **Yes:** get the permission letter signed (hall, hours, fee, term), then pin a copy on the notice board and post in the RWA WhatsApp group.
+   - **Yes, with conditions:** agree the changes in writing, then sign.
+   - **No:** ask why. Offer free seats or a trial month, and try again in four weeks.
 
 1. **Informal chat.** Meet the president or secretary. Say what it is in one line: "a daily morning activity club for residents aged 50 and above, run in our clubhouse, built on proven exercises for older adults."
 2. **Send the one-page proposal** (template below).
@@ -77,7 +74,7 @@ flowchart TD
 > The [Society] Residents' Welfare Association permits Raunak Club to use the [hall name] for its morning sessions on the following terms:
 >
 > - Days and hours: Monday to Saturday, [08:00] to [12:00], plus [date] for enrolment day.
-> - Period: [15 December 2026] to [31 March 2027], renewable by mutual agreement.
+> - Period: [enrolment day] to [three months after the club starts], renewable by mutual agreement.
 > - Fee: [nil / ₹___ a month], payable by [date].
 > - Storage: one equipment trunk in [location].
 > - The club will keep the hall clean, return furniture to its place, and follow society rules.
@@ -86,4 +83,3 @@ flowchart TD
 > Signed for the RWA: ________ (name, post, date)
 > Signed for Raunak Club: ________ (name, date)
 
-**[?] Q2:** the pilot's letter is not yet confirmed as signed (launch audit, 5 Dec).

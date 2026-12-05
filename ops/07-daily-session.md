@@ -1,6 +1,6 @@
 # 07. Daily session run sheet
 
-The session-level detail lives in the **playbook** (PR #12), so there is one source:
+The session-level detail lives in the **playbook**, so there is one source:
 
 | Need | Where |
 | --- | --- |

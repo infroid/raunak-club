@@ -19,22 +19,11 @@ Partner clubs open only after the 90-day pilot passes its scorecard ([08](08-att
 
 - **Joining fee vs kit.** The itemised kit is about ₹30,000 ([10](10-equipment.md)), not ₹18,000. At ₹30,000 the fee covers only the kit, and training is free. **Recommendation [A]:** ₹40,000 joining fee (kit ₹30,000 + training ₹10,000), or keep ₹30,000 and have partners buy chairs and the trunk themselves.
 - **Royalty.** 10% is the top of the usual 5% to 10% range for Indian fitness franchises **[V]** (FranchiseBazar, cited on the site). A partner leading their own batch at ₹3,000 needs about 10 members to break even; with a hired leader, about 15 (site calculator, 5 Dec).
-- **GST on royalty and joining fee [A]:** franchise fees are business services, usually 18% GST if Infroid is registered. Confirm with the accountant.
+- **GST on royalty and joining fee [A]:** franchise fees are business services, usually 18% GST if Raunak Club's business is registered. Confirm with the accountant.
 
 ## Partner journey: about six weeks
 
-```mermaid
-flowchart LR
-  A[Enquiry] --> B[Call + hall visit]
-  B --> C[Society score<br/>14+ of 20]
-  C --> D[RWA letter signed]
-  D --> E[Partner agreement<br/>+ joining fee]
-  E --> F[3-day training<br/>+ observed session]
-  F --> G[Marketing: 10 days]
-  G --> H[Enrolment day]
-  H --> I[Trial week]
-  I --> J[Club starts]
-```
+Enquiry → call and hall visit → society score (14 or more out of 20) → RWA letter signed → partner agreement and joining fee → three days of training and an observed session → 10 days of marketing → enrolment day → trial week → the club starts.
 
 | Week | Step | Section |
 | --- | --- | --- |

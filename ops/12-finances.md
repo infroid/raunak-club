@@ -1,6 +1,6 @@
 # 12. Finances and break-even
 
-Goal: one model, every calculation shown, updated whenever an input changes. It extends the model on the website (`assets/site.js`, `business-model.html`) with corrections found while writing this manual.
+Goal: one model, every calculation shown, updated whenever an input changes. **The figures are the pilot's, at Gurugram prices, as a worked example.** Redo each line with your local costs, and use the calculator on the [franchise page](franchise.html#earn) and the [business model](business-model.html) (both use the same model).
 
 ## Monthly running cost, one batch (26 mornings)
 
@@ -11,7 +11,7 @@ Goal: one model, every calculation shown, updated whenever an input changes. It 
 | Physiotherapist visits | ₹3,000 | ₹3,000 | 2 to 4 visits at ₹600 to ₹1,500 | [A] |
 | Props and consumables | ₹1,300 | ₹1,300 | ₹50 a session × 26 | [A] |
 | Drinking water and cups | ₹800 | ₹800 | Water only, no chai | [A] |
-| Clubhouse charge | ₹2,500 | ₹2,500 | ₹0 if the RWA agrees free use | [?] Q2 |
+| Clubhouse charge | ₹2,500 | ₹2,500 | ₹0 if the RWA agrees free use | [?] |
 | Public liability insurance | ₹1,000 | ₹1,000 | ₹6k to ₹12k a year ÷ 12 | [A] |
 | Printing and marketing | ₹1,500 | ₹1,500 | | [A] |
 | Phone, accountant, payment fees | ₹1,500 | ₹1,500 | | [A] |
@@ -56,7 +56,7 @@ The table below assumes no couples. **Each couple adds ₹500 to the monthly gap
 
 How the first row is worked out (hired leader): 10 founding seats bring ₹20,000. The gap to ₹34,388 is ₹14,388. Each further member brings ₹2,500, so ₹14,388 ÷ ₹2,500 = 5.76, round up to 6. 10 + 6 = **16**. Founder leads: gap ₹23,888 − ₹20,000 = ₹3,888 ÷ ₹2,500 = 1.6 → 2, so **12**.
 
-**What this means [A]:** in the first six months a hired leader needs 16 of 20 seats. **Recommendation (unchanged from the launch audit):** Aman, or another founder, leads the pilot batch unpaid from 1 January if 10 or more have paid by 31 December; hire a leader once a batch passes 16 paid, or when a second batch opens. **[?] Q5.**
+**What this means [A]:** in the first six months a hired leader needs 16 of 20 seats. **Recommendation:** the organiser (or another founder) leads the first batch unpaid if 10 or more have paid by the last trial day; hire a leader once a batch passes 16 paid, or when a second batch opens **[?]**. The pilot follows this.
 
 ## One-time costs before the first paid morning
 

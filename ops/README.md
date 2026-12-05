@@ -1,96 +1,75 @@
-# Raunak Club operations manual (internal)
+# Raunak Club partner handbook
 
-**Internal. Not linked from the website.** This folder is how a Raunak Club is set up and run, step by step, so that the pilot team and later a franchise partner can run it the same way every day.
+How to open and run a Raunak Club in any housing society, in any city, step by step. Every club runs the same way, so members get the same safe, cheerful mornings wherever they live.
 
-> **Note:** this repository is public, so anyone who knows the path can read these files. Do not put member names, phone numbers, health details or staff salaries for named people in this folder. Keep those in the club's private records (see [08](08-attendance-and-progress.md)).
+The first club, the pilot at Santur Aspira, Palam Vihar, Gurugram (enrolment from 15 December 2026, club from 1 January 2027), is used as the worked example throughout. Replace its dates, prices and local costs with your own.
 
-Version 0.1, 5 December 2026. Owner: Aman (Infroid). Review after the 90-day pilot (end of March 2027).
+**For partners and staff only.** This handbook is not marketing. Never copy its safety or emergency sections into posters, pamphlets or WhatsApp posts ([11](11-marketing-playbook.md)). Never put member names, phone numbers or health details in it; those stay in your club's private register ([08](08-attendance-and-progress.md)).
 
-## How to read the status tags
+Version 0.2, December 2026. Reviewed after the pilot's first 90 days (end of March 2027).
 
-Every figure and rule carries a tag, so you know how far to trust it.
+## How to read the tags
 
 | Tag | Meaning |
 | --- | --- |
-| **[V]** | Verified: checked against a source, a law or the live site. The source is named. |
-| **[D]** | Decided by Aman. Change only with his approval. |
-| **[A]** | Assumed or estimated. Check before relying on it. |
-| **[?]** | Open: a decision is still needed. Listed in [Open questions](#open-questions). |
+| **[V]** | Verified: checked against a named source, a law or the website. Re-check local laws in your state. |
+| **[D]** | Raunak Club standard. Every club follows it; change only with Raunak Club's agreement. |
+| **[A]** | Assumed or estimated, usually from Gurugram prices. Check it for your city before relying on it. |
+| **[?]** | Decide for your club. The pilot's choice is shown where it has been made. |
 
-## The whole journey of one club
+## The journey of one club
 
-```mermaid
-flowchart LR
-  A[1. Pick the society<br/>and win RWA approval] --> B[2. Set up the hall]
-  B --> C[3. Hire and train staff]
-  C --> D[4. Market to residents]
-  D --> E[5. Enrolment day]
-  E --> F[6. Member intake<br/>form, physio, consent]
-  F --> G[7. Free trial week]
-  G --> H[8. Daily sessions]
-  H --> I[9. Attendance and<br/>12-week retests]
-  I --> H
-  H -.-> J[10. Incidents and<br/>emergencies]
-  H --> K[11. Monthly finances]
-```
+1. **Pick the society** and win RWA approval ([01](01-society-and-rwa.md))
+2. **Set up the hall** ([02](02-venue-setup.md))
+3. **Hire and train staff** ([03](03-staff.md))
+4. **Market to residents** ([11](11-marketing-playbook.md))
+5. **Enrolment day** ([05](05-enrolment-and-payments.md))
+6. **Member intake:** form, level check, consent ([04](04-member-intake.md))
+7. **Free trial week** ([06](06-trial-week.md))
+8. **Daily sessions** ([07](07-daily-session.md)), every morning
+9. **Attendance and progress checks** ([08](08-attendance-and-progress.md)), feeding the next month's plan
+10. **Incidents and emergencies**, if they happen ([09](09-safety-and-emergencies.md))
+11. **Monthly finances** ([12](12-finances.md))
 
-## Contents
+## Chapters
 
-**Business operations live here; session-level content lives in `playbook/`** (programme design, the session runbook, the numbers checks, trial-week day sheets, the safety review; PR #12). Where they overlap, this manual links to the playbook. Emergencies, incidents and insurance: [09](09-safety-and-emergencies.md) is the master.
-
-Pilot-critical sections come first. Ranked by whether they help 15 December enrolment and the trial week.
-
-| # | Section | Needed by | Priority |
-| --- | --- | --- | --- |
-| 00 | [Pilot countdown: 5 to 31 December](00-pilot-countdown.md) | Now | P0 |
-| 04 | [Member intake: fitness check, physio, consent form](04-member-intake.md) | 15 Dec | P0 |
-| 05 | [Enrolment day and payments](05-enrolment-and-payments.md) | 15 Dec | P0 |
-| 06 | [Free trial week, 25 to 31 December](06-trial-week.md) | 25 Dec | P0 |
-| 07 | [Daily session run sheet](07-daily-session.md) | 25 Dec | P0 |
-| 09 | [Safety, incidents and emergencies](09-safety-and-emergencies.md) | 25 Dec | P0 |
-| 02 | [Venue setup](02-venue-setup.md) | 15 Dec | P0 |
-| 03 | [Staff: roles, hiring, training](03-staff.md) | 20 Dec | P0 |
-| 10 | [Equipment list and costs](10-equipment.md) | 20 Dec | P0 |
-| 08 | [Attendance and progress tracking](08-attendance-and-progress.md) | 1 Jan | P1 |
-| 11 | [Marketing playbook](11-marketing-playbook.md) | Now | P1 |
-| 12 | [Finances and break-even](12-finances.md) | 1 Jan | P1 |
-| 14 | [Activity programme quality: approval, variety, progress](14-programme-quality.md) | 1 Jan | P1 |
-| 01 | [Society selection and RWA approval](01-society-and-rwa.md) | Pilot: done in part; partners: later | P1 |
-| 13 | [Franchise terms and partner launch](13-franchise.md) | After the pilot (April 2027) | Can wait |
-
-## Facts every section relies on
-
-| Fact | Value | Tag |
+| # | Chapter | When you need it |
 | --- | --- | --- |
-| Who | Residents aged 50 and above | [D] |
-| Pilot | Santur Aspira, Palam Vihar, Gurugram | [D] |
-| Enrolment opens | Tuesday 15 December 2026 | [D] |
-| Launch prices open until | 31 December 2026 | [D] (PR #10, pending merge) |
-| Free trial week | Friday 25 to Thursday 31 December 2026, free for all, paid members get priority | [D] |
-| Club starts | Friday 1 January 2027, Monday to Saturday, 26 mornings a month | [D] |
-| Session | 90 minutes, six parts (see [07](07-daily-session.md)) | [D] |
-| Batches | Early 8:30, Late 10:30, 20 seats each | [A] provisional until 31 Dec |
-| Levels | Active, Steady, Gentle; the fitness check suggests a level; we confirm it in person with two simple tests (chair stand, balance); a physiotherapist reviews when on site | [D] |
-| Staff per session | A leader and two assistants, one man and one woman | [D] |
-| Price | ₹3,000 a month; founding (first 10 per batch) ₹2,500; launch offer on 6-month plans ₹2,500 / ₹2,000 | [D] |
-| Refreshments | Drinking water only. No chai, tea or coffee | [D] |
+| 00 | [Launch countdown](00-launch-countdown.md) | From 30 days before enrolment day |
+| 01 | [Society selection and RWA approval](01-society-and-rwa.md) | First |
+| 02 | [Venue setup](02-venue-setup.md) | Before enrolment day |
+| 03 | [Staff: roles, hiring, training](03-staff.md) | Before the trial week |
+| 04 | [Member intake: fitness check, level check, consent](04-member-intake.md) | Enrolment day onwards |
+| 05 | [Enrolment day and payments](05-enrolment-and-payments.md) | Enrolment day |
+| 06 | [Free trial week](06-trial-week.md) | Trial week |
+| 07 | [Daily session](07-daily-session.md) | Every morning |
+| 08 | [Attendance and progress tracking](08-attendance-and-progress.md) | Every week |
+| 09 | [Safety, incidents and emergencies (staff only)](09-safety-and-emergencies.md) | Learn before the first morning |
+| 10 | [Equipment list and costs](10-equipment.md) | Before the trial week |
+| 11 | [Marketing playbook](11-marketing-playbook.md) | From 10 days before enrolment day |
+| 12 | [Finances and break-even](12-finances.md) | Before you commit, then monthly |
+| 13 | [Franchise terms and partner launch](13-franchise.md) | Before you sign |
+| 14 | [Activity programme quality](14-programme-quality.md) | Every month |
 
-## Rules that apply to everything here
+The **session playbook** (programme design, the session runbook, the progress checks, trial-week operations, the safety review and the printable day sheets) sits in the same menu. Where the two overlap, this handbook links to the playbook. For emergencies, incidents and insurance, [09](09-safety-and-emergencies.md) is the master.
 
-1. **Safety first.** No member plays before a signed consent form and a level. Anyone can drop a level on any day without asking.
-2. **Never market medical cover.** Do not mention medical staff, CPR or first-aid training, health kits or nearby hospitals on the website, pamphlets, WhatsApp posts or in sales talk. The emergency plan in [09](09-safety-and-emergencies.md) is internal only.
-3. **Don't overpromise.** No claims of results members have not had. No "guaranteed" anything.
-4. **Simple, correct, professional English** in everything a member reads. Warm, never patronising.
-5. **One source of truth.** Prices, dates and trial terms must match the website and both pamphlets. If you change one, change all three.
+## The Raunak Club standard
 
-## Open questions
+| Item | Standard | Pilot example |
+| --- | --- | --- |
+| Who | Residents aged 50 and above **[D]** | |
+| Session | 90 minutes, Monday to Saturday (26 mornings a month), six fixed parts ([07](07-daily-session.md)) **[D]** | |
+| Batches | Up to 20 members each **[D]**; times set per society **[?]** | Early 8:30, Late 10:30 |
+| Levels | Active, Steady and Gentle in every game. The fitness check suggests a level; the club confirms it in person with simple tests; a physiotherapist reviews when available **[D]** | |
+| Staff per session | A leader and two assistants, one man and one woman **[D]** | |
+| Launch | Enrolment day, a free trial week ten days later, the club a week after that **[D]** | 15 Dec, 25 to 31 Dec, 1 Jan |
+| Price | ₹2,500 to ₹3,500 a month, set with Raunak Club for each society **[?]** | ₹3,000; founding members (first 10 per batch) ₹2,500; six-month plans taken by 31 Dec ₹2,500 / ₹2,000 |
+| Refreshments | Drinking water only. No chai, tea or coffee **[D]** | |
 
-These need Aman. Each is repeated in the section it affects.
+## Rules for everything
 
-| # | Question | Why it matters | Section |
-| --- | --- | --- | --- |
-| Q1 | Will a physiotherapist be on site on 15 Dec and in the trial week? | Not needed to start: the leader runs the two tests. PR #10 removes "designed by a physiotherapist" and "a physiotherapist confirms your level" from the site and pamphlets; restore them only once a physio is engaged. | 04 |
-| Q2 | Is the RWA's permission for the clubhouse in writing, with hours and any fee? | Without it, the venue can be withdrawn. | 01, 02 |
-| Q3 | Who receives the money, and is that entity GST-registered? | If Infroid is registered, 5% GST applies to fees and must be on receipts. | 05, 12 |
-| Q5 | Who leads sessions from 1 January: Aman, or a hired leader? | Moves break-even from 12 to 17 members at launch prices. | 03, 12 |
-| Q6 | Insurance: has anyone asked for a public liability quote? | Required before the first session. | 09 |
+1. **Safety first.** No one plays without a signed form and a level. Anyone can move to an easier level on any day without asking.
+2. **Never market medical cover.** Do not mention medical staff, CPR or first-aid training, health kits or nearby hospitals in marketing or sales talk. The emergency plan in [09](09-safety-and-emergencies.md) is for staff only.
+3. **Don't overpromise.** No claims of results members have not had. Nothing "guaranteed".
+4. **Simple, correct, professional English** (or the local language) in everything a member reads. Warm, never patronising.
+5. **One source of truth.** Your prices, dates and trial terms must match on your society's web page, pamphlets and WhatsApp posts. Change one, change all.

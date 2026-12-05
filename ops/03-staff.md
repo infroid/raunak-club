@@ -40,17 +40,17 @@ Pay by bank transfer on the 1st, with a simple pay slip. Keep a signed engagemen
 
 ## Training
 
-### Pilot: one training day (Tue 22 Dec), 9:00 to 15:00
+### One training day (E + 7, a week before the trial week), 9:00 to 15:00
 
 | Time | Topic | Led by |
 | --- | --- | --- |
-| 9:00 | Who our members are; how to speak to them (respect, names, no "aunty-ji, you can't") | Aman |
+| 9:00 | Who our members are; how to speak to them (respect, names, no "aunty-ji, you can't") | Organiser |
 | 9:30 | The three levels; how to spot when someone should step down | Physio |
 | 10:30 | Full 90-minute session, played by staff as members | Leader |
 | 12:00 | Break | |
 | 12:30 | The trial week's seven games and their three versions, practised | Physio + leader |
 | 13:30 | Emergency drill: dizzy member, a fall, chest pain. Roles, the card, the call ([09](09-safety-and-emergencies.md)) | Physio |
-| 14:15 | Attendance, consent flags (photo, family results), the incident log | Aman |
+| 14:15 | Attendance, consent flags (photo, family results), the incident log | Organiser |
 | 14:45 | Questions; sign the conduct rules | All |
 
 **Recommended, internal only:** the leader and at least one assistant complete a basic first-aid and CPR course (offered by St John Ambulance and the Indian Red Cross Society in the NCR; a one-day course is commonly ₹1,000 to ₹2,500 **[A]**). This is for our own preparedness. **Never mention it in marketing.**

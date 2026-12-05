@@ -8,7 +8,7 @@ Goal: enough residents and families hear about the club, trust it, and come on e
 2. Never mention medical professionals on site, CPR or first-aid staff, health kits, or nearby hospitals. Until a physiotherapist is engaged, say "proven exercises for older adults" and "we confirm your level with two simple tests". Don't say "designed by a physiotherapist" or "a physiotherapist confirms your level".
 3. Never mention chai, tea or coffee. The 0:45 slot is "Gupshup and rest".
 4. Age wording: "aged 50 and above". Brand: "Raunak Club" (Hindi: रौनक़).
-5. Simple, correct, professional English for an educated Gurugram audience. No slang or broken phrasing.
+5. Simple, correct, professional English for an educated city audience (or the local language, written just as carefully). No slang or broken phrasing.
 6. Don't claim results members haven't had.
 7. Prices, dates and trial terms must match the site and both pamphlets.
 8. Agenda names everywhere: Namaste and team draw · Warm-up game · Team contest · Gupshup and rest · Breathe and stretch · Gyan of the day.
@@ -32,21 +32,21 @@ Goal: enough residents and families hear about the club, trust it, and come on e
 | Morning walkers and temple / park groups | Hand an A5 and invite to the trial week | T−7 onwards | Free |
 | Resident champions | 3 to 5 respected residents aged 60+ who try it first and invite friends | From T−14 | Free (a founding seat, if they wish to pay) |
 | Family Sunday (27 Dec) | Sons, daughters, grandchildren watch and play | Trial week | Small |
-| Referrals | "Bring a friend": the friend's first month is ... **[?]** not decided; don't announce until Aman decides | From January | — |
+| Referrals | "Bring a friend": the friend's first month is ... **[?]** not decided; don't announce until Raunak Club agrees an offer | From January | — |
 | Website | `raunaq-club.infroid.in`: fitness check, calendar, join form | Always | — |
 
-## Countdown to enrolment day (Tue 15 Dec)
+## Countdown to enrolment day (E)
 
 | Day | Action |
 | --- | --- |
-| Sat 5 to Mon 7 | Recruit resident champions; confirm hall and enrolment-day hours |
-| Tue 8 | Posters on notice boards and in lifts |
-| Wed 9 | Launch post in the RWA group (template A) |
-| Thu 10 to Sun 13 | A5 pamphlets to every flat; champions invite friends personally |
-| Sat 12 | Post: "What a morning looks like" with the morning dial image |
-| Mon 14 | Reminder post (template B) |
-| Tue 15 | Enrolment day. Photos (consenting people only). Evening thank-you post. |
-| Wed 16 to Wed 23 | Trial bookings; one reminder on Sun 20 |
+| E − 10 to E − 8 | Recruit resident champions; confirm hall and enrolment-day hours |
+| E − 7 | Posters on notice boards and in lifts |
+| E − 6 | Launch post in the RWA group (template A) |
+| E − 5 to E − 2 | A5 pamphlets to every flat; champions invite friends personally |
+| E − 3 | Post: "What a morning looks like" with the morning dial image |
+| E − 1 | Reminder post (template B) |
+| E | Enrolment day. Photos (consenting people only). Evening thank-you post. |
+| E + 1 to E + 8 | Trial bookings; one reminder around E + 5 |
 
 ## Templates
 
@@ -54,17 +54,17 @@ Goal: enough residents and families hear about the club, trust it, and come on e
 
 > Namaste neighbours! Raunak Club is starting in our clubhouse: a daily 90-minute morning club for residents aged 50 and above.
 > Each morning brings a warm-up game, a friendly team contest, breathing and stretching, and a short talk on health or phone skills. Every game is built on proven exercises for older adults and comes in three levels, so everyone plays at their own pace.
-> Enrolment day: Tuesday 15 December, [hall], [hours].
-> Free trial week: 25 to 31 December, open to all.
-> Launch prices are open until 31 December. Details and the fitness check: raunaq-club.infroid.in
+> Enrolment day: [day and date], [hall], [hours].
+> Free trial week: [dates], open to all.
+> Launch prices are open until [last trial day]. Details and the fitness check: raunaq-club.infroid.in
 
 **B. Day-before reminder**
 
-> Tomorrow is Raunak Club's enrolment day: [hall], [hours]. Come and meet the team, take the fitness check with us, and book your free trial week (25 to 31 December). Sons and daughters are very welcome in the evening.
+> Tomorrow is Raunak Club's enrolment day: [hall], [hours]. Come and meet the team, take the fitness check with us, and book your free trial week ([dates]). Sons and daughters are very welcome in the evening.
 
 **C. Trial-week reminder**
 
-> Raunak Club's free trial week starts this Friday, 25 December. Two batches: 8:30 and 10:30. Seats are limited to 20 per batch. Reply here or use the website to book.
+> Raunak Club's free trial week starts this [day, date]. Two batches: [times]. Seats are limited to 20 per batch. Reply here or use the website to book.
 
 ## Photos and testimonials
 
@@ -74,4 +74,4 @@ Goal: enough residents and families hear about the club, trust it, and come on e
 
 ## What to measure
 
-Enquiries per channel (ask "How did you hear about us?" on the form) · enrolment-day visitors · fitness checks done · paid members by 31 Dec · trial attendance · trial-to-paid conversion · referrals.
+Enquiries per channel (ask "How did you hear about us?" on the form) · enrolment-day visitors · fitness checks done · paid members by the last trial day · trial attendance · trial-to-paid conversion · referrals.
