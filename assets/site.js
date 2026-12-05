@@ -10,7 +10,7 @@ const SITE = {
   collectionRate: 0.90,   // share of list fees actually collected (pauses, travel, late payers)
   contingency: 0.05,
   centralTeamCost: 140000,
-  listFee: 3000,          // founding members pay 2,500; launch-day six-month plans pay 500 less
+  listFee: 3000,          // founding members pay 2,500; six-month plans taken by 31 Dec pay 500 less
   capacity: 20,
 };
 
@@ -312,7 +312,7 @@ function fillFigures() {
     likelyTotal: inr(total("likely")),
     highTotal: inr(total("high")),
     likelySelf: inr(total("likely", "self")),
-    // break-even members: list price, the founding blend, the launch-day blend
+    // break-even members: list price, the founding blend, the launch-price blend
     beHireList: breakEven({ fee }),
     beSelfList: breakEven({ fee, leader: "self" }),
     beHireBlend: breakEven({ fee: 2750 }),
