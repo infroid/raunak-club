@@ -74,7 +74,7 @@ Break a rule and `node scripts/build.js` stops and names the date.
 2. Give each day its weekday theme. Put festivals on their dates.
 3. Pick contests that match the theme, starting with ones not used last month. February should open with the four unused contests: Clock reach, Hips and shoulders, Lift and push, Station championship. Old favourites come back as rematches with the harder option.
 4. Write the everyday win for each day in plain words.
-5. Add new gyan topics to `activities/gyan.json` first; health topics need a physiotherapist's tick.
+5. Add new gyan topics to `activities/gyan.json` first; health topics need a safety check (a physiotherapist's tick once one is engaged).
 6. Run `node scripts/build.js` and fix whatever it names.
 7. Print the day sheets.
 

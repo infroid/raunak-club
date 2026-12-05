@@ -50,6 +50,7 @@
 
 ## Still needs a person, not a document
 
-- **Level confirmation in person.** The website says the physiotherapist confirms each member's level. Book a physiotherapist for **Mon 28 December** (the check day) and **Sat 2 January**, about 3 hours each, to keep that promise. Until then, the leader uses the fitness check result and errs one level lower when unsure.
-- **"Physio first" members** (recent surgery, uncontrolled BP or sugar, told not to exercise) wait for that visit, or bring a note from their own doctor.
+- **Level confirmation.** The team confirms each member's level from the fitness check plus the four checks (28 Dec or 2 Jan). When unsure, start one level lower. Public copy does not promise a physiotherapist until one is engaged.
+- **"Physio first" members** (recent surgery, uncontrolled BP or sugar, told not to exercise) bring a note from their own doctor before their first morning, or wait for a physiotherapist's visit.
+- **When a physiotherapist visits** (possibly from 15 December), their first jobs are: countersign [physio-review.md](physio-review.md), and see the "physio first" members.
 - **First-aid training** for the leader and both assistants before 25 December.

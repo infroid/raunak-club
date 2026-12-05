@@ -814,7 +814,7 @@ Only topics marked for physio review are listed. Check every point is accurate, 
 - Compare each number with your starting card. A gain of even one or two chair stands is real progress.
 - Some numbers stay the same at four weeks. Strength builds first in the nerves, then in the muscle; most of the change shows by twelve weeks.
 - A number that went down is usually a bad day, a cold or poor sleep. We look at the trend, not one check.
-- The physiotherapist uses these numbers to suggest moving up a level in some games.
+- The leader uses these numbers to suggest moving up a level in some games.
 - Action: Show your card to your family this weekend.
 
 ☐ OK  ☐ Change  ☐ Remove  Notes:

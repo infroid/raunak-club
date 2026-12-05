@@ -313,7 +313,7 @@ A target-ball game played the world over by seated and standing players alike: a
 ### Gyan: For families: what the club does and how it is run
 
 - Ninety minutes, six days a week, downstairs: games with three levels so every member plays safely at their own pace.
-- Every member does a fitness check, and the physiotherapist confirms their level.
+- Every member does a fitness check, and we confirm their level with simple tests when they join.
 - Four numbers (leg strength, balance, walking and grip) are measured at the start, at 4 weeks and at 12 weeks, and shared with the member.
 - Families are welcome at the monthly Fun Olympics.
 
@@ -735,7 +735,7 @@ A relaxed round of stalls, a group photograph, and your level card for January. 
 ### Gyan: January: your batch, your level card and the month ahead
 
 - Batch timings are announced today.
-- Each member gets a level card for January, confirmed by the physiotherapist.
+- Each member gets a level card for January.
 - Starting numbers for every member on Saturday 2 January, checks again on 28 January and in late March.
 - Launch prices close tonight.
 
