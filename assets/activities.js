@@ -293,6 +293,18 @@ const LIBRARY = {
   "juggling": {
    "label": "Boyke J et al. Training-induced brain structure changes in the elderly (learning to juggle at age 60 and over). J Neurosci, 2008",
    "url": "https://pubmed.ncbi.nlm.nih.gov/18614670/"
+  },
+  "seniorfit": {
+   "label": "Rikli RE, Jones CJ. Senior Fitness Test Manual (2nd ed.), 2013, and Jones CJ et al. A 30-s chair-stand test as a measure of lower body strength in community-residing older adults. Res Q Exerc Sport, 1999",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10380242/"
+  },
+  "tug": {
+   "label": "CDC STEADI: Timed Up and Go (TUG) assessment",
+   "url": "https://www.cdc.gov/steadi/pdf/steadi-assessment-tug-508.pdf"
+  },
+  "grip": {
+   "label": "Bohannon RW. Grip strength: an indispensable biomarker for older adults. Clin Interv Aging, 2019",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31631989/"
   }
  },
  "activities": {
@@ -359,8 +371,7 @@ const LIBRARY = {
    ],
    "safety": "Don’t lunge or step backwards for the balloon. Let it go. Back-row players never reach over a seated player.",
    "dates": [
-    "2026-12-25",
-    "2027-01-09"
+    "2026-12-25"
    ]
   },
   "bottle-beat": {
@@ -429,7 +440,6 @@ const LIBRARY = {
    ],
    "safety": "Shoulder pain means stay below shoulder height. Never hold your breath while lifting; people with high BP should breathe out on every lift.",
    "dates": [
-    "2026-12-28",
     "2027-01-06"
    ]
   },
@@ -437,7 +447,7 @@ const LIBRARY = {
    "id": "chair-rise",
    "type": "contests",
    "name": "Chair-rise count",
-   "summary": "Thigh strength for stairs, low sofas and getting out of a car. This is also your first starting number.",
+   "summary": "Thigh strength for stairs, low sofas and getting out of a car.",
    "focus": [
     "strength"
    ],
@@ -502,7 +512,7 @@ const LIBRARY = {
    ],
    "safety": "Stop if you feel dizzy on standing. Sit, breathe and tell an assistant. People on BP tablets should stand up slowly and wait a moment at the top.",
    "dates": [
-    "2027-01-01"
+    "2027-01-04"
    ]
   },
   "clock-reach": {
@@ -568,9 +578,7 @@ const LIBRARY = {
     "Stand tall on the standing leg."
    ],
    "safety": "No weight goes onto the reaching foot.",
-   "dates": [
-    "2027-01-19"
-   ]
+   "dates": []
   },
   "colour-call": {
    "id": "colour-call",
@@ -640,7 +648,10 @@ const LIBRARY = {
     "Listen first, then step."
    ],
    "safety": "Plates are taped flat at every edge. Call slowly at first, with three seconds between calls.",
-   "dates": []
+   "dates": [
+    "2026-12-29",
+    "2027-01-21"
+   ]
   },
   "crab-walk": {
    "id": "crab-walk",
@@ -670,7 +681,7 @@ const LIBRARY = {
      "steps": [
       "Stand facing the row of chairs, knees soft, a ball in one hand.",
       "Take ten side steps to the right without crossing your feet, then ten to the left.",
-      "Then walk backwards ten small steps with an assistant behind you.",
+      "Then walk backwards ten small steps beside the chair row, fingertips trailing on the chair backs.",
       "Keep your toes pointing forward throughout."
      ],
      "dose": "Three rounds.",
@@ -707,9 +718,9 @@ const LIBRARY = {
     "Small steps, toes forward.",
     "Step, then bring the feet together. Never cross them."
    ],
-   "safety": "Never walk backwards without someone behind you.",
+   "safety": "Backward steps only beside the chair row, with a hand able to reach the chairs, and an assistant at the end of the row. Never walk backwards in open space.",
    "dates": [
-    "2027-01-07"
+    "2027-01-19"
    ]
   },
   "cup-stack-relay": {
@@ -777,7 +788,9 @@ const LIBRARY = {
     "Eyes on the cups, feet still."
    ],
    "safety": "Cups that fall to the floor stay there until an assistant picks them up.",
-   "dates": []
+   "dates": [
+    "2027-01-16"
+   ]
   },
   "dance-off": {
    "id": "dance-off",
@@ -910,7 +923,9 @@ const LIBRARY = {
     "Slow song, small steps."
    ],
    "safety": "Foam or paper sticks only, never wooden ones. Songs stay at a slow tempo, and nobody turns on the spot.",
-   "dates": []
+   "dates": [
+    "2027-01-08"
+   ]
   },
   "four-station-final": {
    "id": "four-station-final",
@@ -976,7 +991,7 @@ const LIBRARY = {
    ],
    "safety": "You should be able to talk throughout. Drop a level at any station if you need to.",
    "dates": [
-    "2027-01-22"
+    "2027-01-23"
    ]
   },
   "fun-olympics": {
@@ -1104,9 +1119,7 @@ const LIBRARY = {
     "Side lifts: toes point forward, body stays upright."
    ],
    "safety": "Nothing should hurt. Hip or knee replacement? Keep leg lifts small and follow your own doctor’s or physiotherapist’s advice on which moves suit you.",
-   "dates": [
-    "2027-01-15"
-   ]
+   "dates": []
   },
   "housie-moves": {
    "id": "housie-moves",
@@ -1174,7 +1187,83 @@ const LIBRARY = {
     "Use the old housie rhymes: ‘two little ducks, twenty-two’."
    ],
    "safety": "The leader calls slowly, about one number every 30 seconds, so nobody rushes.",
-   "dates": []
+   "dates": [
+    "2027-01-22"
+   ]
+  },
+  "know-your-numbers": {
+   "id": "know-your-numbers",
+   "type": "contests",
+   "name": "Know your numbers",
+   "summary": "Four quick checks of leg strength, balance, walking and grip, the same way every time, so you can see your own progress at 4 and 12 weeks.",
+   "focus": [
+    "strength",
+    "balance"
+   ],
+   "sources": [
+    "steadi",
+    "seniorfit",
+    "tug",
+    "grip"
+   ],
+   "kit": [
+    "Station 1: a sturdy chair without arms, seat about 43 cm high, back against a wall, and a stopwatch",
+    "Station 2: a chair to hold beside the tester, and a stopwatch",
+    "Station 3: a chair with arms, a cone or bottle taped 3 metres away, and a stopwatch",
+    "Station 4: a digital hand-grip meter",
+    "A numbers card for every member, and pens"
+   ],
+   "contest": {
+    "teams": 4,
+    "play": "Teams move round the four stations together, about five minutes at each. Every member who completes all four checks with good form scores a point for the team. On retest days, every member who matches or beats a starting number scores one more point per number. Nobody is compared with a neighbour.",
+    "fair": "The same trained assistant runs the same station on every test day and reads the same words from the card. A rival team writes the numbers on the card."
+   },
+   "levels": {
+    "active": {
+     "title": "All four checks, unaided",
+     "art": "sitToStand",
+     "steps": [
+      "Chair stand: arms crossed, count full stands in 30 seconds. One practice of two stands first.",
+      "Balance: hold each position for up to 10 seconds: feet together, half-step, heel-to-toe, then one leg (up to 30 seconds on one leg).",
+      "Get up and go: from sitting, stand, walk at your normal safe pace round the cone 3 metres away, and sit back down. Best of two.",
+      "Grip: stand, arm by your side, squeeze the meter as hard as you can for three seconds. Twice with each hand; your best counts."
+     ],
+     "dose": "One timed attempt at each check, after a practice. Rest as long as you like between stations."
+    },
+    "steady": {
+     "title": "All four checks, a hand on the chair between tries",
+     "art": "sitToStandHands",
+     "steps": [
+      "Chair stand: arms crossed if you can, otherwise hands on thighs. The card notes which you used, so next time is a fair comparison.",
+      "Balance: the assistant stands beside you and helps you into each position, then lets go. Stop at the first one you can’t hold for 10 seconds.",
+      "Get up and go: as for Active, with your stick if you normally use one. The card notes it.",
+      "Grip: seated or standing, whichever you prefer. The card notes it."
+     ],
+     "dose": "One timed attempt at each check, after a practice."
+    },
+    "gentle": {
+     "title": "Seated grip, supported checks",
+     "art": "sitToStandHands",
+     "steps": [
+      "Chair stand: using the armrests, count stands or half-rises in 30 seconds, an assistant beside you.",
+      "Balance: feet together, holding the chair, then let go if you feel ready. The assistant keeps a hand close.",
+      "Get up and go: only if you normally walk indoors on your own, with your stick or walker and an assistant walking beside you. Otherwise skip it.",
+      "Grip: seated, elbow bent at a right angle, squeeze the meter for three seconds."
+     ],
+     "dose": "One attempt at each check you are comfortable with. Skipping a check is always fine."
+    }
+   },
+   "cues": [
+    "Same chair, same words, same order as last time, so the numbers can be compared.",
+    "Your only rival today is your own last number.",
+    "Breathe out as you squeeze. Never hold your breath."
+   ],
+   "safety": "An assistant stands within arm’s reach at the balance and walking stations. Skip the grip check for anyone with a hand or wrist injury, and ask anyone with uncontrolled blood pressure to skip it (a hard squeeze raises blood pressure for a moment). Stop any check at the first sign of dizziness, pain or breathlessness.",
+   "dates": [
+    "2026-12-28",
+    "2027-01-02",
+    "2027-01-28"
+   ]
   },
   "leg-day-ladder": {
    "id": "leg-day-ladder",
@@ -1298,9 +1387,7 @@ const LIBRARY = {
     "Breathe out on every lift and push."
    ],
    "safety": "Shoulder pain: stay below shoulder height.",
-   "dates": [
-    "2027-01-29"
-   ]
+   "dates": []
   },
   "pass-it-on": {
    "id": "pass-it-on",
@@ -1362,8 +1449,7 @@ const LIBRARY = {
    ],
    "safety": "No bending down and no fast twisting. Back pain or a recent spinal operation: side passes only, small turns.",
    "dates": [
-    "2026-12-27",
-    "2027-01-23"
+    "2027-01-01"
    ]
   },
   "patang-pull": {
@@ -1494,7 +1580,9 @@ const LIBRARY = {
     "Bottom row wide and steady."
    ],
    "safety": "Cups stay on the table. Any that fall to the floor are picked up by assistants only.",
-   "dates": []
+   "dates": [
+    "2027-01-09"
+   ]
   },
   "republic-day-parade": {
    "id": "republic-day-parade",
@@ -1559,71 +1647,6 @@ const LIBRARY = {
    "safety": "Never pivot on one foot.",
    "dates": [
     "2027-01-26"
-   ]
-  },
-  "results-day": {
-   "id": "results-day",
-   "type": "contests",
-   "name": "Results day",
-   "summary": "The starting tests again. See what four weeks have done.",
-   "focus": [
-    "strength",
-    "balance"
-   ],
-   "sources": [
-    "steadi"
-   ],
-   "kit": [
-    "Your starting card",
-    "Stopwatch",
-    "A sturdy chair, seat about 43 cm high"
-   ],
-   "contest": {
-    "teams": 4,
-    "play": "Today you compete with yourself. Every member who matches or beats their starting number earns a point for the team, at any level.",
-    "fair": "Partners from rival teams count and time each other, exactly as on the first day."
-   },
-   "levels": {
-    "active": {
-     "title": "Chair-rise count and one-leg stand",
-     "art": "sitToStand",
-     "steps": [
-      "Warm up with five easy stands.",
-      "Chair-rise count: as many full stands as you can in 30 seconds, arms crossed.",
-      "One-leg stand: your best time on each leg, up to 30 seconds.",
-      "Write both numbers next to your starting numbers."
-     ],
-     "dose": "One timed attempt at each, after a practice."
-    },
-    "steady": {
-     "title": "Hands-on chair rise and heel-to-toe stand",
-     "art": "sitToStandHands",
-     "steps": [
-      "Warm up with five easy stands.",
-      "Chair-rise count with hands on thighs: full stands in 30 seconds.",
-      "Heel-to-toe stand: your best time, up to 20 seconds, fingertips on the chair.",
-      "Write both numbers next to your starting numbers."
-     ],
-     "dose": "One timed attempt at each, after a practice."
-    },
-    "gentle": {
-     "title": "Assisted rises and feet-together stand",
-     "art": "sitToStandHands",
-     "steps": [
-      "Warm up with seated marching.",
-      "Count your assisted stands, or half-rises, in 30 seconds.",
-      "Feet-together stand: how long before you need to grip the chair? Up to 10 seconds, then try half a step.",
-      "Write both numbers next to your starting numbers."
-     ],
-     "dose": "One attempt at each, with an assistant beside you."
-    }
-   },
-   "cues": [
-    "Same chair, same instructions as day one, so the numbers can be compared."
-   ],
-   "safety": "This is not a competition with your neighbour. Beat your own number only.",
-   "dates": [
-    "2027-01-28"
    ]
   },
   "shopping-bag-relay": {
@@ -1828,7 +1851,9 @@ const LIBRARY = {
     "Soft and low beats hard and high."
    ],
    "safety": "Assistants fetch every ball. Nobody walks onto the court until the umpires call the end.",
-   "dates": []
+   "dates": [
+    "2026-12-27"
+   ]
   },
   "stair-master": {
    "id": "stair-master",
@@ -1970,7 +1995,9 @@ const LIBRARY = {
     "Small, sure steps. Speed earns no points."
    ],
    "safety": "Use flat masking tape only, never mats or rope. Each player starts when the player ahead has left the grid.",
-   "dates": []
+   "dates": [
+    "2027-01-07"
+   ]
   },
   "station-championship": {
    "id": "station-championship",
@@ -2035,15 +2062,13 @@ const LIBRARY = {
     "Use the rest minute. It is part of the exercise."
    ],
    "safety": "You should be able to talk the whole time. If you can’t, slow down or drop a level.",
-   "dates": [
-    "2027-01-08"
-   ]
+   "dates": []
   },
   "statue": {
    "id": "statue",
    "type": "contests",
    "name": "Statue",
-   "summary": "Standing balance, the skill that stops a stumble becoming a fall. This is your second starting number.",
+   "summary": "Standing balance, the skill that stops a stumble becoming a fall.",
    "focus": [
     "balance"
    ],
@@ -2108,8 +2133,7 @@ const LIBRARY = {
    ],
    "safety": "Always have the chair within reach. Never practise this alone at home without a kitchen counter or rail in front of you.",
    "dates": [
-    "2026-12-29",
-    "2027-01-02"
+    "2027-01-05"
    ]
   },
   "tai-chi-mirror": {
@@ -2177,7 +2201,7 @@ const LIBRARY = {
    ],
    "safety": "Keep the knees soft, never locked, and move only as far as feels steady.",
    "dates": [
-    "2027-01-12"
+    "2027-01-29"
    ]
   },
   "target-toss": {
@@ -2240,8 +2264,7 @@ const LIBRARY = {
    ],
    "safety": "Assistants collect the bean bags. Nobody bends to the floor.",
    "dates": [
-    "2026-12-26",
-    "2027-01-16"
+    "2026-12-26"
    ]
   },
   "tightrope-walk": {
@@ -2312,7 +2335,7 @@ const LIBRARY = {
    ],
    "safety": "An assistant walks beside anyone who wobbles. Never practise heel-to-toe walking at home without a kitchen counter to hold.",
    "dates": [
-    "2027-01-05"
+    "2027-01-12"
    ]
   },
   "tip-toe-wave": {
@@ -2378,9 +2401,7 @@ const LIBRARY = {
     "Two counts up, two counts down. No bouncing."
    ],
    "safety": "Cramp in the calf: stop, sit and pull the foot towards you.",
-   "dates": [
-    "2027-01-04"
-   ]
+   "dates": []
   },
   "waiters-walk": {
    "id": "waiters-walk",
@@ -2448,7 +2469,7 @@ const LIBRARY = {
    ],
    "safety": "If the ball rolls off, leave it. An assistant picks it up.",
    "dates": [
-    "2027-01-21"
+    "2027-01-15"
    ]
   },
   "wall-push-relay": {
@@ -2636,7 +2657,10 @@ const LIBRARY = {
     "No words, but you may hum the song."
    ],
    "safety": "No crouching or kneeling in an act. Mime it from standing or seated.",
-   "dates": []
+   "dates": [
+    "2027-01-12",
+    "2027-01-21"
+   ]
   },
   "antakshari-march": {
    "id": "antakshari-march",
@@ -2690,7 +2714,9 @@ const LIBRARY = {
     "Help each other with the words."
    ],
    "safety": "Breathing should stay easy enough to sing.",
-   "dates": []
+   "dates": [
+    "2027-01-08"
+   ]
   },
   "bucket-band": {
    "id": "bucket-band",
@@ -2744,7 +2770,10 @@ const LIBRARY = {
     "Listen, then play."
    ],
    "safety": "Keep the sound moderate. The bucket stays at waist height, so nobody bends down to play.",
-   "dates": []
+   "dates": [
+    "2027-01-13",
+    "2027-01-22"
+   ]
   },
   "clap-on-threes": {
    "id": "clap-on-threes",
@@ -2796,9 +2825,8 @@ const LIBRARY = {
    "dates": [
     "2026-12-31",
     "2027-01-07",
-    "2027-01-14",
-    "2027-01-21",
-    "2027-01-29"
+    "2027-01-15",
+    "2027-01-30"
    ]
   },
   "dupatta-waves": {
@@ -2852,8 +2880,8 @@ const LIBRARY = {
    "safety": "Overhead only if your shoulders are comfortable.",
    "dates": [
     "2026-12-30",
-    "2027-01-13",
-    "2027-01-20",
+    "2027-01-06",
+    "2027-01-14",
     "2027-01-27"
    ]
   },
@@ -2903,11 +2931,9 @@ const LIBRARY = {
    ],
    "safety": "No fast neck circles. Anyone with neck problems keeps to small turns.",
    "dates": [
-    "2027-01-06",
+    "2026-12-28",
     "2027-01-11",
-    "2027-01-22",
-    "2027-01-26",
-    "2027-01-28"
+    "2027-01-25"
    ]
   },
   "keep-it-up": {
@@ -2959,11 +2985,9 @@ const LIBRARY = {
    ],
    "safety": "Don’t chase a balloon that drifts away.",
    "dates": [
-    "2026-12-26",
     "2027-01-02",
     "2027-01-09",
-    "2027-01-16",
-    "2027-01-30"
+    "2027-01-23"
    ]
   },
   "mirror-me": {
@@ -3016,7 +3040,6 @@ const LIBRARY = {
    "dates": [
     "2026-12-29",
     "2027-01-05",
-    "2027-01-12",
     "2027-01-19"
    ]
   },
@@ -3073,11 +3096,10 @@ const LIBRARY = {
    ],
    "safety": "Breathing should be a little faster, never gasping.",
    "dates": [
-    "2026-12-28",
+    "2026-12-26",
     "2027-01-04",
-    "2027-01-15",
     "2027-01-18",
-    "2027-01-25"
+    "2027-01-26"
    ]
   },
   "name-and-move": {
@@ -3131,7 +3153,8 @@ const LIBRARY = {
    "safety": "Pick moves the whole circle can copy at their own level.",
    "dates": [
     "2026-12-25",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-28"
    ]
   },
   "pass-the-parcel": {
@@ -3183,8 +3206,7 @@ const LIBRARY = {
    "safety": "Pass at chest height; no reaching far to the side.",
    "dates": [
     "2026-12-27",
-    "2027-01-08",
-    "2027-01-23"
+    "2027-01-20"
    ]
   },
   "scarf-juggling": {
@@ -3241,7 +3263,10 @@ const LIBRARY = {
     "Claw down on the scarf, like picking a mango."
    ],
    "safety": "Nobody bends to the floor for a scarf. Assistants collect them.",
-   "dates": []
+   "dates": [
+    "2027-01-16",
+    "2027-01-29"
+   ]
   },
   "anulom-vilom": {
    "id": "anulom-vilom",
@@ -3290,10 +3315,10 @@ const LIBRARY = {
    "safety": "No breath holds. Stop if you feel light-headed and breathe normally.",
    "dates": [
     "2026-12-28",
-    "2027-01-04",
-    "2027-01-11",
-    "2027-01-18",
-    "2027-01-25"
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-28"
    ]
   },
   "guided-relaxation": {
@@ -3345,8 +3370,7 @@ const LIBRARY = {
    "dates": [
     "2026-12-30",
     "2027-01-08",
-    "2027-01-12",
-    "2027-01-21",
+    "2027-01-18",
     "2027-01-29"
    ]
   },
@@ -3397,9 +3421,9 @@ const LIBRARY = {
    "safety": "Fingers may rest lightly on the ears, never pressing. Skip it with an ear infection.",
    "dates": [
     "2026-12-29",
-    "2027-01-05",
+    "2027-01-07",
     "2027-01-14",
-    "2027-01-19",
+    "2027-01-21",
     "2027-01-26"
    ]
   },
@@ -3450,11 +3474,9 @@ const LIBRARY = {
    "safety": "Keep it gentle if you have a hernia, recent abdominal surgery, a leaky bladder or uncontrolled BP.",
    "dates": [
     "2026-12-25",
-    "2026-12-27",
     "2027-01-02",
     "2027-01-09",
     "2027-01-13",
-    "2027-01-16",
     "2027-01-23",
     "2027-01-30"
    ]
@@ -3511,10 +3533,9 @@ const LIBRARY = {
    "safety": "Hip replacement: avoid crossing your legs or bending far forward from the hip.",
    "dates": [
     "2026-12-31",
-    "2027-01-07",
-    "2027-01-15",
-    "2027-01-22",
-    "2027-01-28"
+    "2027-01-04",
+    "2027-01-16",
+    "2027-01-25"
    ]
   },
   "rose-and-candle": {
@@ -3566,6 +3587,7 @@ const LIBRARY = {
     "2026-12-26",
     "2027-01-01",
     "2027-01-06",
+    "2027-01-15",
     "2027-01-20",
     "2027-01-27"
    ]
@@ -3616,7 +3638,294 @@ const LIBRARY = {
     "Everyone may pass on a prompt."
    ],
    "safety": "Stretch to mild tension, never pain.",
-   "dates": []
+   "dates": [
+    "2026-12-27",
+    "2027-01-11",
+    "2027-01-22"
+   ]
+  }
+ },
+ "dailyFive": {
+  "name": "Daily Five",
+  "summary": "Five moves, five minutes, every morning: legs, calves, balance, arms and side-steps. The games change daily; these stay, and get a little harder each week, because steady practice is what builds strength and balance.",
+  "minutes": 5,
+  "sources": [
+   "otago",
+   "who",
+   "cochrane"
+  ],
+  "moves": [
+   {
+    "id": "stand",
+    "name": "Sit to stand",
+    "why": "Getting up from a sofa, a low chair, a car seat or the toilet.",
+    "art": "sitToStand",
+    "levels": {
+     "active": "Arms crossed on your chest. Stand up fully, sit down slowly.",
+     "steady": "Hands on your thighs. Stand up fully, sit down slowly.",
+     "gentle": "Hands on the armrests. Stand, or lift your bottom two inches and hold for two counts."
+    }
+   },
+   {
+    "id": "heels",
+    "name": "Heel raises",
+    "why": "Strong calves for stairs, kerbs and a steadier walk.",
+    "art": "heelRaise",
+    "levels": {
+     "active": "Fingertips on the chair back. Rise onto your toes, hold for one count, lower slowly.",
+     "steady": "Both hands on the chair back. Rise onto your toes, lower slowly.",
+     "gentle": "Seated. Lift your heels, then your toes, both feet together."
+    }
+   },
+   {
+    "id": "hold",
+    "name": "Balance hold",
+    "why": "Standing steady on a moving bus, in a queue or while dressing.",
+    "art": "tandemHold",
+    "levels": {
+     "active": "Heel-to-toe stand, then try one leg. Hand hovering over the chair.",
+     "steady": "Half-step stand (heel beside the other big toe), fingertips on the chair.",
+     "gentle": "Feet together, both hands on the chair, an assistant beside you."
+    }
+   },
+   {
+    "id": "push",
+    "name": "Wall press",
+    "why": "Arm and chest strength for pushing up from bed and opening heavy doors.",
+    "art": "wallPush",
+    "levels": {
+     "active": "Feet a long step from the wall. Lower your chest towards the wall, push back.",
+     "steady": "Feet a short step from the wall. Lower, push back.",
+     "gentle": "Seated. Press your palms together hard in front of your chest for five counts, then relax."
+    }
+   },
+   {
+    "id": "side",
+    "name": "Side steps",
+    "why": "Stepping sideways round people and obstacles, where many stumbles happen.",
+    "art": "sideStepChair",
+    "levels": {
+     "active": "Ten side steps along the row of chairs and back, hands free, toes pointing forward.",
+     "steady": "Side steps along the row of chairs, one hand trailing on the chair backs.",
+     "gentle": "Seated: slide one foot out to the side and back, then the other."
+    }
+   }
+  ],
+  "stages": {
+   "taste": {
+    "name": "First taste",
+    "plain": "Learn the five moves. No counting.",
+    "dose": {
+     "active": "One round: 5 stands, 5 heel raises, 10-second hold, 5 presses, 5 steps each way.",
+     "steady": "One round: 5 of each, 10-second hold.",
+     "gentle": "One round: 3 to 5 of each, 5-second hold."
+    }
+   },
+   "learn": {
+    "name": "Learn the form",
+    "plain": "Slow, correct movements. Effort about 3 or 4 out of 10.",
+    "dose": {
+     "active": "One round: 8 stands, 10 heel raises, 2 holds of 10 seconds, 8 presses, 10 steps each way.",
+     "steady": "One round: 6 of each, 2 holds of 10 seconds.",
+     "gentle": "One round: 5 of each, 2 holds of 5 seconds."
+    }
+   },
+   "build": {
+    "name": "Build",
+    "plain": "Two rounds. Effort about 4 or 5 out of 10.",
+    "dose": {
+     "active": "Two rounds: 10 stands, 12 heel raises, 2 holds of 15 seconds, 10 presses, 10 steps each way.",
+     "steady": "Two rounds: 8 of each, 2 holds of 15 seconds.",
+     "gentle": "Two rounds: 6 of each, 2 holds of 10 seconds."
+    }
+   },
+   "push": {
+    "name": "A little harder",
+    "plain": "Two rounds with a harder version. Effort about 5 or 6 out of 10, still able to talk.",
+    "dose": {
+     "active": "Two rounds: 12 stands taking three counts to sit, 15 heel raises, one-leg holds up to 20 seconds, 12 presses, 12 steps each way.",
+     "steady": "Two rounds: 10 of each, try the last three stands with arms crossed, holds of 20 seconds.",
+     "gentle": "Two rounds: 8 of each, try one hand off the chair in the hold."
+    }
+   },
+   "light": {
+    "name": "Light week",
+    "plain": "One easy round. Test days are this week, so legs stay fresh.",
+    "dose": {
+     "active": "One round: 8 of each, 10-second holds.",
+     "steady": "One round: 6 of each, 10-second holds.",
+     "gentle": "One round: 5 of each, 5-second holds."
+    }
+   }
+  },
+  "log": "Every Monday the assistant writes each member's sit-to-stand count from the first round on their numbers card. Members see the number rise week by week, long before the 4-week and 12-week checks.",
+  "safety": "Stop any move that causes pain (mild muscle effort is fine; joint pain is not). Breathe out on the effort and never hold your breath. Anyone dizzy on standing sits and tells an assistant. Gentle members always have a chair in front and behind."
+ },
+ "gyan": {
+  "how-it-works": {
+   "title": "How a Raunak morning works",
+   "kind": "club",
+   "action": "Take the fitness check at home tonight, if you haven’t already."
+  },
+  "scam-calls": {
+   "title": "Phone: spotting a scam call (OTP, KYC, ‘digital arrest’)",
+   "kind": "phone",
+   "action": "Save 1930 in your phone as ‘Cyber fraud helpline’ before you leave today."
+  },
+  "for-families": {
+   "title": "For families: what the club does and how it is run",
+   "kind": "family",
+   "action": "Ask your parent to show you their numbers card each month."
+  },
+  "four-numbers": {
+   "title": "Your four numbers, and what twelve weeks can change",
+   "kind": "club",
+   "action": "Keep your numbers card safe and bring it on check days."
+  },
+  "bathroom-safety": {
+   "title": "Home: making your bathroom safer",
+   "kind": "health",
+   "action": "Tonight, look at your bathroom and name one thing to change this week."
+  },
+  "winter-air": {
+   "title": "Winter: bad-air days and keeping active indoors",
+   "kind": "health",
+   "action": "Find the AQI on your phone before you leave, with a neighbour’s help if needed."
+  },
+  "january-plan": {
+   "title": "January: your batch, your level card and the month ahead",
+   "kind": "club",
+   "action": "Tell the team which batch you want before you leave."
+  },
+  "morning-rules": {
+   "title": "How teams, umpires and stars work",
+   "kind": "club",
+   "action": "Learn the names of today’s team-mates."
+  },
+  "starting-card": {
+   "title": "Your starting card: what each number means",
+   "kind": "club",
+   "action": "Write your Daily Five sit-to-stand count on the card every Monday."
+  },
+  "leg-strength": {
+   "title": "Health: why leg strength matters more after fifty",
+   "kind": "health",
+   "action": "Do ten sit-to-stands from your sofa tonight, slowly."
+  },
+  "upi-safely": {
+   "title": "Phone: paying by UPI safely",
+   "kind": "phone",
+   "action": "Pair up and check each other’s daily UPI limit in the bank app."
+  },
+  "knees-winter": {
+   "title": "Health: knees in the cold, and what helps",
+   "kind": "health",
+   "action": "Do ten seated knee straightenings each side before getting out of bed tomorrow."
+  },
+  "whatsapp-video": {
+   "title": "Phone: a WhatsApp video call, practised in pairs",
+   "kind": "phone",
+   "action": "Video-call a grandchild or a friend today."
+  },
+  "protein": {
+   "title": "Food: protein after fifty (dal, paneer, curd, eggs)",
+   "kind": "food",
+   "action": "Add one protein food to tomorrow’s breakfast."
+  },
+  "old-photo": {
+   "title": "Show and tell: one old photograph",
+   "kind": "memories",
+   "action": "Bring a photograph next Saturday if you didn’t today."
+  },
+  "bones-sun": {
+   "title": "Health: bones, calcium, vitamin D and winter sun",
+   "kind": "health",
+   "action": "Sit in the winter sun for a while today, arms and face uncovered."
+  },
+  "cab-share": {
+   "title": "Phone: booking a cab and sharing your trip",
+   "kind": "phone",
+   "action": "Book a practice ride to the society gate with a partner (and cancel it before it arrives)."
+  },
+  "lohri": {
+   "title": "Lohri: the bonfire, rewri, gajak and the harvest",
+   "kind": "festival",
+   "action": "Wish a neighbour you haven’t met yet a happy Lohri."
+  },
+  "sankranti": {
+   "title": "Sankranti across India: Lohri, Pongal, Bihu, Uttarayan",
+   "kind": "festival",
+   "action": "Teach someone one word from your mother tongue today."
+  },
+  "medicine-list": {
+   "title": "Health: a medicine list for your wallet",
+   "kind": "health",
+   "action": "Fill in the blank medicine card we hand out today, with family help if needed."
+  },
+  "scam-forwards": {
+   "title": "Phone: checking a WhatsApp forward before you share it",
+   "kind": "phone",
+   "action": "Next time a forward surprises you, ask your team-mates about it before sharing."
+  },
+  "diabetes-feet": {
+   "title": "Health: diabetes and looking after your feet",
+   "kind": "health",
+   "action": "Check your feet tonight before bed."
+  },
+  "phone-big-text": {
+   "title": "Phone: bigger text, a louder ring and the emergency SOS button",
+   "kind": "phone",
+   "action": "Pair up and set up each other’s emergency contact."
+  },
+  "sleep-winter": {
+   "title": "Health: sleeping well in winter",
+   "kind": "health",
+   "action": "Put the phone away 30 minutes before bed tonight."
+  },
+  "digilocker": {
+   "title": "Phone: DigiLocker for Aadhaar, PAN and records",
+   "kind": "phone",
+   "action": "Install DigiLocker with a family member’s help this week."
+  },
+  "water-winter": {
+   "title": "Health: drinking enough water in winter",
+   "kind": "health",
+   "action": "Finish your water bottle before lunch today."
+  },
+  "eyes-ears": {
+   "title": "Health: looking after your eyes and ears",
+   "kind": "health",
+   "action": "Check that the stair light in your block works, and report it if it doesn’t."
+  },
+  "emergency-card": {
+   "title": "Your emergency card: who to call and what to say",
+   "kind": "health",
+   "action": "Add your society address to your emergency card today."
+  },
+  "republic-memories": {
+   "title": "Republic Day: a memory from an early Republic Day",
+   "kind": "memories",
+   "action": "Tell a grandchild your Republic Day memory this week."
+  },
+  "photos-phone": {
+   "title": "Phone: taking, finding and sending photographs",
+   "kind": "phone",
+   "action": "Send today’s team photograph to your family."
+  },
+  "four-week-numbers": {
+   "title": "Reading your four-week numbers",
+   "kind": "club",
+   "action": "Show your card to your family this weekend."
+  },
+  "memory-habits": {
+   "title": "Mind: habits that help memory (names, lists, routines)",
+   "kind": "mind",
+   "action": "Pick one fixed place for your keys tonight."
+  },
+  "february-plan": {
+   "title": "February: new games, and the twelve-week goal",
+   "kind": "club",
+   "action": "Write your twelve-week goal on your card."
   }
  }
 };

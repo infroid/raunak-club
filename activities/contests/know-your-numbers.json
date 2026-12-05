@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema.json",
+  "name": "Know your numbers",
+  "summary": "Four quick checks of leg strength, balance, walking and grip, the same way every time, so you can see your own progress at 4 and 12 weeks.",
+  "focus": [
+    "strength",
+    "balance"
+  ],
+  "sources": [
+    "steadi",
+    "seniorfit",
+    "tug",
+    "grip"
+  ],
+  "kit": [
+    "Station 1: a sturdy chair without arms, seat about 43 cm high, back against a wall, and a stopwatch",
+    "Station 2: a chair to hold beside the tester, and a stopwatch",
+    "Station 3: a chair with arms, a cone or bottle taped 3 metres away, and a stopwatch",
+    "Station 4: a digital hand-grip meter",
+    "A numbers card for every member, and pens"
+  ],
+  "contest": {
+    "teams": 4,
+    "play": "Teams move round the four stations together, about five minutes at each. Every member who completes all four checks with good form scores a point for the team. On retest days, every member who matches or beats a starting number scores one more point per number. Nobody is compared with a neighbour.",
+    "fair": "The same trained assistant runs the same station on every test day and reads the same words from the card. A rival team writes the numbers on the card."
+  },
+  "levels": {
+    "active": {
+      "title": "All four checks, unaided",
+      "art": "sitToStand",
+      "steps": [
+        "Chair stand: arms crossed, count full stands in 30 seconds. One practice of two stands first.",
+        "Balance: hold each position for up to 10 seconds: feet together, half-step, heel-to-toe, then one leg (up to 30 seconds on one leg).",
+        "Get up and go: from sitting, stand, walk at your normal safe pace round the cone 3 metres away, and sit back down. Best of two.",
+        "Grip: stand, arm by your side, squeeze the meter as hard as you can for three seconds. Twice with each hand; your best counts."
+      ],
+      "dose": "One timed attempt at each check, after a practice. Rest as long as you like between stations."
+    },
+    "steady": {
+      "title": "All four checks, a hand on the chair between tries",
+      "art": "sitToStandHands",
+      "steps": [
+        "Chair stand: arms crossed if you can, otherwise hands on thighs. The card notes which you used, so next time is a fair comparison.",
+        "Balance: the assistant stands beside you and helps you into each position, then lets go. Stop at the first one you can’t hold for 10 seconds.",
+        "Get up and go: as for Active, with your stick if you normally use one. The card notes it.",
+        "Grip: seated or standing, whichever you prefer. The card notes it."
+      ],
+      "dose": "One timed attempt at each check, after a practice."
+    },
+    "gentle": {
+      "title": "Seated grip, supported checks",
+      "art": "sitToStandHands",
+      "steps": [
+        "Chair stand: using the armrests, count stands or half-rises in 30 seconds, an assistant beside you.",
+        "Balance: feet together, holding the chair, then let go if you feel ready. The assistant keeps a hand close.",
+        "Get up and go: only if you normally walk indoors on your own, with your stick or walker and an assistant walking beside you. Otherwise skip it.",
+        "Grip: seated, elbow bent at a right angle, squeeze the meter for three seconds."
+      ],
+      "dose": "One attempt at each check you are comfortable with. Skipping a check is always fine."
+    }
+  },
+  "cues": [
+    "Same chair, same words, same order as last time, so the numbers can be compared.",
+    "Your only rival today is your own last number.",
+    "Breathe out as you squeeze. Never hold your breath."
+  ],
+  "safety": "An assistant stands within arm’s reach at the balance and walking stations. Skip the grip check for anyone with a hand or wrist injury, and ask anyone with uncontrolled blood pressure to skip it (a hard squeeze raises blood pressure for a moment). Stop any check at the first sign of dizziness, pain or breathlessness."
+}

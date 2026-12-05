@@ -1,0 +1,93 @@
+{
+  "$comment": "The Daily Five: the same five strength and balance moves at the end of every warm-up, made a little harder each week. This is the part of the morning that does most of the measurable work; the games around it change every day. Stages are set per week in assets/plan.js. Run node scripts/build.js after editing.",
+  "name": "Daily Five",
+  "summary": "Five moves, five minutes, every morning: legs, calves, balance, arms and side-steps. The games change daily; these stay, and get a little harder each week, because steady practice is what builds strength and balance.",
+  "minutes": 5,
+  "sources": ["otago", "who", "cochrane"],
+  "moves": [
+    {
+      "id": "stand",
+      "name": "Sit to stand",
+      "why": "Getting up from a sofa, a low chair, a car seat or the toilet.",
+      "art": "sitToStand",
+      "levels": {
+        "active": "Arms crossed on your chest. Stand up fully, sit down slowly.",
+        "steady": "Hands on your thighs. Stand up fully, sit down slowly.",
+        "gentle": "Hands on the armrests. Stand, or lift your bottom two inches and hold for two counts."
+      }
+    },
+    {
+      "id": "heels",
+      "name": "Heel raises",
+      "why": "Strong calves for stairs, kerbs and a steadier walk.",
+      "art": "heelRaise",
+      "levels": {
+        "active": "Fingertips on the chair back. Rise onto your toes, hold for one count, lower slowly.",
+        "steady": "Both hands on the chair back. Rise onto your toes, lower slowly.",
+        "gentle": "Seated. Lift your heels, then your toes, both feet together."
+      }
+    },
+    {
+      "id": "hold",
+      "name": "Balance hold",
+      "why": "Standing steady on a moving bus, in a queue or while dressing.",
+      "art": "tandemHold",
+      "levels": {
+        "active": "Heel-to-toe stand, then try one leg. Hand hovering over the chair.",
+        "steady": "Half-step stand (heel beside the other big toe), fingertips on the chair.",
+        "gentle": "Feet together, both hands on the chair, an assistant beside you."
+      }
+    },
+    {
+      "id": "push",
+      "name": "Wall press",
+      "why": "Arm and chest strength for pushing up from bed and opening heavy doors.",
+      "art": "wallPush",
+      "levels": {
+        "active": "Feet a long step from the wall. Lower your chest towards the wall, push back.",
+        "steady": "Feet a short step from the wall. Lower, push back.",
+        "gentle": "Seated. Press your palms together hard in front of your chest for five counts, then relax."
+      }
+    },
+    {
+      "id": "side",
+      "name": "Side steps",
+      "why": "Stepping sideways round people and obstacles, where many stumbles happen.",
+      "art": "sideStepChair",
+      "levels": {
+        "active": "Ten side steps along the row of chairs and back, hands free, toes pointing forward.",
+        "steady": "Side steps along the row of chairs, one hand trailing on the chair backs.",
+        "gentle": "Seated: slide one foot out to the side and back, then the other."
+      }
+    }
+  ],
+  "stages": {
+    "taste": {
+      "name": "First taste",
+      "plain": "Learn the five moves. No counting.",
+      "dose": { "active": "One round: 5 stands, 5 heel raises, 10-second hold, 5 presses, 5 steps each way.", "steady": "One round: 5 of each, 10-second hold.", "gentle": "One round: 3 to 5 of each, 5-second hold." }
+    },
+    "learn": {
+      "name": "Learn the form",
+      "plain": "Slow, correct movements. Effort about 3 or 4 out of 10.",
+      "dose": { "active": "One round: 8 stands, 10 heel raises, 2 holds of 10 seconds, 8 presses, 10 steps each way.", "steady": "One round: 6 of each, 2 holds of 10 seconds.", "gentle": "One round: 5 of each, 2 holds of 5 seconds." }
+    },
+    "build": {
+      "name": "Build",
+      "plain": "Two rounds. Effort about 4 or 5 out of 10.",
+      "dose": { "active": "Two rounds: 10 stands, 12 heel raises, 2 holds of 15 seconds, 10 presses, 10 steps each way.", "steady": "Two rounds: 8 of each, 2 holds of 15 seconds.", "gentle": "Two rounds: 6 of each, 2 holds of 10 seconds." }
+    },
+    "push": {
+      "name": "A little harder",
+      "plain": "Two rounds with a harder version. Effort about 5 or 6 out of 10, still able to talk.",
+      "dose": { "active": "Two rounds: 12 stands taking three counts to sit, 15 heel raises, one-leg holds up to 20 seconds, 12 presses, 12 steps each way.", "steady": "Two rounds: 10 of each, try the last three stands with arms crossed, holds of 20 seconds.", "gentle": "Two rounds: 8 of each, try one hand off the chair in the hold." }
+    },
+    "light": {
+      "name": "Light week",
+      "plain": "One easy round. Test days are this week, so legs stay fresh.",
+      "dose": { "active": "One round: 8 of each, 10-second holds.", "steady": "One round: 6 of each, 10-second holds.", "gentle": "One round: 5 of each, 5-second holds." }
+    }
+  },
+  "log": "Every Monday the assistant writes each member's sit-to-stand count from the first round on their numbers card. Members see the number rise week by week, long before the 4-week and 12-week checks.",
+  "safety": "Stop any move that causes pain (mild muscle effort is fine; joint pain is not). Breathe out on the effort and never hold your breath. Anyone dizzy on standing sits and tells an assistant. Gentle members always have a chair in front and behind."
+}

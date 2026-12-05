@@ -61,11 +61,17 @@ activities/
   tags.json          allowed focus tags and the three kinds of activity
   sources.json       evidence an activity can cite
   schema.json        the shape of an activity file (editors autocomplete from it)
-assets/plan.js       batches, weeks and which activity runs on which morning
-scripts/build.js     checks everything, writes assets/activities.js and the .ics files
+  daily-five.json    the five strength and balance moves done every morning, with weekly stages
+  gyan.json          the gyan talks: leader's points and one take-home action per topic
+assets/plan.js       batches, weekly themes, variety rules and which activity runs on which morning
+scripts/build.js     checks everything, writes assets/activities.js, the .ics files and the playbook sheets
+playbook/            how to run the club: programme design, session runbook, the four checks,
+                     trial-week operations, safety review, generated day sheets and physio pack
 ```
 
 **Add an activity:** copy a similar file in the right folder, rename it (lower-case words with hyphens; that is its id), fill in all three levels, then run `node scripts/build.js`. It appears in the library straight away. To put it on a morning, use its id as `warm`, `game` or `cool` in a line of `days` in `assets/plan.js` and build again.
+
+**Variety rules:** the build also refuses a plan where a contest returns within 10 mornings, a warm-up within 5, a cool-down within 3 or a brain game within 6, a gyan topic repeats, two leg-strength mornings fall back to back, or a January week has fewer than two strength and two balance contests. Limits live in `variety` in `assets/plan.js`; see `playbook/01-programme-design.md`.
 
 **What the build checks:** every level is present with 2 to 6 steps and a dose, contests have rules and a picture, pictures exist in `assets/figures.js`, focus tags and sources are known, and every morning in the plan points to a real activity of the right kind. It stops with a list of problems if anything is wrong. GitHub runs `node scripts/build.js --check` on every push and pull request, so a forgotten build fails the check.
 

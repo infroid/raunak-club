@@ -1,7 +1,7 @@
 {
   "$schema": "../schema.json",
   "name": "Chair-rise count",
-  "summary": "Thigh strength for stairs, low sofas and getting out of a car. This is also your first starting number.",
+  "summary": "Thigh strength for stairs, low sofas and getting out of a car.",
   "focus": [
     "strength"
   ],
