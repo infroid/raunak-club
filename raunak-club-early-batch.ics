@@ -15,7 +15,7 @@ TZNAME:IST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:raunaq-2026-12-25-early@raunaq-club
+UID:raunak-2026-12-25-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20261225T083000
 DTEND;TZID=Asia/Kolkata:20261225T100000
@@ -37,7 +37,7 @@ DESCRIPTION:Free trial week\n\n8:30  Namaste and team draw (2 teams)\nTod
  , a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2026-12-26-early@raunaq-club
+UID:raunak-2026-12-26-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20261226T083000
 DTEND;TZID=Asia/Kolkata:20261226T100000
@@ -58,7 +58,7 @@ DESCRIPTION:Free trial week\n\n8:30  Namaste and team draw (4 teams)\nTod
  , a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2026-12-27-early@raunaq-club
+UID:raunak-2026-12-27-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20261227T083000
 DTEND;TZID=Asia/Kolkata:20261227T100000
@@ -84,7 +84,7 @@ DESCRIPTION:Free trial week\n\n8:30  Namaste and team draw (2 teams)\nTod
  ter bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2026-12-28-early@raunaq-club
+UID:raunak-2026-12-28-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20261228T083000
 DTEND;TZID=Asia/Kolkata:20261228T100000
@@ -109,7 +109,7 @@ DESCRIPTION:Free trial week\n\n8:30  Namaste and team draw (4 teams)\nTod
  ml water bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2026-12-29-early@raunaq-club
+UID:raunak-2026-12-29-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20261229T083000
 DTEND;TZID=Asia/Kolkata:20261229T100000
@@ -132,7 +132,7 @@ DESCRIPTION:Free trial week\n\n8:30  Namaste and team draw (4 teams)\nTod
  small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2026-12-30-early@raunaq-club
+UID:raunak-2026-12-30-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20261230T083000
 DTEND;TZID=Asia/Kolkata:20261230T100000
@@ -153,7 +153,7 @@ DESCRIPTION:Free trial week\n\n8:30  Namaste and team draw (2 teams)\nTod
  le\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2026-12-31-early@raunaq-club
+UID:raunak-2026-12-31-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20261231T083000
 DTEND;TZID=Asia/Kolkata:20261231T100000
@@ -173,7 +173,7 @@ DESCRIPTION:Free trial week\n\n8:30  Namaste and team draw (4 teams)\nTod
  \, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-01-early@raunaq-club
+UID:raunak-2027-01-01-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270101T083000
 DTEND;TZID=Asia/Kolkata:20270101T100000
@@ -194,7 +194,7 @@ DESCRIPTION:January\, week 1: Starting line\n\n8:30  Namaste and team dra
  ater bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-02-early@raunaq-club
+UID:raunak-2027-01-02-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270102T083000
 DTEND;TZID=Asia/Kolkata:20270102T100000
@@ -219,7 +219,7 @@ DESCRIPTION:January\, week 1: Starting line\n\n8:30  Namaste and team dra
   a 500 ml water bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-04-early@raunaq-club
+UID:raunak-2027-01-04-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270104T083000
 DTEND;TZID=Asia/Kolkata:20270104T100000
@@ -244,7 +244,7 @@ DESCRIPTION:January\, week 2: Learn the moves\n\n8:30  Namaste and team d
   towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-05-early@raunaq-club
+UID:raunak-2027-01-05-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270105T083000
 DTEND;TZID=Asia/Kolkata:20270105T100000
@@ -267,7 +267,7 @@ DESCRIPTION:January\, week 2: Learn the moves\n\n8:30  Namaste and team d
   ml water bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-06-early@raunaq-club
+UID:raunak-2027-01-06-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270106T083000
 DTEND;TZID=Asia/Kolkata:20270106T100000
@@ -290,7 +290,7 @@ DESCRIPTION:January\, week 2: Learn the moves\n\n8:30  Namaste and team d
   500 ml water bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-07-early@raunaq-club
+UID:raunak-2027-01-07-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270107T083000
 DTEND;TZID=Asia/Kolkata:20270107T100000
@@ -315,7 +315,7 @@ DESCRIPTION:January\, week 2: Learn the moves\n\n8:30  Namaste and team d
  es\, a 500 ml water bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-08-early@raunaq-club
+UID:raunak-2027-01-08-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270108T083000
 DTEND;TZID=Asia/Kolkata:20270108T100000
@@ -340,7 +340,7 @@ DESCRIPTION:January\, week 2: Learn the moves\n\n8:30  Namaste and team d
  shoes\, a 500 ml water bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-09-early@raunaq-club
+UID:raunak-2027-01-09-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270109T083000
 DTEND;TZID=Asia/Kolkata:20270109T100000
@@ -365,7 +365,7 @@ DESCRIPTION:January\, week 2: Learn the moves\n\n8:30  Namaste and team d
  ater bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-11-early@raunaq-club
+UID:raunak-2027-01-11-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270111T083000
 DTEND;TZID=Asia/Kolkata:20270111T100000
@@ -388,7 +388,7 @@ DESCRIPTION:January\, week 3: Build the habit\n\n8:30  Namaste and team d
  ines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-12-early@raunaq-club
+UID:raunak-2027-01-12-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270112T083000
 DTEND;TZID=Asia/Kolkata:20270112T100000
@@ -412,7 +412,7 @@ DESCRIPTION:January\, week 3: Build the habit\n\n8:30  Namaste and team d
  er bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-13-early@raunaq-club
+UID:raunak-2027-01-13-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270113T083000
 DTEND;TZID=Asia/Kolkata:20270113T100000
@@ -433,7 +433,7 @@ DESCRIPTION:January\, week 3: Build the habit\n\n8:30  Namaste and team d
  water bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-14-early@raunaq-club
+UID:raunak-2027-01-14-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270114T083000
 DTEND;TZID=Asia/Kolkata:20270114T100000
@@ -454,7 +454,7 @@ DESCRIPTION:January\, week 3: Build the habit\n\n8:30  Namaste and team d
  \, a 500 ml water bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-15-early@raunaq-club
+UID:raunak-2027-01-15-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270115T083000
 DTEND;TZID=Asia/Kolkata:20270115T100000
@@ -477,7 +477,7 @@ DESCRIPTION:January\, week 3: Build the habit\n\n8:30  Namaste and team d
   bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-16-early@raunaq-club
+UID:raunak-2027-01-16-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270116T083000
 DTEND;TZID=Asia/Kolkata:20270116T100000
@@ -501,7 +501,7 @@ DESCRIPTION:January\, week 3: Build the habit\n\n8:30  Namaste and team d
  \, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-18-early@raunaq-club
+UID:raunak-2027-01-18-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270118T083000
 DTEND;TZID=Asia/Kolkata:20270118T100000
@@ -523,7 +523,7 @@ DESCRIPTION:January\, week 4: A little harder\n\n8:30  Namaste and team d
  ater bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-19-early@raunaq-club
+UID:raunak-2027-01-19-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270119T083000
 DTEND;TZID=Asia/Kolkata:20270119T100000
@@ -546,7 +546,7 @@ DESCRIPTION:January\, week 4: A little harder\n\n8:30  Namaste and team d
  tle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-20-early@raunaq-club
+UID:raunak-2027-01-20-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270120T083000
 DTEND;TZID=Asia/Kolkata:20270120T100000
@@ -569,7 +569,7 @@ DESCRIPTION:January\, week 4: A little harder\n\n8:30  Namaste and team d
  500 ml water bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-21-early@raunaq-club
+UID:raunak-2027-01-21-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270121T083000
 DTEND;TZID=Asia/Kolkata:20270121T100000
@@ -592,7 +592,7 @@ DESCRIPTION:January\, week 4: A little harder\n\n8:30  Namaste and team d
  hoes\, a 500 ml water bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-22-early@raunaq-club
+UID:raunak-2027-01-22-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270122T083000
 DTEND;TZID=Asia/Kolkata:20270122T100000
@@ -616,7 +616,7 @@ DESCRIPTION:January\, week 4: A little harder\n\n8:30  Namaste and team d
  ing shoes\, a 500 ml water bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-23-early@raunaq-club
+UID:raunak-2027-01-23-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270123T083000
 DTEND;TZID=Asia/Kolkata:20270123T100000
@@ -637,7 +637,7 @@ DESCRIPTION:January\, week 4: A little harder\n\n8:30  Namaste and team d
  r own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-25-early@raunaq-club
+UID:raunak-2027-01-25-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270125T083000
 DTEND;TZID=Asia/Kolkata:20270125T100000
@@ -657,7 +657,7 @@ DESCRIPTION:January\, week 5: Show your progress\n\n8:30  Namaste and tea
  \, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-26-early@raunaq-club
+UID:raunak-2027-01-26-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270126T083000
 DTEND;TZID=Asia/Kolkata:20270126T100000
@@ -679,7 +679,7 @@ DESCRIPTION:January\, week 5: Show your progress\n\n8:30  Namaste and tea
  our own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-27-early@raunaq-club
+UID:raunak-2027-01-27-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270127T083000
 DTEND;TZID=Asia/Kolkata:20270127T100000
@@ -701,7 +701,7 @@ DESCRIPTION:January\, week 5: Show your progress\n\n8:30  Namaste and tea
   bottle\, a small towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-28-early@raunaq-club
+UID:raunak-2027-01-28-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270128T083000
 DTEND;TZID=Asia/Kolkata:20270128T100000
@@ -726,7 +726,7 @@ DESCRIPTION:January\, week 5: Show your progress\n\n8:30  Namaste and tea
   towel\, your own medicines.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-29-early@raunaq-club
+UID:raunak-2027-01-29-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270129T083000
 DTEND;TZID=Asia/Kolkata:20270129T100000
@@ -748,7 +748,7 @@ DESCRIPTION:January\, week 5: Show your progress\n\n8:30  Namaste and tea
  s.
 END:VEVENT
 BEGIN:VEVENT
-UID:raunaq-2027-01-30-early@raunaq-club
+UID:raunak-2027-01-30-early@raunak-club
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Asia/Kolkata:20270130T083000
 DTEND;TZID=Asia/Kolkata:20270130T100000

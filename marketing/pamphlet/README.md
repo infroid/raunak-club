@@ -22,11 +22,11 @@ Two-sided A4 pamphlet for circulating in Santur Aspira before enrolment opens on
 ## What it links to
 
 - WhatsApp QR: opens a chat with 98184 40694 (the number in `assets/site.js`) with "Namaste! I want to join the Raunak Club free trial week." filled in.
-- Website QR (back): `https://raunaq-club.infroid.in`, error correction level Q.
+- Website QR (back): `https://raunak-club.infroid.in`, error correction level Q.
 
 If the number or domain changes, regenerate the QR codes (Python, `pip install segno`):
 
-    python3 -c "import segno; segno.make('https://raunaq-club.infroid.in', error='q').save('qr-website.svg', border=4, light='#ffffff', dark='#102a2b', xmldecl=False, omitsize=True)"
+    python3 -c "import segno; segno.make('https://raunak-club.infroid.in', error='q').save('qr-website.svg', border=4, light='#ffffff', dark='#102a2b', xmldecl=False, omitsize=True)"
 
 ## Rebuild
 

@@ -33,7 +33,7 @@ Goal: enough residents and families hear about the club, trust it, and come on e
 | Resident champions | 3 to 5 respected residents aged 60+ who try it first and invite friends | From T−14 | Free (a founding seat, if they wish to pay) |
 | Family Sunday (27 Dec) | Sons, daughters, grandchildren watch and play | Trial week | Small |
 | Referrals | "Bring a friend": the friend's first month is ... **[?]** not decided; don't announce until Raunak Club agrees an offer | From January | — |
-| Website | `raunaq-club.infroid.in`: fitness check, calendar, join form | Always | — |
+| Website | `raunak-club.infroid.in`: fitness check, calendar, join form | Always | — |
 
 ## Countdown to enrolment day (E)
 
@@ -56,7 +56,7 @@ Goal: enough residents and families hear about the club, trust it, and come on e
 > Each morning brings a warm-up game, a friendly team contest, breathing and stretching, and a short talk on health or phone skills. Every game is built on proven exercises for older adults and comes in three levels, so everyone plays at their own pace.
 > Enrolment day: [day and date], [hall], [hours].
 > Free trial week: [dates], open to all.
-> Launch prices are open until [last trial day]. Details and the fitness check: raunaq-club.infroid.in
+> Launch prices are open until [last trial day]. Details and the fitness check: raunak-club.infroid.in
 
 **B. Day-before reminder**
 
