@@ -17,7 +17,7 @@
 
   let batch = PLAN.batches[0];
   try {
-    const saved = localStorage.getItem("raunaq-batch");
+    const saved = localStorage.getItem("raunak-batch") || localStorage.getItem("raunaq-batch");
     batch = PLAN.batches.find((b) => b.id === saved) || batch;
   } catch (e) { /* storage unavailable */ }
   let current = first;
@@ -225,7 +225,7 @@
 
   function setBatch(id) {
     batch = PLAN.batches.find((b) => b.id === id) || batch;
-    try { localStorage.setItem("raunaq-batch", batch.id); } catch (e) { /* fine without */ }
+    try { localStorage.setItem("raunak-batch", batch.id); } catch (e) { /* fine without */ }
     document.querySelectorAll("[data-batch]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.batch === batch.id ? "true" : "false"));
     calendarLinks();
     renderDay();

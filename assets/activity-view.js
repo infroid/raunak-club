@@ -3,11 +3,11 @@
 const AV = (() => {
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const LV = Object.fromEntries(LIBRARY.levels.map((l) => [l.id, l]));
-  const KEY = "raunaq-level";
+  const KEY = "raunak-level";
   const listeners = [];
 
   let level = "steady";
-  try { const saved = localStorage.getItem(KEY); if (LV[saved]) level = saved; } catch (e) { /* storage unavailable */ }
+  try { const saved = localStorage.getItem(KEY) || localStorage.getItem("raunaq-level"); if (LV[saved]) level = saved; } catch (e) { /* storage unavailable */ }
 
   function setLevel(id) {
     if (!LV[id] || id === level) return;

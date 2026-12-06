@@ -308,7 +308,7 @@ PLAN.batches.forEach((batch) => {
     ].join("\n");
     lines.push(
       "BEGIN:VEVENT",
-      `UID:raunaq-${day.date}-${batch.id}@raunaq-club`,
+      `UID:raunak-${day.date}-${batch.id}@raunak-club`,
       "DTSTAMP:20261129T000000Z",
       `DTSTART;TZID=Asia/Kolkata:${date}T${hhmm(batch.start, 0)}00`,
       `DTEND;TZID=Asia/Kolkata:${date}T${hhmm(batch.start, PLAN.minutes)}00`,
