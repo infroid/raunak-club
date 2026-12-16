@@ -648,3 +648,26 @@ html { scroll-padding-top: calc(var(--head-h, 0px) + 0.5rem); }
 @media (min-width: 48rem) {
   .anim-steps { grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
 }
+
+/* Pamphlet window ("Show pamphlet"), opened by assets/layout.js. Nearly full screen. */
+.pamphlet { border: 0; padding: 0; background: var(--ink); color: var(--chalk); border-radius: 1rem; overflow: hidden;
+  width: min(96vw, 90rem); height: 96vh; height: 96dvh; max-width: none; max-height: none; }
+.pamphlet[open] { display: flex; flex-direction: column; }
+.pamphlet::backdrop { background: rgba(16, 42, 43, 0.82); }
+html.pamphlet-open { overflow: hidden; }
+.pamphlet-bar { display: flex; align-items: center; gap: 0.6rem; padding: 0.6rem 0.8rem 0.6rem 1.1rem; background: var(--chalk); color: var(--ink); border-bottom: 2px solid var(--ink); flex: none; }
+.pamphlet-bar strong { font: 800 1.25rem/1 var(--display); margin-right: auto; }
+.pamphlet-bar .btn { font-size: 1rem; padding: 0.55rem 1.1rem; }
+.pamphlet-pages { flex: 1; min-height: 0; overflow: auto; -webkit-overflow-scrolling: touch; padding: 0.9rem; display: grid; gap: 0.9rem; justify-items: center; align-content: start; }
+.pamphlet-pages img { display: block; width: 100%; max-width: 46rem; height: auto; background: var(--white); border-radius: 0.3rem; box-shadow: 0 0.3rem 1.2rem rgba(0, 0, 0, 0.45); }
+/* Wide landscape screens: both sides next to each other, each as tall as the window allows. */
+@media (min-width: 56rem) and (min-aspect-ratio: 4/3) {
+  .pamphlet-pages { grid-template-columns: auto auto; justify-content: center; align-content: center; }
+  .pamphlet-pages img { width: auto; max-width: 100%; height: calc(96vh - 6.8rem); height: calc(96dvh - 6.8rem); }
+}
+@media (max-width: 40rem) {
+  .pamphlet { width: 100vw; height: 100vh; height: 100dvh; border-radius: 0; }
+  .pamphlet-pages { padding: 0.5rem; gap: 0.5rem; }
+  .pamphlet-bar strong { font-size: 1.05rem; }
+  .pamphlet-bar .btn { font-size: 0.92rem; padding: 0.5rem 0.8rem; }
+}
