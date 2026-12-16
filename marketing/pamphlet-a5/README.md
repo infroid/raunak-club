@@ -1,6 +1,6 @@
-# A5 pamphlet: Santur Aspira launch
+# A5 pamphlet: Santur Aspira demo workshop (26 and 27 December)
 
-A two-sided A5 handout with a lighter front than the A4 pamphlet (`../pamphlet/`). The front makes clear that the club runs inside Santur Aspira, and says why it is worth joining: fun, friendship, health, and no travel. The back has the games, the levels, how to join, the fees and the booking QR codes.
+A two-sided A5 handout with a lighter front than the A4 pamphlet (`../pamphlet/`). The front makes clear that the club runs inside Santur Aspira, and says why it is worth joining: fun, friendship, health, and no travel. The back has the workshop games, how to join, what to bring and the booking QR codes. It states no price and no start date for the club yet.
 
 | File | Use |
 | --- | --- |
@@ -10,7 +10,7 @@ A two-sided A5 handout with a lighter front than the A4 pamphlet (`../pamphlet/`
 | `pamphlet-a5.html` | The source. Edit text here, then rebuild. |
 | `hero-photo.jpg` | Front photo (AI-generated image supplied by Aman), cropped to the hero strip at about 420 dpi, with the generator watermark cropped out. |
 | `hero-group.svg`, `make-hero.js` | Spare vector illustration of neighbours in front of the towers. To use it, set the `src` of `.hero-img` to `hero-group.svg`. |
-| `qr-whatsapp.svg`, `qr-website.svg` | Copies of the A4 pamphlet's QR codes. |
+| `qr-whatsapp.svg`, `qr-website.svg` | Copies of the A4 pamphlet's QR codes (the WhatsApp one pre-fills a demo workshop message). |
 
 Fonts are loaded from `../pamphlet/fonts/`.
 

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Raunak Club pamphlet, A4</title>
+<title>Raunak Club demo workshop pamphlet, A4</title>
 <!--
   Raunak Club, A4 pamphlet (two sides) for Santur Aspira.
   This file is the source of the print PDFs. Build with:  node marketing/pamphlet/build.js
@@ -109,20 +109,20 @@
   .sticker span { display: block; font: 600 10.5pt/1.2 var(--body); margin-top: 1.4mm; }
 
   .dates { background: var(--ink); color: var(--chalk); padding-block: 6mm 6.5mm; }
-  .dates ol { list-style: none; margin: 0; padding: 0 36mm 0 0; display: grid; grid-template-columns: 0.9fr 1.15fr 0.9fr; gap: 6mm; }
+  .dates ol { list-style: none; margin: 0; padding: 0 36mm 0 0; display: grid; grid-template-columns: 1fr 1.1fr 1.1fr; gap: 5mm; }
   .dates li { border-top: 0.7mm solid var(--marigold); padding-top: 2.8mm; }
-  .dates .d { font: 800 18pt/1 var(--display); color: var(--marigold); letter-spacing: -0.02em; }
-  .dates .w { font: 600 12pt/1.25 var(--body); margin-top: 1.6mm; }
+  .dates .d { font: 800 15.5pt/1 var(--display); color: var(--marigold); letter-spacing: -0.02em; }
+  .dates .w { font: 600 11pt/1.25 var(--body); margin-top: 1.6mm; }
   .dates .x { font-size: 10pt; line-height: 1.35; opacity: 0.88; margin-top: 1mm; }
 
   .gains-wrap { flex: 1; padding-top: 6mm; }
-  .gains { display: grid; grid-template-columns: 1fr 1fr; gap: 5.5mm 9mm; margin-top: 5mm; }
+  .gains { display: grid; grid-template-columns: 1fr 1fr; gap: 7mm 9mm; margin-top: 5.5mm; }
   .gain { display: grid; grid-template-columns: 14mm 1fr; gap: 4mm; align-items: start; }
   .ico { width: 14mm; height: 14mm; border-radius: 50%; background: var(--leaf); display: grid; place-items: center; }
   .ico svg { width: 9mm; height: 9mm; fill: none; stroke: var(--peacock); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
   .gain h3 { font-size: 13.5pt; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
-  .gain p { font-size: 11pt; line-height: 1.4; margin-top: 1.2mm; }
-  .evidence { margin-top: 5.5mm; font-size: 10pt; line-height: 1.4; padding: 3.2mm 4mm; background: var(--white); border: 0.3mm solid var(--line); border-radius: 3mm; }
+  .gain p { font-size: 11.5pt; line-height: 1.4; margin-top: 1.2mm; }
+  .evidence { margin-top: 8mm; font-size: 11pt; line-height: 1.4; padding: 3.2mm 4mm; background: var(--white); border: 0.3mm solid var(--line); border-radius: 3mm; }
 
   .turn { background: var(--peacock); color: var(--chalk); padding-block: 5mm calc(var(--bleed) + 7mm); display: flex; justify-content: space-between; align-items: center; gap: 6mm; }
   .turn .big { font: 800 17pt/1.1 var(--display); color: var(--white); letter-spacing: -0.015em; }
@@ -131,12 +131,12 @@
 
   /* ================= BACK ================= */
   .back-top { background: var(--leaf); padding-top: calc(var(--bleed) + 8.5mm); padding-bottom: 5.5mm; }
-  .week { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin-top: 4.5mm; }
+  .week { display: grid; grid-template-columns: repeat(2, 1fr); gap: 3mm; margin-top: 4.5mm; }
   .day { background: var(--white); border: 0.6mm solid var(--ink); border-radius: 4mm; padding: 2.8mm 3.6mm 3.2mm; }
   .day .dn { font: 700 9.5pt/1 var(--body); text-transform: uppercase; letter-spacing: 0.1em; color: var(--rani); }
-  .day h3 { font-size: 13.5pt; font-weight: 800; margin-top: 1.4mm; }
-  .day p { font-size: 10pt; line-height: 1.35; margin-top: 1.3mm; }
-  .day:nth-child(3) { background: var(--marigold); }
+  .day h3 { font-size: 15pt; font-weight: 800; margin-top: 1.4mm; }
+  .day p { font-size: 11pt; line-height: 1.38; margin-top: 1.5mm; }
+  .day:nth-child(2) { background: var(--marigold); }
   .rest { font-size: 10.5pt; margin-top: 2.8mm; }
 
   .back-main { flex: 1; padding-top: 5.5mm; display: flex; flex-direction: column; gap: 5.5mm; }
@@ -208,11 +208,11 @@
     <div class="hero-grid">
       <div>
         <h1>Mornings full of <em>raunak</em>, right in your society.</h1>
-        <p class="lede">Raunak Club is a 90-minute morning club for residents aged 50 and above. Each session is a friendly team game, built on exercises proven for older adults, that builds strength and balance while you make new friends.</p>
-        <p class="meaning"><strong>Raunak</strong> <span class="deva" lang="hi">(रौनक़)</span> means the joy and liveliness of a happy home. Monday to Saturday, from 1 Jan 2027.</p>
+        <p class="lede">Raunak Club is a morning club for residents aged 50 and above. Play friendly team games with your neighbours, laugh together and leave feeling lighter in body and mind.</p>
+        <p class="meaning"><strong>Raunak</strong> <span class="deva" lang="hi">(रौनक़)</span> means the joy and liveliness of a happy home.</p>
       </div>
 
-      <figure class="dial" aria-label="The 90-minute morning, in six parts">
+      <figure class="dial" aria-label="A Raunak morning, in six parts">
         <svg viewBox="0 0 400 400" role="img" aria-label="A dial showing the six parts of the 90-minute morning">
 <path class="seg" d="M203.65 10.04A190 190 0 0 1 319.31 52.13L270.33 112.84A112 112 0 0 0 202.15 88.02Z"/>
 <text class="sl" x="251.65" y="66.11" text-anchor="middle">0:00</text>
@@ -241,44 +241,44 @@
       </figure>
     </div>
 
-    <div class="sticker"><div><b>FREE<br>trial week</b><span>25 to 31 Dec</span></div></div>
+    <div class="sticker"><div><b>Demo<br>workshop</b><span>26 and 27 Dec</span></div></div>
   </header>
 
-  <section class="dates in" aria-label="Key dates">
+  <section class="dates in" aria-label="Demo workshop dates">
     <ol>
-      <li><div class="d">15 Dec</div><div class="w">Enrolment opens</div><div class="x">Lowest fees on a six-month plan, if you enrol by 31 Dec.</div></li>
-      <li><div class="d">25 to 31 Dec</div><div class="w">Free trial week</div><div class="x">Seven mornings, free for everyone.</div></li>
-      <li><div class="d">1 Jan</div><div class="w">Club begins</div><div class="x">Batches of up to 20 members.</div></li>
+      <li><div class="d">Saturday 26 Dec</div><div class="w">Demo workshop</div><div class="x">Play team games and meet your neighbours.</div></li>
+      <li><div class="d">Sunday 27 Dec</div><div class="w">Demo workshop and Family Sunday</div><div class="x">Families are welcome to come along.</div></li>
+      <li><div class="d">Reserve a place</div><div class="w">WhatsApp 98184 40694</div><div class="x">We will share the time and place.</div></li>
     </ol>
   </section>
 
   <section class="gains-wrap in">
-    <div class="kicker">What you can expect</div>
-    <h2>Benefits you will notice within weeks</h2>
+    <div class="kicker">Why come</div>
+    <h2>Mornings that lift your mood</h2>
     <div class="gains">
       <div class="gain">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M5 11V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v5"/><path d="M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3z"/><path d="M5 17v3M19 17v3"/></svg></div>
-        <div><h3>Stronger legs</h3><p>Chair-based games build the strength you need for stairs and for getting up from low seats.</p></div>
-      </div>
-      <div class="gain">
-        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M12 7v7l-3 7M12 14l2.5 2.5h3.5"/><path d="M5 10l7-1 7 1"/></svg></div>
-        <div><h3>Better balance</h3><p>Balance games three times a week, with a chair always within reach.</p></div>
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14.5s1.5 2 4 2 4-2 4-2"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></div>
+        <div><h3>Laughter and calm</h3><p>Music, play and slow breathing leave you cheerful and relaxed.</p></div>
       </div>
       <div class="gain">
         <div class="ico"><svg viewBox="0 0 24 24"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="8" r="2.5"/><path d="M2 20a6 6 0 0 1 12 0M14 20a4.5 4.5 0 0 1 8-2.8"/></svg></div>
-        <div><h3>New friendships</h3><p>Meet the same neighbours six mornings a week, and celebrate birthdays together.</p></div>
+        <div><h3>Friends next door</h3><p>Meet neighbours your age and share a cheerful start to the day.</p></div>
       </div>
       <div class="gain">
-        <div class="ico"><svg viewBox="0 0 24 24"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M10.5 18.5h3"/><path d="M9.5 9.5l2 2 3.5-4"/></svg></div>
-        <div><h3>Confidence with your phone</h3><p>Short lessons on UPI payments, avoiding scam calls, video calls and booking a cab.</p></div>
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></div>
+        <div><h3>A sharp, busy mind</h3><p>Quiz, memory and word games keep you thinking and smiling.</p></div>
+      </div>
+      <div class="gain">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M12 7v7l-3 7M12 14l2.5 2.5h3.5"/><path d="M5 10l7-1 7 1"/></svg></div>
+        <div><h3>Stronger and steadier</h3><p>Games built on exercises proven for older adults. Everyone plays at their own pace.</p></div>
       </div>
     </div>
-    <p class="evidence"><strong>Track your progress.</strong> We measure your strength and balance when you join and again after 12 weeks. A Cochrane review of 108 studies found that balance and functional exercise reduce falls in older adults by about 25%.</p>
+    <p class="evidence"><strong>Not sure it is for you?</strong> Come and watch a game or two first. There is no pressure to join in, and everyone is welcome to simply say hello.</p>
   </section>
 
   <footer class="turn in">
     <div>
-      <div class="big">Games, levels and fees <span>are on the back.</span></div>
+      <div class="big">The games and how to join <span>are on the back.</span></div>
     </div>
     <div class="arrow">Please turn over <span style="font-family: var(--display)">→</span></div>
   </footer>
@@ -291,17 +291,13 @@
 <div class="sheet">
 
   <section class="back-top in">
-    <div class="kicker">Games, not workouts</div>
-    <h2>A different team game every day</h2>
+    <div class="kicker">At the workshop</div>
+    <h2>Two mornings of play, laughter and friends</h2>
     <div class="week">
-      <div class="day"><div class="dn">Monday</div><h3>Tip-toe wave</h3><p>Teams pass a wave of heel raises down the line.</p></div>
-      <div class="day"><div class="dn">Tuesday</div><h3>Tightrope walk</h3><p>Walk heel to toe along a line while balancing a bean bag.</p></div>
-      <div class="day"><div class="dn">Wednesday</div><h3>Bottle beat battle</h3><p>Lift water bottles in time with the music.</p></div>
-      <div class="day"><div class="dn">Thursday</div><h3>Slow-motion contest</h3><p>The last person to sit down wins the point.</p></div>
-      <div class="day"><div class="dn">Friday</div><h3>Station championship</h3><p>Four teams rotate through four activity stations.</p></div>
-      <div class="day"><div class="dn">Saturday</div><h3>Balloon volleyball</h3><p>The first team to 11 points wins, followed by tambola.</p></div>
+      <div class="day"><div class="dn">Saturday 26 Dec</div><h3>Team games</h3><p>Balloon volleyball, Colour call and Target toss. Teams are drawn fresh, so you play with everyone.</p></div>
+      <div class="day"><div class="dn">Sunday 27 Dec</div><h3>Family Sunday</h3><p>Dandiya rounds, Dance-off and Housie moves. Bring your family to cheer you on.</p></div>
     </div>
-    <p class="rest">Teams are drawn fresh each morning. Steady play beats speed, and you can take a break at any time.</p>
+    <p class="rest">Every game has an easier and a more energetic version, so everyone can take part. Games may change on the day.</p>
   </section>
 
   <div class="back-main in">
@@ -314,29 +310,30 @@
 
     <div class="pair">
       <section class="safety">
-        <div class="kicker">Planned with care</div>
-        <h2>Exercise that suits you</h2>
+        <div class="kicker">How it works</div>
+        <h2>Easy to join in</h2>
         <ul>
-          <li><strong>Proven exercises.</strong> Every game builds strength, balance or breathing.</li>
-          <li><strong>Fitness check on joining.</strong> A short form and two simple tests place you at the right level.</li>
-          <li><strong>Progress you can see.</strong> Strength and balance are re-tested after 12 weeks.</li>
-          <li><strong>Your own pace.</strong> Move up a level whenever you are ready.</li>
+          <li><strong>Reserve your place.</strong> Message us on WhatsApp.</li>
+          <li><strong>Come along.</strong> Wear comfortable clothes and meet your neighbours.</li>
+          <li><strong>Play at your pace.</strong> Pick the version of each game that suits you today.</li>
+          <li><strong>Tell us what you think.</strong> Your ideas shape the club.</li>
         </ul>
       </section>
 
-      <section class="price" aria-label="Fees">
+      <section class="price" aria-label="What to bring">
         <div class="head">
-          <div class="amt">₹3,000<small>per month</small></div>
-          <div class="per">Includes about 26 sessions, progress tests and all equipment.</div>
+          <div class="amt" style="font-size:20pt">What to bring</div>
+          <div class="per">We provide everything else.</div>
         </div>
         <table>
-          <thead><tr><th>Enrolment</th><th class="n">Founding</th><th class="n">Regular</th></tr></thead>
           <tbody>
-            <tr><td>6+ months, by 31 Dec</td><td class="n">₹2,000</td><td class="n">₹2,500</td></tr>
-            <tr><td>Monthly, any day</td><td class="n">₹2,500</td><td class="n">₹3,000</td></tr>
+            <tr><td>Comfortable walking shoes</td></tr>
+            <tr><td>A 500 ml water bottle</td></tr>
+            <tr><td>A small towel</td></tr>
+            <tr><td>A neighbour or family member</td></tr>
           </tbody>
         </table>
-        <div class="note">Founding members are the first 10 to enrol in each batch. Couples get ₹500 off per month.</div>
+        <div class="note">Sunday is Family Sunday: everyone is welcome.</div>
       </section>
     </div>
   </div>
@@ -344,13 +341,13 @@
   <footer class="cta in">
     <div class="cta-grid">
       <div>
-        <h2>Try it free <span>for a week.</span></h2>
-        <p>Book a free trial for yourself or your parents. Families are welcome to watch on <strong>Family Sunday, 27&nbsp;December</strong>.</p>
+        <h2>Come and play <span>with us.</span></h2>
+        <p>Reserve a place for yourself or your parents at the <strong>demo workshop on 26 and 27&nbsp;December</strong>. We will share the time and place.</p>
         <div class="phone">98184 40694<small>on WhatsApp</small></div>
       </div>
       <div class="qr">
         <div class="box"><img src="qr-whatsapp.svg" alt=""></div>
-        <div class="lbl">Book on WhatsApp</div>
+        <div class="lbl">Reserve on WhatsApp</div>
         <div class="sub">Scan with your camera</div>
       </div>
       <div class="qr">
@@ -360,7 +357,7 @@
       </div>
     </div>
     <div class="foot">
-      <span>Please bring walking shoes, a 500 ml water bottle and a small towel. We provide everything else.</span>
+      <span>Raunak Club · Santur Aspira, Palam Vihar</span>
     </div>
   </footer>
 

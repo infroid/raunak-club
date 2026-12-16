@@ -7,6 +7,8 @@
 //   raunak-club-pamphlet-A4-print.pdf   2 pages, 216 x 303 mm: A4 plus 3 mm bleed on every side (for the press)
 //   raunak-club-pamphlet-A4.pdf         2 pages, 210 x 297 mm: trimmed A4 (office printer, WhatsApp, email)
 //   preview-front.png, preview-back.png trimmed sides at 150 dpi, for a quick look
+//   web-front.webp, web-back.webp       the same two sides as small WebP files, shown by the website's "Show pamphlet" window
+const fs = require("fs");
 const path = require("path");
 const { chromium } = require("playwright");
 
@@ -38,6 +40,7 @@ const src = "file://" + path.join(here, "pamphlet.html");
   const page = await open("?trim", 150 / 96);
   const frames = await page.$$(".frame");
   const names = ["preview-front.png", "preview-back.png"];
+  const webNames = ["web-front.webp", "web-back.webp"];
   for (let i = 0; i < frames.length; i++) {
     // Clip to whole CSS pixels inside the side, so no sliver of the other side shows.
     const b = await frames[i].boundingBox();
@@ -47,6 +50,20 @@ const src = "file://" + path.join(here, "pamphlet.html");
       clip: { x, y, width: Math.floor(b.x + b.width) - x, height: Math.floor(b.y + b.height) - y - 1 },
     });
     console.log("wrote", names[i]);
+
+    // Re-encode the same picture as WebP (about a third smaller than PNG-to-JPEG) for the website.
+    const png = fs.readFileSync(path.join(here, names[i])).toString("base64");
+    const webp = await page.evaluate(async (b64) => {
+      const img = new Image();
+      img.src = "data:image/png;base64," + b64;
+      await img.decode();
+      const c = document.createElement("canvas");
+      c.width = img.naturalWidth; c.height = img.naturalHeight;
+      c.getContext("2d").drawImage(img, 0, 0);
+      return c.toDataURL("image/webp", 0.8).split(",")[1];
+    }, png);
+    fs.writeFileSync(path.join(here, webNames[i]), Buffer.from(webp, "base64"));
+    console.log("wrote", webNames[i]);
   }
   await browser.close();
 })();

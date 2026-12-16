@@ -18,7 +18,15 @@ const NAV = [
 ];
 const CTA = { href: "join.html", label: "Book a free trial", pages: ["join.html"] };
 // The latest approved A4 pamphlet (source and print files in marketing/pamphlet/).
-const PAMPHLET = { href: "marketing/pamphlet/raunak-club-pamphlet-A4.pdf", label: "Download our pamphlet (PDF)", download: "raunak-club-pamphlet.pdf" };
+// "Show pamphlet" opens the two WebP sides in a window; the PDF stays as the download and as the fallback without JavaScript.
+const PAMPHLET = {
+  pdf: "marketing/pamphlet/raunak-club-pamphlet-A4.pdf",
+  sides: [
+    { src: "marketing/pamphlet/web-front.webp", alt: "Pamphlet, front. Demo workshop at Santur Aspira on 26 and 27 December: mornings full of raunak, with friendly team games, laughter and new friends. Reserve a place on WhatsApp 98184 40694." },
+    { src: "marketing/pamphlet/web-back.webp", alt: "Pamphlet, back. Saturday 26 December: team games. Sunday 27 December: Family Sunday with music and dance games. How to join, what to bring, and how to reserve a place on WhatsApp." },
+  ],
+  width: 1239, height: 1752,
+};
 
 const FOOTER = [
   { title: "The club", links: [
@@ -29,7 +37,7 @@ const FOOTER = [
     { href: "safety.html", label: "Safety" },
     { href: "pricing.html", label: "Price" },
     { href: "join.html", label: "Book a free trial week" },
-    PAMPHLET,
+    { href: PAMPHLET.pdf, label: "Show our pamphlet", pamphlet: true },
   ] },
   { title: "For partners", links: NAV.find((n) => n.menu).menu },
 ];
@@ -105,7 +113,7 @@ class SiteFooter extends HTMLElement {
     const cols = FOOTER.map((c) => `
       <nav aria-label="${c.title}">
         <h2>${c.title}</h2>
-        <ul>${c.links.map((l) => `<li><a href="${l.href}"${l.download ? ` download="${l.download}"` : ""}>${l.label}</a></li>`).join("")}</ul>
+        <ul>${c.links.map((l) => `<li><a href="${l.href}"${l.pamphlet ? " data-pamphlet" : ""}>${l.label}</a></li>`).join("")}</ul>
       </nav>`).join("");
     this.innerHTML = `
       <footer class="site-foot">
@@ -124,3 +132,53 @@ class SiteFooter extends HTMLElement {
 
 customElements.define("site-header", SiteHeader);
 customElements.define("site-footer", SiteFooter);
+
+/* Pamphlet window.
+   The dialog and both pictures are built once the page has loaded and the browser is idle, so they are already
+   downloaded when someone taps "Show pamphlet". Links with data-pamphlet open it. */
+let pamphletDialog = null;
+
+function buildPamphlet() {
+  if (pamphletDialog) return pamphletDialog;
+  const d = document.createElement("dialog");
+  d.className = "pamphlet";
+  d.setAttribute("aria-label", "Raunak Club pamphlet");
+  d.innerHTML = `
+    <div class="pamphlet-bar">
+      <strong>Our pamphlet</strong>
+      <a class="btn btn--plain" href="${PAMPHLET.pdf}" download="raunak-club-pamphlet.pdf">Download PDF</a>
+      <button type="button" class="btn pamphlet-close">Close</button>
+    </div>
+    <div class="pamphlet-pages">
+      ${PAMPHLET.sides.map((x) => `<img src="${x.src}" alt="${x.alt}" width="${PAMPHLET.width}" height="${PAMPHLET.height}" decoding="async">`).join("")}
+    </div>`;
+  d.querySelector(".pamphlet-close").addEventListener("click", () => d.close());
+  // A tap on the dark area around the pages closes it too.
+  d.addEventListener("click", (e) => { if (e.target === d || e.target.classList.contains("pamphlet-pages")) d.close(); });
+  d.addEventListener("close", () => document.documentElement.classList.remove("pamphlet-open"));
+  document.body.appendChild(d);
+  pamphletDialog = d;
+  return d;
+}
+
+function openPamphlet() {
+  const d = buildPamphlet();
+  if (typeof d.showModal !== "function") { window.open(PAMPHLET.pdf, "_blank", "noopener"); return; }
+  document.documentElement.classList.add("pamphlet-open");
+  d.showModal();
+  d.querySelector(".pamphlet-pages").scrollTop = 0;
+}
+
+document.addEventListener("click", (e) => {
+  const link = e.target.closest("[data-pamphlet]");
+  if (!link || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  openPamphlet();
+});
+
+window.addEventListener("load", () => {
+  // Wait for a quiet moment so the pictures never compete with the page itself.
+  const go = () => buildPamphlet();
+  if ("requestIdleCallback" in window) requestIdleCallback(go, { timeout: 3000 });
+  else setTimeout(go, 1500);
+});

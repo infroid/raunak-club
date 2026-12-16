@@ -1,15 +1,16 @@
-# A4 pamphlet: Santur Aspira launch
+# A4 pamphlet: Santur Aspira demo workshop
 
-Two-sided A4 pamphlet for circulating in Santur Aspira before enrolment opens on 15 December.
+Two-sided A4 pamphlet for the demo workshop at Santur Aspira on Saturday 26 and Sunday 27 December 2026. By design it states no price and no start date for the club yet. Add them only when Aman confirms.
 
 | File | Use |
 | --- | --- |
 | `raunak-club-pamphlet-A4-print.pdf` | **Send this to the printer.** 2 pages, 216 x 303 mm = A4 + 3 mm bleed on every side. Print double-sided, trim to A4. |
 | `raunak-club-pamphlet-A4.pdf` | Trimmed A4 (210 x 297 mm). For an office printer, WhatsApp or email. |
 | `preview-front.png`, `preview-back.png` | Quick look at each side, 150 dpi. |
+| `web-front.webp`, `web-back.webp` | The same two sides as small WebP files (about 150 KB each). The website's **Show pamphlet** window loads these (see `assets/layout.js`). Made by `build.js`. |
 | `pamphlet.html` | The source. Edit text here, then rebuild. |
 | (front, inline) | The morning dial from the website: the six parts of the 90-minute session, drawn as vector in `pamphlet.html`. |
-| `qr-whatsapp.svg`, `qr-website.svg` | QR codes on the back, 32 mm each (vector). |
+| `qr-whatsapp.svg`, `qr-website.svg` | QR codes on the back, 38 mm each (vector). |
 | `fonts/` | Bricolage Grotesque, Lexend and Anek Devanagari (SIL Open Font License, from Google Fonts), so the build works offline. |
 
 ## Print notes
@@ -21,7 +22,7 @@ Two-sided A4 pamphlet for circulating in Santur Aspira before enrolment opens on
 
 ## What it links to
 
-- WhatsApp QR: opens a chat with 98184 40694 (the number in `assets/site.js`) with "Namaste! I want to join the Raunak Club free trial week." filled in.
+- WhatsApp QR: opens a chat with 98184 40694 (the number in `assets/site.js`) with "Namaste! I want to reserve a place at the Raunak Club demo workshop." filled in.
 - Website QR (back): `https://raunak-club.infroid.in`, error correction level Q.
 
 If the number or domain changes, regenerate the QR codes (Python, `pip install segno`):
